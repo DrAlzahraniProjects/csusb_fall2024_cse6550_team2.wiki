@@ -3,13 +3,14 @@ Step 1: Download Burp Suite Community Edition
    1. Go to the official Burp Suite website: https://portswigger.net/burp/communitydownload
    2. Select the appropriate version based on your operating system (Windows, macOS, or Linux).
 
-    Windows: .exe installer
-    macOS: .dmg installer
-    Linux: .sh installer
+    * Windows: .exe installer
+    * macOS: .dmg installer
+    * Linux: .sh installer
 
    3. Click Download to start the download process.
 
 Step 2: Install Burp Suite on Your Laptop
+
 For Windows Users:
 
     1. Locate the downloaded .exe file.
