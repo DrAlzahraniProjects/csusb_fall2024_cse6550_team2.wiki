@@ -1,6 +1,4 @@
-# Welcome to the docker configuration wiki
 
-## Quick Links
 - [Docker role in the projec](#Docker role in the projec)
 - [Structured breakdown of Dockerfile configuration](#Structured breakdown of Dockerfile configuration)
 - [Prerequisites for Docker](#Prerequisites for Docker)
