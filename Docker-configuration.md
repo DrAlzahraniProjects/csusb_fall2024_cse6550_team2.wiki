@@ -1,3 +1,12 @@
+# Welcome to the docker configuration wiki
+
+## Quick Links
+- [Docker role in the projec](#Docker role in the projec)
+- [Structured breakdown of Dockerfile configuration](#Structured breakdown of Dockerfile configuration)
+- [Prerequisites for Docker](#Prerequisites for Docker)
+
+---
+
 **Docker role in the project**
 
 * Environment Consistency: Docker ensures that the application runs in the same environment regardless of the underlying operating system. This minimizes the "it works on my machine" problem by providing a uniform setup for development, testing, and production.
