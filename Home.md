@@ -7,7 +7,7 @@ Welcome to our project wiki! Here are some important links
 - [DoS](DoS)
 - [Jupyter](Jupyter)
 - [Mamba](Mamba)
-- [System design (low‐fidelity)](System design (low‐fidelity))
+- [System design-low fidelity](System design-low‐fidelity))
 - [Scout](Scout)
 
 
