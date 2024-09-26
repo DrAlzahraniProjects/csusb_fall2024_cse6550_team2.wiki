@@ -1,4 +1,4 @@
-**Docker role in the project:**
+[**Docker role in the project:**]
 
 * Environment Consistency: Docker ensures that the application runs in the same environment regardless of the underlying operating system. This minimizes the "it works on my machine" problem by providing a uniform setup for development, testing, and production.
 
