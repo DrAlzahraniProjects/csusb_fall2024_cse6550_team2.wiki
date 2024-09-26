@@ -1,7 +1,7 @@
 [Introduction](#Introduction)<br/>
-[Installation steps](#Installation steps)<br/>
-[Implemantation](#Implemantation)<br/>
+[Installation steps](#Installation-steps)<br/>
+[Implementation](#Implemantation)<br/>
 
 ## Introduction
 ## Installation steps
-## Implemantation
+## Implementation
