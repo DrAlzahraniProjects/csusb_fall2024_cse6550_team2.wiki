@@ -1,8 +1,8 @@
-1.[Docker role in the project](Docker role in the project)<br/>
-2.[Structured breakdown of Dockerfile configuration](Structured breakdown of Dockerfile configuration)<br/>
-3.[Prerequisites for Docker](Prerequisites for Docker)<br/>
+1. [Docker role in the project](Docker role in the project)<br/>
+2. [Structured breakdown of Dockerfile configuration](Structured breakdown of Dockerfile configuration)<br/>
+3. [Prerequisites for Docker](Prerequisites for Docker)<br/>
 
-#Docker role in the project
+# Docker role in the project
 * Environment Consistency: Docker ensures that the application runs in the same environment regardless of the underlying operating system. This minimizes the "it works on my machine" problem by providing a uniform setup for development, testing, and production.
 
 * Dependency Management: By using a Docker container, you can specify all the required libraries and dependencies in the requirements.txt and Dockerfile.This makes it easy to install everything the application needs without conflicts.
@@ -19,7 +19,7 @@
 
 Overall, Docker helps streamline development, improve reliability, and simplify the deployment process for your chatbot project.
 
-#Structured breakdown of Dockerfile configuration
+# Structured breakdown of Dockerfile configuration
 
 * Base Image:
   FROM python:3.11-slim
@@ -90,7 +90,7 @@ Overall, Docker helps streamline development, improve reliability, and simplify 
   Entry Point: Sets python as the default executable.
   Command: Specifies app.py as the default argument to the Python interpreter, meaning the application will start by running this script.
 
-#Prerequisites for Docker
+# Prerequisites for Docker
 
 * Docker Engine:
 The core component required to build, run, and manage Docker containers.
