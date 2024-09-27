@@ -90,38 +90,6 @@ The focus is on helping users and administrators quickly resolve feedback-relate
 Wiki Structure Overview
 The documentation will be organized into a Wiki with separate folders for each of the major project components. Each folder will contain 5 pages, with one dedicated to each of the 5 sections: Installation, Configuration, Implementation, Usage, and Troubleshooting.
 
-Wiki/
-├── SRS/
-│   ├── Installation.md
-│   ├── Configuration.md
-│   ├── Implementation.md
-│   ├── Usage.md
-│   └── Troubleshooting.md
-├── System Design & Architecture/
-│   ├── Installation.md
-│   ├── Configuration.md
-│   ├── Implementation.md
-│   ├── Usage.md
-│   └── Troubleshooting.md
-├── GitHub Features/
-│   ├── Installation.md
-│   ├── Configuration.md
-│   ├── Implementation.md
-│   ├── Usage.md
-│   └── Troubleshooting.md
-├── Docker/
-│   ├── Installation.md
-│   ├── Configuration.md
-│   ├── Implementation.md
-│   ├── Usage.md
-│   └── Troubleshooting.md
-├── Mamba/
-│   ├── Installation.md
-│   ├── Configuration.md
-│   ├── Implementation.md
-│   ├── Usage.md
-│   └── Troubleshooting.md
-
 ## Section 2
 ## Section 3
 
