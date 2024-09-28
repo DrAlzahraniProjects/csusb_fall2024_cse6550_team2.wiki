@@ -72,67 +72,67 @@ The backend architecture integrates several core components—Docker, Mamba, Str
 Once Docker is installed, pulling the project repository from GitHub and building the container is straightforward, ensuring minimal user input.
 
 * Mamba: Mamba creates a lightweight virtual environment to manage the dependencies of the project efficiently, especially given the heavy requirements of tools like Streamlit and Jupyter.
-> The installation involves setting up a Python environment where Mamba is used instead of Conda, significantly improving performance during dependency resolution.
-> Users install Mamba through a few simple commands, and it automatically integrates into Docker for further isolation and reproducibility.
+  * The installation involves setting up a Python environment where Mamba is used instead of Conda, significantly improving performance during dependency resolution.
+  * Users install Mamba through a few simple commands, and it automatically integrates into Docker for further isolation and reproducibility.
 
 * Streamlit: This framework powers the chatbot's front-end, connecting the user interface with the backend logic. Streamlit is installed within the Docker container through a requirements file, ensuring that it runs the latest stable version.
-> Once installed, Streamlit enables easy web-based interfaces, allowing users to interact with the chatbot through their browsers.
+  * Once installed, Streamlit enables easy web-based interfaces, allowing users to interact with the chatbot through their browsers.
 
 * Jupyter: Jupyter is used for data analysis, monitoring, and documentation within the development environment. The installation of Jupyter ensures that data scientists or developers can interact with the chatbot data or logs via a familiar interface.
-> Inside Docker, Jupyter is installed along with other dependencies, making it accessible through the browser when the container is running.
+  * Inside Docker, Jupyter is installed along with other dependencies, making it accessible through the browser when the container is running.
 
 ### Configuration
 * Docker: Docker is configured through a Dockerfile, which defines how the chatbot environment is set up. This file includes steps to install Python, Mamba, Streamlit, and Jupyter, ensuring that all components work harmoniously together.
-> Docker Compose may also be used to manage multiple services, like running the chatbot and its databases (e.g., MongoDB or MySQL) concurrently.
-> The configuration also includes port forwarding, allowing users to access the chatbot and Jupyter Notebook through specific ports (e.g., 5001 for Streamlit, 8888 for Jupyter).
+  * Docker Compose may also be used to manage multiple services, like running the chatbot and its databases (e.g., MongoDB or MySQL) concurrently.
+  * The configuration also includes port forwarding, allowing users to access the chatbot and Jupyter Notebook through specific ports (e.g., 5001 for Streamlit, 8888 for Jupyter).
 
 * Mamba: Mamba is configured through an environment.yml file, which lists all the necessary dependencies. This ensures that the virtual environment is consistently set up across different machines, avoiding dependency conflicts.
-> Users can customize this configuration to include specific versions of packages or add/remove libraries as needed.
+  * Users can customize this configuration to include specific versions of packages or add/remove libraries as needed.
 
 * Streamlit: Streamlit’s configuration includes settings for optimizing performance, handling sessions, and managing user inputs. These settings are stored in the Streamlit config file, which defines how the front-end interacts with the backend.
-> The chatbot’s UI can be customized through Streamlit’s simple configuration settings, allowing for rapid adjustments based on user feedback or project requirements.
+  * The chatbot’s UI can be customized through Streamlit’s simple configuration settings, allowing for rapid adjustments based on user feedback or project requirements.
 
 * Jupyter: Jupyter’s configuration includes access controls, port settings, and extensions that enhance the development workflow. Users can configure notebooks to access chatbot logs or metrics, streamlining the debugging and optimization process.
-> It also supports real-time collaboration among team members working on data analysis or documentation.
+  * It also supports real-time collaboration among team members working on data analysis or documentation.
 
 ### Implementation
 * Docker: Docker manages the entire system's deployment, ensuring that the chatbot, data storage, and related services are encapsulated in a container. This allows seamless movement from development to production.
-> In the implementation phase, Docker is responsible for maintaining the environment’s consistency, especially when team members develop different parts of the chatbot.
+  * In the implementation phase, Docker is responsible for maintaining the environment’s consistency, especially when team members develop different parts of the chatbot.
 
 * Mamba: Mamba provides an isolated environment where all dependencies, including the chatbot’s AI libraries, are installed. This ensures that there are no version conflicts and that the AI models work reliably.
-> The virtual environment simplifies testing and development by keeping all tools (such as LangChain, FAISS, and AI libraries) in a controlled space.
+  * The virtual environment simplifies testing and development by keeping all tools (such as LangChain, FAISS, and AI libraries) in a controlled space.
 
 * Streamlit: Streamlit serves as the bridge between the chatbot’s backend (running AI models) and the user interface, enabling users to query the chatbot directly through a web browser.
-> It dynamically updates the UI based on user inputs, ensuring that the chatbot responds in real time. This interaction is powered by the backend Python scripts running within Docker and Mamba.
+  * It dynamically updates the UI based on user inputs, ensuring that the chatbot responds in real time. This interaction is powered by the backend Python scripts running within Docker and Mamba.
 
 * Jupyter: Jupyter is used for development purposes, such as testing the chatbot’s responses, tracking metrics, and analyzing data logs. Developers can run queries through Jupyter notebooks to test the chatbot without needing to use the Streamlit UI.
-> Additionally, Jupyter can be used to document the development process, making it easier for team members to collaborate on bug fixes or improvements.
+  * Additionally, Jupyter can be used to document the development process, making it easier for team members to collaborate on bug fixes or improvements.
 
 ### Usage
 * Docker: The Docker container allows end users (e.g., administrators or developers) to run the chatbot on any machine without needing to configure the environment manually. Docker ensures that the chatbot behaves the same, regardless of the host system.
-> Once the container is up and running, users can access the chatbot through the Streamlit interface via a browser, while developers can use Jupyter notebooks for backend monitoring or testing.
+  * Once the container is up and running, users can access the chatbot through the Streamlit interface via a browser, while developers can use Jupyter notebooks for backend monitoring or testing.
 
 * Mamba: Mamba allows users to install new libraries or update existing ones without affecting the system globally. This makes it easy to add features or fix bugs in the chatbot without breaking other components.
-> Developers will primarily interact with Mamba during the chatbot’s development phase, installing additional packages as needed to improve functionality or add features.
+  * Developers will primarily interact with Mamba during the chatbot’s development phase, installing additional packages as needed to improve functionality or add features.
 
 * Streamlit: Streamlit provides the primary user interface for interacting with the chatbot. Users ask questions, get responses, and see related metrics (such as response time) all through this intuitive interface.
-> The chatbot's behavior can be adjusted or enhanced via the Streamlit front-end, where new features like rating buttons or conversation history can be easily integrated.
+  * The chatbot's behavior can be adjusted or enhanced via the Streamlit front-end, where new features like rating buttons or conversation history can be easily integrated.
 
 * Jupyter: Jupyter allows developers and administrators to monitor the chatbot’s performance by accessing logs and metrics. It also provides a space to perform advanced analysis, such as response time trends or common user queries.
-> Users can also use Jupyter to visualize performance metrics or debug any issues that arise during chatbot interactions.
+  * Users can also use Jupyter to visualize performance metrics or debug any issues that arise during chatbot interactions.
 
 ### Troubleshooting
 * Docker: If the chatbot is not running properly, Docker logs will provide detailed information about what went wrong during the container's execution. Common issues include missing dependencies or incorrect port forwarding, which can be quickly resolved by inspecting the docker-compose.yml file or Dockerfile.
-> Users will be guided through checking container status with docker ps, stopping/starting services, and inspecting logs for errors.
+  * Users will be guided through checking container status with docker ps, stopping/starting services, and inspecting logs for errors.
 
 * Mamba: Dependency conflicts or missing packages in the Mamba environment can be common issues. If the chatbot is not responding correctly, troubleshooting steps involve checking Mamba logs, reinstalling dependencies, or rolling back to a previous environment configuration.
-> Users will also be shown how to recreate the environment from scratch if needed, ensuring that dependency issues are resolved.
+  * Users will also be shown how to recreate the environment from scratch if needed, ensuring that dependency issues are resolved.
 
 * Streamlit: If the chatbot UI isn’t loading or responding as expected, checking the Streamlit logs can reveal issues such as session timeouts, incorrect API calls, or user input errors.
-> Troubleshooting steps will guide users through verifying that the chatbot’s backend is running correctly, ensuring that the frontend can communicate with it via the correct ports and APIs.
+  * Troubleshooting steps will guide users through verifying that the chatbot’s backend is running correctly, ensuring that the frontend can communicate with it via the correct ports and APIs.
 
 * Jupyter: If Jupyter notebooks are not loading or are returning errors, users will be guided through checking network configurations and ensuring the notebook server is running. Common issues such as port conflicts or memory overload will also be addressed.
-> This section will provide steps to restart the Jupyter server, verify installation paths, and resolve any missing kernel issues.
+  * This section will provide steps to restart the Jupyter server, verify installation paths, and resolve any missing kernel issues.
 
 ## Section 3
 
