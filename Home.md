@@ -1,10 +1,10 @@
 # **Welcome to the Academic Chatbot Advisor Project Wiki**  
 
 This repository, **csusb_fall2024_cse6550_team2**, is dedicated to the development of an **Academic Chatbot Advisor** for students at **California State University, San Bernardino (CSUSB)**. This project leverages modern technologies, including **Natural Language Processing (NLP)** and **Artificial Intelligence (AI)**, to build a virtual assistant that helps students navigate their academic journey efficiently.
-
+[Project Overview](## **Project Overview**)
 ---
 
-### **Project Overview**
+## **Project Overview**
 
 The Academic Chatbot Advisor is an AI-driven system designed to assist students by answering questions related to:
 - Course selection and prerequisites
