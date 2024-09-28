@@ -8,5 +8,10 @@ Jupyter is a notebook that allows you to write code and document what the code d
 1. Install Jupyter:
 ##
     pip install jupyter
-
+2. Check if its installed:
+##
+    jupyter --version
+3. Open Jypyter:
+##
+    jupyter notebook
 ## Implementation
