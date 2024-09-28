@@ -4,91 +4,61 @@
 
 ## Section 1
 
-Functional Requirements (Part 2)
+# Functional Requirements(Part 2)
 
-Metrics Tracking
+## Metrics Tracking
 Metrics tracking is essential for evaluating the chatbot’s performance and identifying areas for improvement.
 
-Page 1: Installation
-Users will install a dedicated metrics tracking tool (e.g., Prometheus or a custom-built module) integrated into the chatbot system.
-A step-by-step guide will walk through the setup, explaining how to connect the chatbot to the metrics dashboard.
-The user experience is focused on making sure the installation is seamless and minimal technical effort is required, particularly for non-developers.
+### Installation
+Users will install a dedicated metrics tracking tool (e.g., Prometheus or a custom-built module) integrated into the chatbot system. A step-by-step guide will walk through the setup, explaining how to connect the chatbot to the metrics dashboard. The user experience is focused on making sure the installation is seamless and requires minimal technical effort, particularly for non-developers.
 
-Page 2: Configuration
-Configuration involves setting up the metrics that need to be tracked—e.g., correct answers, incorrect answers, user engagement, etc.
-Users can choose which metrics to enable via a UI panel, allowing non-technical administrators to configure without touching the code.
-The experience is designed to be intuitive, allowing users to adjust thresholds and customize the analytics according to their preferences.
+### Configuration
+Configuration involves setting up the metrics that need to be tracked—e.g., correct answers, incorrect answers, user engagement, etc. Users can choose which metrics to enable via a UI panel, allowing non-technical administrators to configure without touching the code. The experience is designed to be intuitive, allowing users to adjust thresholds and customize the analytics according to their preferences.
 
-Page 3: Implementation
-This page will detail how the metrics are integrated into the chatbot at a code level, with hooks into specific actions like responses and user interactions.
-For developers, this section provides example code snippets, showing how to inject the tracking feature into the Python codebase, focusing on Streamlit and LangChain integration.
-The user experience here focuses on understanding how these features influence the backend, helping technical team members contribute to this feature.
+### Implementation
+This section will detail how the metrics are integrated into the chatbot at a code level, with hooks into specific actions like responses and user interactions. For developers, this section provides example code snippets, showing how to inject the tracking feature into the Python codebase, focusing on Streamlit and LangChain integration. The user experience here focuses on understanding how these features influence the backend, helping technical team members contribute to this feature.
 
-Page 4: Usage
-This section explains how users can access and interpret the metrics. It walks through the dashboard UI, showing where metrics such as response time and accuracy are displayed.
-For an administrator, the experience involves monitoring real-time chatbot performance and generating periodic reports.
-The experience emphasizes simplicity in accessing and understanding the data, with insights like “Most Common Queries” visualized through charts.
+### Usage
+This section explains how users can access and interpret the metrics. It walks through the dashboard UI, showing where metrics such as response time and accuracy are displayed. For an administrator, the experience involves monitoring real-time chatbot performance and generating periodic reports. The experience emphasizes simplicity in accessing and understanding the data, with insights like “Most Common Queries” visualized through charts.
 
-Page 5: Troubleshooting
-Common user problems such as metrics not recording correctly or dashboard visualization issues are covered.
-For example, users may encounter situations where engagement data is missing—troubleshooting steps include checking server logs, verifying installation of tracking modules, and ensuring network connectivity.
-The focus is on guiding users to resolve issues quickly and effectively, ensuring minimal disruption to chatbot performance.
-Conversation History
+### Troubleshooting
+Common user problems such as metrics not recording correctly or dashboard visualization issues are covered. For example, users may encounter situations where engagement data is missing—troubleshooting steps include checking server logs, verifying installation of tracking modules, and ensuring network connectivity. The focus is on guiding users to resolve issues quickly and effectively, ensuring minimal disruption to chatbot performance.
+
+## Conversation History
 The chatbot’s ability to maintain a conversation history enhances user engagement by providing context and continuity during sessions.
 
-Page 1: Installation
-The conversation history module is set up as part of the chatbot’s backend, using a database (e.g., MongoDB or Firebase) to store user interactions.
-For non-technical users, a pre-built script will simplify the installation, offering minimal setup steps.
-The user experience is tailored to allow an easy setup without requiring deep technical knowledge.
+### Installation
+The conversation history module is set up as part of the chatbot’s backend, using a database (e.g., MongoDB or Firebase) to store user interactions. For non-technical users, a pre-built script will simplify the installation, offering minimal setup steps. The user experience is tailored to allow an easy setup without requiring deep technical knowledge.
 
-Page 2: Configuration
-Users can configure the length of stored history and set limits for data retention to ensure privacy.
-This page will guide users through setting up conversation history rules (e.g., keeping history for 30 days or until the user logs out).
-The experience focuses on providing flexibility, letting administrators adjust retention settings through a simple UI.
+### Configuration
+Users can configure the length of stored history and set limits for data retention to ensure privacy. This section will guide users through setting up conversation history rules (e.g., keeping history for 30 days or until the user logs out). The experience focuses on providing flexibility, letting administrators adjust retention settings through a simple UI.
 
-Page 3: Implementation
-For developers, this section explains how conversation logs are stored and accessed at a technical level, showing code examples for integrating logs with database systems.
-The goal is to help developers build, expand, and troubleshoot the history feature as needed, focusing on Streamlit integration and log management.
-The user experience here is more technical but emphasizes understanding how changes impact the chatbot’s flow.
+### Implementation
+For developers, this section explains how conversation logs are stored and accessed at a technical level, showing code examples for integrating logs with database systems. The goal is to help developers build, expand, and troubleshoot the history feature as needed, focusing on Streamlit integration and log management. The user experience here is more technical but emphasizes understanding how changes impact the chatbot’s flow.
 
-Page 4: Usage
-This page is designed for users to learn how to view their conversation history during and after a session. For instance, they can scroll through previous queries without losing their place in the conversation.
-Additionally, the page provides guidance on exporting history logs for further analysis, particularly for academic and research purposes.
-The experience is smooth, with features that allow users to seamlessly switch between current and past interactions.
+### Usage
+This section is designed for users to learn how to view their conversation history during and after a session. For instance, they can scroll through previous queries without losing their place in the conversation. Additionally, this section provides guidance on exporting history logs for further analysis, particularly for academic and research purposes. The experience is smooth, with features that allow users to seamlessly switch between current and past interactions.
 
-Page 5: Troubleshooting
-Common issues like missing history logs or incorrect session storage are addressed here.
-For example, if a user’s previous conversation is not displaying correctly, the guide walks them through verifying database connections, checking for network disruptions, and ensuring proper configuration.
-The focus is on quick fixes that allow users to regain access to their conversation history without requiring deep technical support.
-Rating System
+### Troubleshooting
+Common issues like missing history logs or incorrect session storage are addressed here. For example, if a user’s previous conversation is not displaying correctly, the guide walks them through verifying database connections, checking for network disruptions, and ensuring proper configuration. The focus is on quick fixes that allow users to regain access to their conversation history without requiring deep technical support.
+
+## Rating System
 The rating system allows users to provide feedback on the chatbot’s responses, improving overall accuracy and user satisfaction.
 
-Page 1: Installation
-Installation of the rating system involves embedding UI components (e.g., thumbs-up/thumbs-down icons) into the chatbot interface.
-The guide will walk the user through adding this to their Python/Streamlit interface, offering a streamlined script for non-technical users.
-The experience is centered on simplicity—ensuring that users can install the system without needing to write complex code.
+### Installation
+Installation of the rating system involves embedding UI components (e.g., thumbs-up/thumbs-down icons) into the chatbot interface. The guide will walk the user through adding this to their Python/Streamlit interface, offering a streamlined script for non-technical users. The experience is centered on simplicity—ensuring that users can install the system without needing to write complex code.
 
-Page 2: Configuration
-Users can configure how the ratings are recorded and processed, such as linking to metrics tracking for deeper insights.
-For non-technical users, this section explains how to adjust feedback thresholds via the chatbot’s settings page.
-The experience ensures flexibility, letting users customize how feedback impacts chatbot behavior or accuracy reporting.
+### Configuration
+Users can configure how the ratings are recorded and processed, such as linking to metrics tracking for deeper insights. For non-technical users, this section explains how to adjust feedback thresholds via the chatbot’s settings page. The experience ensures flexibility, letting users customize how feedback impacts chatbot behavior or accuracy reporting.
 
-Page 3: Implementation
-This page will provide developers with insight into how the rating system integrates into the chatbot logic, including hooks that update chatbot behavior based on ratings.
-Code snippets explain how to track and store ratings for later analysis, focusing on integration with metrics tracking systems.
-The experience is geared towards developers but ensures clear explanations for how feedback loops work.
+### Implementation
+This section will provide developers with insight into how the rating system integrates into the chatbot logic, including hooks that update chatbot behavior based on ratings. Code snippets explain how to track and store ratings for later analysis, focusing on integration with metrics tracking systems. The experience is geared towards developers but ensures clear explanations for how feedback loops work.
 
-Page 4: Usage
-Users will be guided on how to rate chatbot responses, with real-time feedback loops displayed in the interface (e.g., icons changing after clicking).
-Administrators will learn how to view and interpret rating data, and use it to adjust the chatbot’s training.
-The user experience ensures that feedback collection is intuitive and non-intrusive to the conversation flow.
+### Usage
+Users will be guided on how to rate chatbot responses, with real-time feedback loops displayed in the interface (e.g., icons changing after clicking). Administrators will learn how to view and interpret rating data, and use it to adjust the chatbot’s training. The user experience ensures that feedback collection is intuitive and non-intrusive to the conversation flow.
 
-Page 5: Troubleshooting
-If users experience issues like ratings not being stored or incorrect data appearing in reports, this page will provide steps to resolve them.
-The guide includes troubleshooting server-side storage issues, UI glitches, and incorrect configuration settings.
-The focus is on helping users and administrators quickly resolve feedback-related issues, ensuring minimal disruption to user interactions.
-Wiki Structure Overview
-The documentation will be organized into a Wiki with separate folders for each of the major project components. Each folder will contain 5 pages, with one dedicated to each of the 5 sections: Installation, Configuration, Implementation, Usage, and Troubleshooting.
+### Troubleshooting
+If users experience issues like ratings not being stored or incorrect data appearing in reports, this section will provide steps to resolve them. The guide includes troubleshooting server-side storage issues, UI glitches, and incorrect configuration settings. The focus is on helping users and administrators quickly resolve feedback-related issues, ensuring minimal disruption to user interactions.
 
 ## Section 2
 ## Section 3
