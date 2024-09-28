@@ -68,8 +68,8 @@ The backend architecture integrates several core components—Docker, Mamba, Str
 
 ### Installation
 * Docker: Docker serves as the containerization tool, enabling the entire environment to be packaged into a single container. This allows the chatbot and its dependencies to run consistently across different systems (Windows, macOS, and Linux).
-> The user can install Docker by following the official installation guide, focusing on a few critical commands that set up the environment.
-> Once Docker is installed, pulling the project repository from GitHub and building the container is straightforward, ensuring minimal user input.
+* * The user can install Docker by following the official installation guide, focusing on a few critical commands that set up the environment.
+* * Once Docker is installed, pulling the project repository from GitHub and building the container is straightforward, ensuring minimal user input.
 
 * Mamba: Mamba creates a lightweight virtual environment to manage the dependencies of the project efficiently, especially given the heavy requirements of tools like Streamlit and Jupyter.
 > The installation involves setting up a Python environment where Mamba is used instead of Conda, significantly improving performance during dependency resolution.
