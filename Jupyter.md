@@ -3,5 +3,6 @@
 [Implementation](#Implemantation)<br/>
 
 ## Introduction
+Jupyter is a notebook that allows you to write code and document what the code does.  
 ## Installation steps
 ## Implementation
