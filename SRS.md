@@ -4,7 +4,7 @@
 
 # Section 1
 
-**## Functional Requirements(Part 2)**
+**Functional Requirements(Part 2)**
 
 ## Metrics Tracking
 Metrics tracking is essential for evaluating the chatbot’s performance and identifying areas for improvement.
