@@ -6,7 +6,28 @@
 
 
 # Installation
+inside the [Dockerfile](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team2/wiki/Docker-configuration) you need to install streamlit and its dependency:
+1. Add python packages and requirements: 
+```
+# Copy requirements.txt into the container
+COPY requirements.txt /app/requirements.txt
 
+# Install Python packages from requirements.txt
+RUN mamba install --yes --file /app/requirements.txt && \
+    mamba clean --all -f -y
+```
+
+2. Streamlit server: to run on the server we need to use this code
+```
+ENV STREAMLIT_SERVER_BASEURLPATH=/team2
+ENV STREAMLIT_SERVER_PORT=5002
+```
+3. Runs Streamlit application: put this code int the CMD* of the Dockerfile. this is to run the application(Docker Desktop needs to be open on windows). 
+```
+streamlit run app.py --server.port=5002
+```
+
+once it is running from the commands from the README.MD, you can access the application at: http://localhost:82/team2 or http://127.0.0.1:5002/ or http://localhost:5002/
 # Configuration
 
 # Implementation
