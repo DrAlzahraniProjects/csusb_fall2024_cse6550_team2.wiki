@@ -1,5 +1,19 @@
-[Low fidelity](low-fidelity)<br/>
+# Low fidelity <br/>
+[Introduction](introduction)<br/>
+[Implementation](implementation)<br/>
+[Usage](usage)<br/>
+[Low fidelity view](low-fidelity-view)<br/>
 
 
-## Low fidelity diagram:
+## Introduction:
+* Low-Fidelity Prototype (often referred to as "low-fi") is a simple, rough sketch or diagram that represents the basic layout and functionality of the system or user interface.
+* It is typically used to communicate the structure, workflow, and design ideas early in the development process without going into too much detail.<
+
+## Implementation
+* Low-fidelity prototypes are often created using paper, whiteboards, or simple digital tools and focus on broad functionality rather than intricate details.<br/>
+
+## Usage:
+* To provide a rough visualization of how the chatbot's interface will look and how users will interact with the system.
+* It focuses on the key elements of the chatbot interface, such as input fields, chatbot responses, navigation options, and essential buttons (e.g., for feedback).<br/>
+## Low fidelity view:
 ![10 statistics report](https://github.com/user-attachments/assets/14ec5da0-28d5-4336-a7bd-827655e4e49b)
