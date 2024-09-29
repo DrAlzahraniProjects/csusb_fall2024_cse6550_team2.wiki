@@ -1,9 +1,9 @@
-[Introduction](#Introduction)<br/>
 [Installation steps](#Installation-steps)<br/>
+[Configuration](#Configuration)<br/>
 [Implementation](#Implemantation)<br/>
-
-## Introduction
-Jupyter is a notebook that allows you to write code and document what the code does.  
+[Usage](#Usage)<br/>
+[Troubleshooting](#Troubleshooting)<br/>
+ 
 ## Installation steps
 1. Install Jupyter:
 ##
@@ -14,4 +14,11 @@ Jupyter is a notebook that allows you to write code and document what the code d
 3. Open Jypyter:
 ##
     jupyter notebook
+
+## Configuration
+
 ## Implementation
+
+## Usage
+
+## Troubleshooting
