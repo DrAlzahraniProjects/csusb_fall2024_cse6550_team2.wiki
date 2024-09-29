@@ -1,5 +1,5 @@
-[10 statistics report](10-statistics-reports)<br/>
+[Low fidelity](low-fidelity)<br/>
 
 
-## 10-statistics reports
-
+## Low fidelity diagram:
+![10 statistics report](https://github.com/user-attachments/assets/14ec5da0-28d5-4336-a7bd-827655e4e49b)
