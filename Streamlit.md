@@ -47,6 +47,31 @@ st.markdown(f"""
     """, unsafe_allow_html=True)
 ```
 # Implementation
+## 1. Import
+to import Streamlit into the app.py we use 
+```
+import streamlit as st
+```
+this give us access to used Streamlits library and we are able to use its widgets.
+
+## 2. Widgets
+Here are a couple of widgets that we used
+### 1. Session States
+allows persistent variable storage across reruns, with callbacks enabling dynamic state manipulation. we used this for keeping track of Converstion between the AI and user as well as the Statistics
+here is an example of how to use session states.
+```
+user_input = st.session_state['user_input']
+```
+### 2. Markdown
+used to display text. We are also able to style it with CSS and Html
+```
+st.markdown(body, unsafe_allow_html=False, *, help=None)
+```
+### 3. Text input
+for the feature where the user is able to input there own text and send it we use `st.text_input`. We are then able to grab that message and pass it thorough the `process_input()` function
+
+### 4. Side bar 
+`st.sidebar` lets open a bar on the left side where we can put information. `st.sidebar.tile` for displaying a tile on the side bar . for our case we called it "Metric Summery". `st.sidebar.expander` to create small dropdown
 
 # Usage
 
