@@ -1,8 +1,8 @@
 # Low fidelity <br/>
-[Introduction](introduction)<br/>
-[Implementation](implementation)<br/>
-[Usage](usage)<br/>
-[Low fidelity view](low-fidelity-view)<br/>
+[Introduction](#introduction)<br/>
+[Implementation](#implementation)<br/>
+[Usage](#usage)<br/>
+[Low fidelity view](#low-fidelity-view)<br/>
 
 
 ## Introduction:
