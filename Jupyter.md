@@ -16,6 +16,9 @@
     jupyter notebook
 
 ## Configuration
+*You can configure using the notebook using:
+##
+    jupyter notebook --generate-config
 
 ## Implementation
 
