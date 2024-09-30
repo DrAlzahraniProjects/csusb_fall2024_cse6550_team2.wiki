@@ -39,14 +39,14 @@ The project is hosted on GitHub, which facilitates version control, collaboratio
 ### 8. Discussions
 - **Facilitates team communication.**
 - GitHub Discussions will be used for Q&A, announcements, idea sharing, and feedback, fostering collaboration and keeping everyone informed.
-[Github Discussion](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team2/discussions)
+- [Github Discussion](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team2/discussions)
 
 ### 9. Issue Tracking
 - **Tracks bugs, tasks, and enhancements.**
 - Issues will be used to report bugs, request new features, and track development tasks, ensuring smooth task management and prioritization.
-[Issues Tracking](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team2/issues)
+- [Issues Tracking](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team2/issues)
 
 ### 10. Pull Requests
 - **Manages code reviews and merges.**
 - Pull requests will be used to propose and review changes to the codebase before merging, ensuring code quality and peer review throughout the project.
-[Github pull request](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team2/pulls)
+- [Github pull request](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team2/pulls)
