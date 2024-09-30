@@ -2,9 +2,9 @@
 
 This repository, **csusb_fall2024_cse6550_team2**, is dedicated to the development of an **Academic Chatbot Advisor** for students at **California State University, San Bernardino (CSUSB)**. This project leverages modern technologies, including **Natural Language Processing (NLP)** and **Artificial Intelligence (AI)**, to build a virtual assistant that helps students navigate their academic journey efficiently.
 
-[Project Overview](#projectoverview)<br/>
-[Key Features](#keyfeatures)<br/>
-[Objectives of the Project](#objectivesoftheproject)<br/>
+[Project Overview](#project-overview)<br/>
+[Key Features](#key-features)<br/>
+[Objectives of the Project](#objectives-of-the-project)<br/>
 [Technologies Used](#technologies-used)
 
 
