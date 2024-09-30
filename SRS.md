@@ -60,11 +60,11 @@ If users experience issues like ratings not being stored or incorrect data appea
 
 ## Non-Functional Requirements
 
-### Performance:
+### Performance
 - The chatbot must respond to user queries within 2-3 seconds.
 - The system must efficiently handle up to 150 concurrent users, ensuring no degradation in performance during peak academic periods.
 
-### Security:
+### Security
 - Implement a **DoS protection policy**: If a user asks more than 10 questions per minute, display an error message: “You’ve reached the limit of 10 questions per minute because the server has limited resources. Please try again in 3 minutes.”
 - Use **Burp Suite Community Edition (BSCE)** to identify and fix any web application vulnerabilities, and generate a report.
 - Conduct security tests using **Zed Attack Proxy (ZAP)** to identify and fix vulnerabilities, and generate a report.
@@ -72,18 +72,18 @@ If users experience issues like ratings not being stored or incorrect data appea
 - Adhere to **OWASP** guidelines to prevent common vulnerabilities like SQL Injection and Cross-Site Scripting (XSS).
 - Encrypt user data (such as student records and academic information) both at rest and in transit.
 
-### Usability:
+### Usability
 - The chatbot interface must be intuitive and user-friendly, requiring no prior training for students or faculty to use it.
 - It should provide clear and concise prompts or suggestions to guide users through common academic queries, such as checking class schedules or requirements.
 - **Multi-Platform Support:** The chatbot must work seamlessly across various devices, including desktops, smartphones, and tablets, ensuring a consistent user experience across platforms.
 - **Error Handling:** If the chatbot encounters an issue or cannot process a request, it should provide helpful suggestions or rephrase instructions to the user instead of simply showing an error.
 
-### Reliability and Availability:
+### Reliability and Availability
 - Ensure 99.9% availability during critical academic periods like course registration and advising sessions.
 - Implement a backup and recovery process to minimize downtime in case of system failures or maintenance.
 - Enable auto-scaling to accommodate peak traffic during registration and exam periods.
 
-### Maintainability:
+### Maintainability
 - Ensure the codebase is well-documented with **Python docstrings** and in-line comments to facilitate future development.
 - Regularly apply software patches, security updates, and dependency checks to keep the chatbot secure and up-to-date.
 - Use continuous integration and automated testing to prevent the introduction of bugs or vulnerabilities during updates.
