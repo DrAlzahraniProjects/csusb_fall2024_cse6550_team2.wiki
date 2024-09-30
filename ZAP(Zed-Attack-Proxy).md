@@ -22,10 +22,11 @@
  * Linux
     * Extra the downloaded file
 ##
-      tar -xzf ZAP_2.x.x_Linux.tar.gz
+       tar -xzf ZAP_2.x.x_Linux.tar.gz
 ##
-    * Navigate to the directory and run  
-      ./zap.sh
+    * Navigate to the directory and run
+##  
+       ./zap.sh
 ##
 3. Launch ZAP
 ##
@@ -39,6 +40,10 @@
   * Set your browser to use ZAP as a proxy:
      * Host: localhost
      * Port: 8080
+## Configuration
+## Implementation
+## Usage
+## Troubleshooting
 
 
 
