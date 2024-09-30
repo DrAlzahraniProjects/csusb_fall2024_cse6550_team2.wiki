@@ -10,9 +10,7 @@
      * Rate Limiting
        * A user will be restricted to 10 questions per minute. If the limit is exceeded, the user will receive the following message
        * Error Message
-       ```bash
-
-          "You’ve reached the limit of 10 questions per minute because the server has limited resources. Please try again in 3 minutes."```
+       ```bash "You’ve reached the limit of 10 questions per minute because the server has limited resources. Please try again in 3 minutes." ```
 ## Installation and Configuration for DoS Simulation
 * Tools
      * Apache JMeter
