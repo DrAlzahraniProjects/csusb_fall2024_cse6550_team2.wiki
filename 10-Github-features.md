@@ -1,6 +1,4 @@
-# Introduction
-
-This project involves developing an AI chatbot using Retrieval-Augmented Generation (RAG) techniques. It aims to provide quick and accurate responses to user queries by integrating various sources of information. The chatbot is designed for use in academic settings, particularly for IT support and academic advising.
+## Introduction
 
 The project is hosted on GitHub, which facilitates version control, collaboration, and continuous development. The chatbot will be deployed using Docker for efficient cross-platform integration.
 
