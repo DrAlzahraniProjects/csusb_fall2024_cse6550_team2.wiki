@@ -24,7 +24,7 @@
 ##
        tar -xzf ZAP_2.x.x_Linux.tar.gz
 ##
-    *Navigate to the directory and run
+    * Navigate to the directory and run
 ##  
        ./zap.sh
 ##
