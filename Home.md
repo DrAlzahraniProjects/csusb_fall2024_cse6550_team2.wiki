@@ -113,6 +113,62 @@ We welcome contributions from all team members. Please refer to the [Contributio
 
 ---
 
+
+## Setup
+
+To set up the **CSE Academic Advisor Chatbot** on your local machine, follow the steps below:
+
+### Step 1: Clone the Repository
+
+First, clone the GitHub repository to your local machine using the command below:
+
+```
+git clone https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team2.git
+```
+
+### Step 2: Navigate to the Project Directory
+
+Once the repository is cloned, navigate to the project directory:
+
+```
+cd csusb_fall2024_cse6550_team2
+```
+
+### Step 3: Update the Local Repository
+
+Ensure your local repository is up-to-date by running:
+
+```
+git pull origin main
+```
+
+### Step 4: Build the Docker Image
+
+Make sure Docker is installed and running on your machine. Build the Docker image using the following command:
+
+```
+docker build -t team2-app .
+```
+
+### Step 5: Run the Docker Container
+
+**Windows** - Make sure Docker Desktop application is open in your local machine
+
+Run the Docker container to start the application. Use the command below:
+
+```
+docker run -p 80:80 -p 5002:5002 -p 6002:6002 team2-app
+```
+
+You can access the application at:
+http://localhost/team2 or http://127.0.0.1:5002/ or http://localhost:5002/
+
+
+
+
+
+
+
 For further details on the project goals, architecture, or technical stack, feel free to explore the other wiki pages or reach out through the [discussion board](#).
 
 
