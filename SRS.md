@@ -2,8 +2,6 @@
 [Conversation History](#conversation-history)<br/>
 [Rating System](#rating-system)<br/>
 
-# Section 1
-
 ## Functional Requirements(Part 2)
 
 ## Metrics Tracking
@@ -59,9 +57,3 @@ Users will be guided on how to rate chatbot responses, with real-time feedback l
 
 ### Troubleshooting
 If users experience issues like ratings not being stored or incorrect data appearing in reports, this section will provide steps to resolve them. The guide includes troubleshooting server-side storage issues, UI glitches, and incorrect configuration settings. The focus is on helping users and administrators quickly resolve feedback-related issues, ensuring minimal disruption to user interactions.
-
-## Section 2
-
-
-## Section 3
-
