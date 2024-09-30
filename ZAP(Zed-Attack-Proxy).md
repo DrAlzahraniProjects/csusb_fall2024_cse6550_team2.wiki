@@ -21,6 +21,9 @@
     * Open the downloaded .dmg file drag ZAP to the applications folder
  * Linux
     * Extra the downloaded file
+    ##
+       tar -xzf ZAP_2.x.x_Linux.tar.gz
+  
 
 
   
