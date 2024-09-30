@@ -8,7 +8,7 @@ This repository, **csusb_fall2024_cse6550_team2**, is dedicated to the developme
 
 ---
 
-## **Project Overview**
+##**Project Overview**
 
 The Academic Chatbot Advisor is an AI-driven system designed to assist students by answering questions related to:
 - Course selection and prerequisites
@@ -20,7 +20,7 @@ The chatbot provides **24/7 academic assistance**, helping students make informe
 
 ---
 
-## **Key Features**
+##**Key Features**
 - **Natural Language Processing (NLP)**: Enables the chatbot to understand and respond to student queries in a conversational manner.
 - **Personalized Assistance**: Tailored recommendations based on student academic records and history.
 - **GPA Calculation**: Provides real-time GPA calculations based on student grades.
