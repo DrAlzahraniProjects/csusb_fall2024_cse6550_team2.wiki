@@ -1,7 +1,7 @@
 [Metrics Tracking](#metrics-tracking)<br/>
 [Conversation History](#conversation-history)<br/>
 [Rating System](#rating-system)<br/>
-
+[Non-Functional Requirements](#Non-Functional Requirements)<br/>
 ## Functional Requirements
 
 ## Metrics Tracking
