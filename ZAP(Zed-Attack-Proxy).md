@@ -7,7 +7,7 @@
 ## Installation steps
 1.Download ZAP
 ##
- * Go to the OWASP ZAP Downloads page 
+ * Go to the [OWASP ZAP Downloads page ](https://www.zaproxy.org/download/)
  * Choose the appropriate installer for your operating system:
     * Windows: .exe
     * Mac: .dmg
@@ -23,7 +23,7 @@
     * Extra the downloaded file
 ##
        tar -xzf ZAP_2.x.x_Linux.tar.gz
-##
+
     * Navigate to the directory and run
 ##  
        ./zap.sh
