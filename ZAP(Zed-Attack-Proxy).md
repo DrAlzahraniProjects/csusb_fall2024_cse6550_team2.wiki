@@ -1,3 +1,5 @@
+ZAP, or "Zed Attack Proxy," is an open-source web application security scanner developed by the OWASP (Open Web Application Security Project). It helps security professionals and developers identify vulnerabilities in web applications by performing automated scans and providing tools for manual testing. ZAP is user-friendly and widely used for penetration testing and vulnerability assessment.
+
 [Installation steps](#Installation-steps)<br/>
 [Configuration](#Configuration)<br/>
 [Implementation](#Implemantation)<br/>
