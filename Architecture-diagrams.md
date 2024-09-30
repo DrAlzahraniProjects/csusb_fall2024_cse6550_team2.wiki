@@ -32,6 +32,7 @@ System Architecture Diagram: An overview of the entire system, detailing how sub
 <img width="668" alt="image" src="https://github.com/user-attachments/assets/823eca70-fe9d-4b63-8c36-2b33008a6111"></br>
 
 4. System architecture diagram:<br/>
+
 <img width="956" alt="image" src="https://github.com/user-attachments/assets/7e1319be-a44c-4a5c-99d3-6f9b70fc3732"> <br/>
 
 ## Usage:<br/>
