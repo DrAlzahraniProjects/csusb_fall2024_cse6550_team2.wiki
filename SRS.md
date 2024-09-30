@@ -1,5 +1,5 @@
 [Metrics Tracking]()<br/>
-[Conversation History](#section-2)<br/>
+[Conversation History]()<br/>
 [Rating System](#section-3)<br/>
 
 # Section 1
