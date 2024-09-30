@@ -1,7 +1,16 @@
-[Section 1](#section)<br/>
-[Section 2](#section-2)<br/>
-[Section 3](#section-3)<br/>
+# Mamba
 
-## Section 1
-## Section 2
-## Section 3
+## Table of Contents
+- [Installation](#installation)
+- [Configuration](#configuration)
+- [Implementation](#implementation)
+- [Usage](#usage)
+- [Troubleshooting](#troubleshooting)
+
+## Installation
+
+### Base Image
+We use `python:3.11-slim` as the base image for a lightweight container with necessary Python functionalities:
+```Dockerfile
+FROM python:3.11-slim
+ENV DEBIAN_FRONTEND=noninteractive
