@@ -20,7 +20,7 @@
  * Mac 
     * Open the downloaded .dmg file drag ZAP to the applications folder
  * Linux
-    * 
+    * Extra the downloaded file
 
 
   
