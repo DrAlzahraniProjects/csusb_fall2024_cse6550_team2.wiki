@@ -22,10 +22,20 @@
  * Linux
     * Extra the downloaded file
    ##
-       tar -xzf ZAP_2.x.x_Linux.tar.gz
+      tar -xzf ZAP_2.x.x_Linux.tar.gz
     * Navigate to the directory and run
     ##  
-       ./zap.sh
+      ./zap.sh
+##
+3. Launch ZAP
+##
+  * Windows: Open ZAP from the start menu
+  * Mac: Launch ZAP from applications
+  * Linux: Run
+  ##
+    ./zap.sh
+
+
 
   
 
