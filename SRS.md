@@ -72,6 +72,12 @@ If users experience issues like ratings not being stored or incorrect data appea
 - Adhere to **OWASP** guidelines to prevent common vulnerabilities like SQL Injection and Cross-Site Scripting (XSS).
 - Encrypt user data (such as student records and academic information) both at rest and in transit.
 
+**Usability:**
+- The chatbot interface must be intuitive and user-friendly, requiring no prior training for students or faculty to use it.
+- It should provide clear and concise prompts or suggestions to guide users through common academic queries, such as checking class schedules or requirements.
+- **Multi-Platform Support:** The chatbot must work seamlessly across various devices, including desktops, smartphones, and tablets, ensuring a consistent user experience across platforms.
+- **Error Handling:** If the chatbot encounters an issue or cannot process a request, it should provide helpful suggestions or rephrase instructions to the user instead of simply showing an error.
+
 **Reliability and Availability:**
 - Ensure 99.9% availability during critical academic periods like course registration and advising sessions.
 - Implement a backup and recovery process to minimize downtime in case of system failures or maintenance.
