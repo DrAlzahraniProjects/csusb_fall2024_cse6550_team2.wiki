@@ -1,6 +1,6 @@
-[Metrics Tracking]()<br/>
-[Conversation History](#conversation history)<br/>
-[Rating System](#section-3)<br/>
+[Metrics Tracking](#metrics-tracking)<br/>
+[Conversation History](#conversation-history)<br/>
+[Rating System](#rating-system)<br/>
 
 # Section 1
 
