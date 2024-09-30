@@ -18,14 +18,18 @@ Data Flow Diagram (DFD): Shows the movement of data between system components or
 System Architecture Diagram: An overview of the entire system, detailing how subsystems or layers are organized and interact.
 
 ## Implementation:
-1. High-Level Architecture Diagram
-
-<img width="917" alt="image" src="https://github.com/user-attachments/assets/3c879b3a-8d54-4461-a4cc-aeacbbf67a76">
+1. High-Level Architecture Diagram/component level:
 <br/>
-1. Data Flow Diagram <br/>
 
-<img width="713" alt="image" src="https://github.com/user-attachments/assets/0bc4bfd8-3129-4358-b1a9-8de61053c6b7"> 
-<br/>
+<img width="917" alt="image" src="https://github.com/user-attachments/assets/3c879b3a-8d54-4461-a4cc-aeacbbf67a76"><br/>
+
+2. Data Flow Diagram: <br/>
+
+<img width="713" alt="image" src="https://github.com/user-attachments/assets/0bc4bfd8-3129-4358-b1a9-8de61053c6b7"> <br/>
+
+3. Deployment diagram:<br/>
+
+<img width="668" alt="image" src="https://github.com/user-attachments/assets/823eca70-fe9d-4b63-8c36-2b33008a6111"></br>
 
 ## Usage:<br/>
 ###  High level architecture diagram:
@@ -34,4 +38,7 @@ System Architecture Diagram: An overview of the entire system, detailing how sub
 ###  Data Flow Diagram:
 * The Data Flow Diagram (DFD) shows how data flows between the different components of the system
 * This shows how the user's query flows through the chatbot system, interacts with various components, and how the feedback and statistics are stored
+###  Deployment diagram:
+* Deployment Level Architecture Diagram represents the physical deployment of the chatbot's components across various servers. It shows how each component communicates with the others over a network to fulfill user requests. 
+* The diagram gives a clear understanding of how the system will be deployed in a real-world environment.
  
