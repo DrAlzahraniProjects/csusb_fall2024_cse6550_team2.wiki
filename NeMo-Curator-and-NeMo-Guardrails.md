@@ -1,12 +1,12 @@
 # **NeMo Curator and Guardrails for the Academic Chatbot Advisor Project**
 
-This page details the role of **NeMo Curator and Guardrails** in the development of our Academic Chatbot Advisor. These components are crucial for ensuring the chatbot's conversational accuracy, adherence to guidelines, and maintaining the intended functionality.
+This page details the role of [NeMo Curator and Guardrails](https://www.nvidia.com/en-us/ai-data-science/products/nemo/) in the development of our Academic Chatbot Advisor. These components are crucial for ensuring the chatbot's conversational accuracy, adherence to guidelines, and maintaining the intended functionality.
 
 ---
 
 ### **What is NeMo Curator?**
 
-NeMo Curator is part of **NVIDIA’s NeMo (Neural Modules) framework**. It offers a suite of tools for building, curating, and deploying conversational AI models. NeMo Curator allows us to fine-tune pre-trained language models, adapt them to specific use cases, and improve the chatbot’s ability to provide contextually accurate academic advice.
+[NeMo Curator](https://developer.nvidia.com/blog/curating-trillion-token-datasets-introducing-nemo-data-curator/) is part of [NVIDIA’s NeMo (Neural Modules) framework](https://docs.nvidia.com/nemo-framework/user-guide/latest/nemotoolkit/core/neural_modules.html) . It offers a suite of tools for building, curating, and deploying conversational AI models. NeMo Curator allows us to fine-tune pre-trained language models, adapt them to specific use cases, and improve the chatbot’s ability to provide contextually accurate academic advice.
 
 ---
 
@@ -30,8 +30,8 @@ In the context of our project, NeMo Curator is used to:
 
 ---
 
-### **What are Guardrails?**
-Guardrails are the mechanisms in place to ensure the safety, reliability, and compliance of the chatbot's interactions. In AI-driven systems, especially ones providing academic advice, guardrails are essential to avoid providing incorrect or misleading information.
+### **What are NeMo Guardrails?**
+[NeMo Guardrails](https://docs.nvidia.com/nemo/guardrails/index.html) are the mechanisms in place to ensure the safety, reliability, and compliance of the chatbot's interactions. In AI-driven systems, especially ones providing academic advice, guardrails are essential to avoid providing incorrect or misleading information.
 
 ---
 
@@ -72,9 +72,11 @@ Implementing guardrails is crucial for:
 Phase 1 - Basic Guardrails:
 Implement guardrails for accuracy and ethics.
 Fine-tune models using NeMo Curator on general academic queries.
+
 Phase 2 - Advanced Guardrails:
 Extend guardrails to ensure policy compliance.
 Use NeMo Curator for complex academic scenarios like course planning and GPA calculation.
+
 Phase 3 - Continuous Improvement:
 Continuously update the guardrails and retrain models using NeMo Curator as more student data and feedback are collected.
 
@@ -88,10 +90,23 @@ We welcome contributions from team members to improve the functionality and safe
 ### **Useful Links:**
 Project Repository: 
 ```bash
-(https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team2)
+https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team2
 ```
-[NeMo Curator Documentation](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team2/wiki/NeMo-Curator-and-NeMo-Guardrails/_edit#)
-[Guardrails Documentation](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team2/wiki/NeMo-Curator-and-NeMo-Guardrails/_edit#)
-[Contribution Guidelines](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team2/wiki/NeMo-Curator-and-NeMo-Guardrails/_edit#)
-[Academic Advisor Chatbot Introduction](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team2/wiki/NeMo-Curator-and-NeMo-Guardrails/introduction)
+
+NeMo Curator Documentation:
+```bash
+https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team2/wiki/NeMo-Curator-and-NeMo-Guardrails/_edit#
+```
+
+Contribution Guidelines:
+```bash
+https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team2/wiki/NeMo-Curator-and-NeMo-Guardrails/_edit#
+```
+
+Academic Advisor Chatbot Introduction:
+```bash
+https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team2/wiki/NeMo-Curator-and-NeMo-Guardrails/introduction
+```
+---
+
 This section of the wiki outlines the importance of NeMo Curator and Guardrails in making the chatbot both effective and reliable for academic advising at CSUSB.
