@@ -10,6 +10,9 @@
      * Rate Limiting
        * A user will be restricted to 10 questions per minute. If the limit is exceeded, the user will receive the following message
        * Error Message
+       '''bash
+          
+          
 
 
 ## Installation and Configuration for DoS Simulation
