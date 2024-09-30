@@ -5,5 +5,13 @@
 [Troubleshooting](#Troubleshooting)<br/>
 
 ## Installation steps
+1.Download ZAP
+ * Go to the OWASP ZAP Downloads page
+ * Choose the appropriate installer for your operating system:
+    * Windows: .exe
+    * Mac: .dmg
+    * Linux: .tar.gz
+
+
 
 
