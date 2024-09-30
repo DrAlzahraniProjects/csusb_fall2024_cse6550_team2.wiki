@@ -15,14 +15,11 @@
 ##
 2.Install Zap
 ##
-Windows
+Windows: Run the installer and follow the prompts
 ##
- * Run the installer and follow the prompts
-Mac
+Mac: Open the downloaded .dmg file drag ZAP to the applications folder
 ##
- *Open the downloaded .dmg file drag ZAP to the applications folder
-Linux
-##
+Linux:
 
 
   
