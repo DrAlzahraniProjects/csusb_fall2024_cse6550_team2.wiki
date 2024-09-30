@@ -30,9 +30,9 @@
 ##
 3. Launch ZAP
 ##
-  * Windows: Open ZAP from the start menu
-  * Mac: Launch ZAP from applications
-  * Linux: Run
+ * Windows: Open ZAP from the start menu
+ * Mac: Launch ZAP from applications
+ * Linux: Run
 ##
     ./zap.sh
 ##
