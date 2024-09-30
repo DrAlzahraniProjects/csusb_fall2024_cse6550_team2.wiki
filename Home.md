@@ -33,6 +33,9 @@ The primary objective of the Academic Chatbot Advisor project is to build a conv
 
 4. **Integration with University Systems**: The chatbot will integrate with the university’s academic databases, allowing it to pull information on courses, grades, and student profiles to generate accurate responses.
 
+5. **Enhanced User Experience**: Offering a user-friendly interface accessible from both web and mobile platforms.
+
+
 ---
 
 ## **Scope**
@@ -66,13 +69,6 @@ The chatbot provides **24/7 academic assistance**, helping students make informe
 - **Personalized Assistance**: Tailored recommendations based on student academic records and history.
 - **GPA Calculation**: Provides real-time GPA calculations based on student grades.
 - **Integration with University Systems**: Securely accesses academic databases to offer personalized advice.
-
----
-
-## **Objectives of the Project**
-1. **Immediate Academic Support**: Providing instant responses to common academic queries, reducing the need for in-person advisor meetings.
-2. **Automation of Routine Queries**: Alleviating the workload on academic advisors by automating responses to frequently asked questions.
-3. **Enhanced User Experience**: Offering a user-friendly interface accessible from both web and mobile platforms.
 
 ---
 
