@@ -1,5 +1,1 @@
 Installation
-Configuration
-Implementation
-Usage
-Troubleshooting
