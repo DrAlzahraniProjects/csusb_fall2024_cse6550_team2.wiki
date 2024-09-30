@@ -31,6 +31,9 @@ System Architecture Diagram: An overview of the entire system, detailing how sub
 
 <img width="668" alt="image" src="https://github.com/user-attachments/assets/823eca70-fe9d-4b63-8c36-2b33008a6111"></br>
 
+4. System architecture diagram:<br/>
+<img width="956" alt="image" src="https://github.com/user-attachments/assets/7e1319be-a44c-4a5c-99d3-6f9b70fc3732"> <br/>
+
 ## Usage:<br/>
 ###  High level architecture diagram:
 * To create a High-Level Architecture Diagram for the Academic Advisor Chatbot, we'll focus on illustrating the main components of the system and their interactions. 
@@ -42,3 +45,6 @@ System Architecture Diagram: An overview of the entire system, detailing how sub
 * Deployment Level Architecture Diagram represents the physical deployment of the chatbot's components across various servers. It shows how each component communicates with the others over a network to fulfill user requests. 
 * The diagram gives a clear understanding of how the system will be deployed in a real-world environment.
  
+###  System architecture diagram:
+* System Architecture Diagram gives a comprehensive view of the overall system design, showcasing the major components and how they interact with each other in terms of data flow and control. 
+* In the Academic Advisor Chatbot, the diagram would highlight the user interaction, core subsystems (chatbot, NLP engine, databases), and external APIs or services involved in delivering functionality.
