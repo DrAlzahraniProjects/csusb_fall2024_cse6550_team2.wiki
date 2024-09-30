@@ -12,8 +12,7 @@
        * Error Message
 
        ```bash
-          "You’ve reached the limit of 10 questions per minute because the server has limited resources. Please try again in 3 minutes."
-```
+          "You’ve reached the limit of 10 questions per minute because the server has limited resources. Please try again in 3 minutes."```
 ## Installation and Configuration for DoS Simulation
 * Tools
      * Apache JMeter
