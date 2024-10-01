@@ -56,11 +56,63 @@
    sudo iptables-save > /etc/iptables/rules.v4
 ```
 Replace ```<malicious_ip> ```with the actual IP address you want to block.
-   
+Option 2: Blocking IPs with Nginx
+Nginx can also block specific IPs by adding the following to your server configuration:
+```python
+   server {
+    listen 80;
+    server_name your-chatbot-url.com;
 
+    # Block malicious IPs
+    deny 192.168.1.100;  # Example IP
 
+    location /api/chat {
+        proxy_pass http://backend_chatbot_server;
+    }
+}
+```
+After modifying the Nginx configuration, reload it:
+```bash
+   sudo nginx -s reload
+```
+Auto-Scaling Infrastructure (AWS Example)
+If your chatbot is deployed on AWS (e.g., EC2 instances), you can use AWS Auto Scaling to handle increased traffic during a DoS attack by automatically adding more instances when needed.
 
+Step 1: Set Up Auto Scaling on AWS
+Create an EC2 Auto Scaling Group:
 
+Open the EC2 Auto Scaling console in AWS.
+Create a Launch Template or Launch Configuration for your chatbot server (ensure the necessary configurations like security groups and IAM roles are set).
+Create an Auto Scaling Group using this launch configuration or template.
+Set Scaling Policies:
+
+Configure a scaling policy that adds instances when CPU utilization exceeds a certain threshold (e.g., 80%).
+Example AWS CLI command to create a scaling policy:
+```bash
+aws autoscaling put-scaling-policy \
+    --auto-scaling-group-name chatbot-asg \
+    --policy-name scale-out \
+    --scaling-adjustment 2 \
+    --adjustment-type ChangeInCapacity
+```
+CloudWatch Alarm for Auto Scaling:
+
+Set up CloudWatch alarms that monitor CPU usage and trigger the scaling policies.
+Example AWS CLI command to create a CloudWatch alarm
+```bash
+   aws cloudwatch put-metric-alarm \
+    --alarm-name high-cpu-alarm \
+    --metric-name CPUUtilization \
+    --namespace AWS/EC2 \
+    --statistic Average \
+    --period 300 \
+    --threshold 80 \
+    --comparison-operator GreaterThanThreshold \
+    --evaluation-periods 2 \
+    --alarm-actions arn:aws:autoscaling:us-west-2:123456789012:scalingPolicy:your-policy-id:autoScalingGroupName/chatbot-asg:policyName/scale-out
+```
+Auto-Scaling Down
+* Create a separate scaling policy to reduce the number of instances when CPU utilization drops below a threshold (e.g., 40%).
 
 
 
