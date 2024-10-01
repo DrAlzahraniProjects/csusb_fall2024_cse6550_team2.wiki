@@ -18,10 +18,8 @@
      * Logging and Monitoring
        * Logs of all requests will be stored, and traffic monitoring tools will be used to detect anomalies or potential DoS attacks   
 ## Implementation and Configuration
-* Tools
-     * Apache JMeter
-     * Hping3
-     * Python-based HTTP request flood
+* Code Examples to Mitigate a DoS Attack
+  To mitigate a DoS attack, you can implement rate limiting, blocking malicious IPs, and scaling infrastructure. Below are code examples for each mitigation strategy, focusing on web servers (e.g., Nginx, AWS, and Linux firewalls)
 * Rate Limiting Implementation
   Below is the implementation for rate limiting using Flask and Flask-Limiter to prevent DoS attacks
 ```python
@@ -47,6 +45,9 @@
     if __name__ == "__main__":
         app.run(host="0.0.0.0", port=5002)
 ```
+* Deploy Web Application Firewall (WAF)
+  It can filter and block malicious traffic before it reaches your chatbot
+    * 
 
 
    
