@@ -1,11 +1,11 @@
 # Installation
-To install Burp Suite Community Edition, follow these steps:
-Download
+ To install Burp Suite Community Edition, follow these steps:
+## Download
 
     Visit the [Burp Suite Downloads page](https://portswigger.net/burp/communitydownload).
     Choose the appropriate version for your operating system (Windows, macOS, or Linux).
 
-Installation Steps
+## Installation Steps
 For Windows:
 
     Download the installer.
