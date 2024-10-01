@@ -1,34 +1,117 @@
-### **Introduction**
-This project focuses on developing an AI chatbot using Retrieval-Augmented Generation (RAG) techniques, designed for use in academic settings like IT support and academic advising. Hosted on GitHub, the platform enables version control, collaboration, and continuous improvement. The chatbot will be deployed using Docker for seamless cross-platform integration, ensuring efficient development and deployment.
+### **1. Codespace**
+- **Purpose:** Cloud-based development environment.
+- **Installation:**
+   - Go to your GitHub repository, click on the `Code` button, and select **Open with Codespaces**.
+- **Configuration:**
+   - Customize your environment by adding a `.devcontainer` folder with the necessary configuration files (e.g., Dockerfile, devcontainer.json).
+- **Implementation:**
+   - Use Codespaces for coding, testing, and debugging directly in the cloud.
+- **Link:** [GitHub Codespaces](https://docs.github.com/en/codespaces)
 
-### **Features**
+---
 
-1. **Codespace**  
-   Codespaces offers a cloud-based development environment. By using this, we ensure that every team member has access to a consistent and pre-configured workspace, minimizing configuration conflicts and environment-related issues.
+### **2. Pages**
+- **Purpose:** Host project documentation and demos.
+- **Installation:**
+   - Go to **Settings** in your repository and enable **GitHub Pages** under the **Pages** section.
+- **Configuration:**
+   - Choose the source branch and folder (e.g., `docs/` or `root`) for Pages.
+- **Implementation:**
+   - Deploy your website using Jekyll, or upload HTML files directly.
+- **Link:** [GitHub Pages](https://docs.github.com/en/pages)
 
-2. **Pages**  
-   GitHub Pages will host the project's website, providing a platform for publishing documentation, demos, and relevant materials, making the project accessible to all stakeholders.
+---
 
-3. **Wiki**  
-   The project Wiki will serve as the repository for all essential documentation, including the Software Requirements Specification (SRS), system architecture, and design prototypes. It will help maintain up-to-date and organized documentation throughout the project lifecycle.
+### **3. Wiki**
+- **Purpose:** Project documentation repository.
+- **Installation:**
+   - Navigate to your repository and click the **Wiki** tab, then click **Create the first page**.
+- **Configuration:**
+   - Organize your Wiki with folders or sections for different aspects of your project.
+- **Implementation:**
+   - Add key documents like SRS, system architecture, etc.
+- **Link:** [GitHub Wiki](https://docs.github.com/en/communities/documenting-your-project-with-wikis)
 
-4. **Copilot Chat**  
-   Copilot Chat will act as an AI-powered real-time coding assistant. It will help developers with code suggestions, debugging assistance, and overall productivity improvements during the development phase.
+---
 
-5. **Copilot X**  
-   Copilot X enhances code completion with AI, making coding tasks more efficient by providing accurate code suggestions and completions. This will significantly speed up development by offering context-aware assistance.
+### **4. Copilot Chat**
+- **Purpose:** Real-time AI-powered coding assistance.
+- **Installation:**
+   - Enable GitHub Copilot in your IDE (VS Code, JetBrains, etc.).
+- **Configuration:**
+   - Adjust Copilot Chat settings in your IDE’s preferences.
+- **Implementation:**
+   - Use the chat window for debugging, code suggestions, and pair programming.
+- **Link:** [GitHub Copilot](https://github.com/features/copilot)
 
-6. **Actions**  
-   GitHub Actions will automate various project workflows, such as Continuous Integration/Continuous Deployment (CI/CD), testing, and code linting. This ensures seamless integration and automated deployment across different environments.
+---
 
-7. **Projects**  
-   GitHub Projects will be used to manage tasks, milestones, and project progress. This feature helps in assigning tasks and tracking progress, ensuring the project stays on schedule and tasks are properly prioritized.
+### **5. Copilot X**
+- **Purpose:** Enhanced AI-based code completion.
+- **Installation:**
+   - Install GitHub Copilot in your IDE.
+- **Configuration:**
+   - Enable and fine-tune settings for specific languages and frameworks.
+- **Implementation:**
+   - Use Copilot X to improve coding productivity by accepting AI suggestions.
+- **Link:** [GitHub Copilot X](https://github.com/features/copilot-x)
 
-8. **Discussions**  
-   GitHub Discussions will serve as a platform for team communication, facilitating Q&A, announcements, brainstorming sessions, and idea sharing. This will encourage collaboration and foster an open dialogue within the team.
+---
 
-9. **Issue Tracking**  
-   Issue tracking will be used to report and track bugs, feature requests, and development tasks. It allows for streamlined task management, ensuring proper prioritization and accountability for ongoing work.
+### **6. Actions**
+- **Purpose:** Automate workflows for CI/CD.
+- **Installation:**
+   - Go to the **Actions** tab in your repository and enable default workflows or create new ones.
+- **Configuration:**
+   - Modify `.github/workflows/` files to set up custom workflows (e.g., build, test, deploy).
+- **Implementation:**
+   - Trigger workflows automatically on `push`, `pull`, or schedule.
+- **Link:** [GitHub Actions](https://docs.github.com/en/actions)
 
-10. **Pull Requests**  
-    Pull requests will be the primary method for submitting, reviewing, and merging code changes into the codebase. This ensures code quality and enables peer reviews before new code is integrated, enhancing the overall robustness of the project.
+---
+
+### **7. Projects**
+- **Purpose:** Task and milestone management.
+- **Installation:**
+   - Access **Projects** under the repository tab, create a new project board.
+- **Configuration:**
+   - Add columns (e.g., Backlog, In Progress, Done) and assign tasks to contributors.
+- **Implementation:**
+   - Use issues, pull requests, and tasks to manage the project lifecycle.
+- **Link:** [GitHub Projects](https://docs.github.com/en/issues/planning-and-tracking-with-projects)
+
+---
+
+### **8. Discussions**
+- **Purpose:** Facilitate team communication.
+- **Installation:**
+   - Enable **Discussions** under the repository’s **Settings**.
+- **Configuration:**
+   - Set up discussion categories (e.g., Announcements, Ideas, Q&A).
+- **Implementation:**
+   - Engage in threaded conversations for collaboration and feedback.
+- **Link:** [GitHub Discussions](https://docs.github.com/en/discussions)
+
+---
+
+### **9. Issue Tracking**
+- **Purpose:** Track bugs, tasks, and features.
+- **Installation:**
+   - Use the **Issues** tab to create and assign issues.
+- **Configuration:**
+   - Configure labels, milestones, and assignees for proper tracking.
+- **Implementation:**
+   - Manage the project’s progress through issues.
+- **Link:** [GitHub Issues](https://docs.github.com/en/issues)
+
+---
+
+### **10. Pull Requests**
+- **Purpose:** Manage code reviews and merges.
+- **Installation:**
+   - Navigate to **Pull Requests** and create a new one from any feature branch.
+- **Configuration:**
+   - Set up branch protection rules to require review before merging.
+- **Implementation:**
+   - Collaborate with peers, conduct reviews, and merge code safely.
+- **Link:** [GitHub Pull Requests](https://docs.github.com/en/pull-requests)
