@@ -14,7 +14,7 @@
 [Feedback and Rating Interface](#feedback-and-rating-interface)<br/>
 
 
-### **Software Requirements Specification (SRS) for Academic Chatbot Advisor**
+# **Software Requirements Specification (SRS) for Academic Chatbot Advisor**
 ---
 for CSE Academic Advisor chatbot
 
