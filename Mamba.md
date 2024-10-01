@@ -10,9 +10,9 @@
 ## Installation
 
 ### Base Image
-We use `python:3.11-slim` as the base image for a lightweight container with necessary Python functionalities:
+We use `python:3.10-slim` as the base image for a lightweight container with necessary Python functionalities:
 ```Dockerfile
-FROM python:3.11-slim
+FROM python:3.10-slim
 ENV DEBIAN_FRONTEND=noninteractive
 ```
 
@@ -44,10 +44,10 @@ Add Mambaforge to the system path:
 ```Dockerfile
 ENV PATH="/root/mambaforge/bin:$PATH"
 ```
-### Create Python 3.11 Environment
+### Create Python 3.10 Environment
 Create a new environment and clean cache:
 ```Dockerfile
-RUN /root/mambaforge/bin/mamba create -n team_env python=3.11 -y && \
+RUN /root/mambaforge/bin/mamba create -n team_env python=3.10 -y && \
     /root/mambaforge/bin/mamba clean --all -f -y
 ```
 ## Implementation
