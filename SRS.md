@@ -14,9 +14,9 @@
 [Feedback and Rating Interface](#feedback-and-rating-interface)<br/>
 
 
-# **Software Requirements Specification (SRS) for Academic Chatbot Advisor**
+# **Software Requirements Specification (SRS) **
 ---
-for CSE Academic Advisor chatbot
+for ## CSE Academic Advisor chatbot
 
 ## Prepared by
 Group Name:  [csusb_fall2024_cse6550_team2](csusb_fall2024_cse6550_team2)
