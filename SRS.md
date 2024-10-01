@@ -15,9 +15,12 @@
 
 
 ### **Software Requirements Specification (SRS) for Academic Chatbot Advisor**
-
 ---
-## Prepared By 
+for CSE Academic Advisor chatbot
+
+## Prepared by
+Group Name: [csusb_fall2024_cse6550_team2](#csusb_fall2024_cse6550_team2)
+
  
 1 | Fnu, Farheen | 008428167@coyote.csusb.edu
 -- | -- | --
@@ -37,6 +40,9 @@
 15 | Hernandez, Jason | 006904216@coyote.csusb.edu
 16 | Kassab, Joseph | 008456845@coyote.csusb.edu
 
+Instructor: - [Dr. Alzahrani](https://www.csusb.edu/profile/alzahran)
+
+Course: CSE 6550: Software Engineer Concepts - Fall 2024
 
 
 ## **Introduction**
