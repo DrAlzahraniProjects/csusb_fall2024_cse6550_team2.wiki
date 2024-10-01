@@ -10,7 +10,7 @@
 2. Download the latest installer (`Docker-Scout-Setup.exe`).
 3. Open Command Prompt and run:
 ##
-       tar -xzf ZAP_2.x.x_Linux.tar.gz
+       docker-scout --version
 
 ## Configuration
 ## Implementation
