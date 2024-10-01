@@ -21,6 +21,15 @@
 
 ## Functional Requirements
 
+The chat Bot displays a box where the user is able enter a series of questions or statements. In the current version the bot can respond to:
+* "hi" with "Hello! How can I support you with your academic goals today?"
+* "hello" with "Hi there! What academic assistance do you need right now?"
+* "bye" with "Goodbye! Don’t hesitate to return if you have more questions."
+* "what can you do" with "I can assist you with academic advising, research topics, and provide study tips. How can I help you?"
+* "help" with "Absolutely! What specific academic challenges are you facing?"
+
+If any other question or statement is entered the bot will respond with "I'm sorry, I don't have an answer for that right now."
+
 ## Metrics Tracking
 Metrics tracking is essential for evaluating the chatbot’s performance and identifying areas for improvement.
 
