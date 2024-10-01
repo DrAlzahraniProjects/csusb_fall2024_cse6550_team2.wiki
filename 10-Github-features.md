@@ -30,7 +30,7 @@
    - Organize your Wiki with folders or sections for different aspects of your project.
 - **Implementation:**
    - Add key documents like SRS, system architecture, etc.
-- **Link:** [GitHub Wiki](https://docs.github.com/en/communities/documenting-your-project-with-wikis)
+- **Link:** [GitHub Wiki](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team2/wiki)
 
 ---
 
@@ -66,7 +66,7 @@
    - Modify `.github/workflows/` files to set up custom workflows (e.g., build, test, deploy).
 - **Implementation:**
    - Trigger workflows automatically on `push`, `pull`, or schedule.
-- **Link:** [GitHub Actions](https://docs.github.com/en/actions)
+- **Link:** [GitHub Actions](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team2/actions/new)
 
 ---
 
@@ -90,7 +90,7 @@
    - Set up discussion categories (e.g., Announcements, Ideas, Q&A).
 - **Implementation:**
    - Engage in threaded conversations for collaboration and feedback.
-- **Link:** [GitHub Discussions](https://docs.github.com/en/discussions)
+- **Link:** [GitHub Discussions](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team2/discussions)
 
 ---
 
@@ -102,7 +102,7 @@
    - Configure labels, milestones, and assignees for proper tracking.
 - **Implementation:**
    - Manage the project’s progress through issues.
-- **Link:** [GitHub Issues](https://docs.github.com/en/issues)
+- **Link:** [GitHub Issues](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team2/issues)
 
 ---
 
@@ -114,4 +114,4 @@
    - Set up branch protection rules to require review before merging.
 - **Implementation:**
    - Collaborate with peers, conduct reviews, and merge code safely.
-- **Link:** [GitHub Pull Requests](https://docs.github.com/en/pull-requests)
+- **Link:** [GitHub Pull Requests](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team2/pulls)
