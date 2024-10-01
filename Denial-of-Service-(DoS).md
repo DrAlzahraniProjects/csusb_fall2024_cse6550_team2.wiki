@@ -18,8 +18,7 @@
      * Logging and Monitoring
        * Logs of all requests will be stored, and traffic monitoring tools will be used to detect anomalies or potential DoS attacks   
 ## Implementation and Configuration
-* Code Examples to Mitigate a DoS Attack
-  To mitigate a DoS attack, you can implement rate limiting, blocking malicious IPs, and scaling infrastructure. Below are code examples for each mitigation strategy, focusing on web servers (e.g., Nginx, AWS, and Linux firewalls)
+   To mitigate a DoS attack, you can implement rate limiting, blocking malicious IPs, and scaling infrastructure. Below are code examples for each mitigation strategy, focusing on web servers (e.g., Nginx, AWS, and Linux firewalls)
 * Rate Limiting Implementation
   Below is the implementation for rate limiting using Flask and Flask-Limiter to prevent DoS attacks
 ```python
