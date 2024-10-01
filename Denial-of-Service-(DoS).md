@@ -52,7 +52,9 @@
    sudo iptables -A INPUT -s <malicious_ip> -j DROP
 ```
   2. Save the IPTables Rules:
+```bash
    sudo iptables-save > /etc/iptables/rules.v4
+```
 Replace ```<malicious_ip> ```with the actual IP address you want to block.
    
 
