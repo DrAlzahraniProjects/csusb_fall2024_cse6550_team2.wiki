@@ -1,50 +1,34 @@
-## Introduction
+### **Introduction**
+This project focuses on developing an AI chatbot using Retrieval-Augmented Generation (RAG) techniques, designed for use in academic settings like IT support and academic advising. Hosted on GitHub, the platform enables version control, collaboration, and continuous improvement. The chatbot will be deployed using Docker for seamless cross-platform integration, ensuring efficient development and deployment.
 
-The project is hosted on GitHub, which facilitates version control, collaboration, and continuous development. The chatbot will be deployed using Docker for efficient cross-platform integration.
+### **10 GitHub Features**
 
-# 10 GitHub Features
+1. **Codespace**  
+   Codespaces offers a cloud-based development environment. By using this, we ensure that every team member has access to a consistent and pre-configured workspace, minimizing configuration conflicts and environment-related issues.
 
-### 1. Codespace
-- **Provides a cloud-based development environment.**
-- We will use Codespaces to ensure all team members have a consistent development setup, reducing configuration and environment issues.
+2. **Pages**  
+   GitHub Pages will host the project's website, providing a platform for publishing documentation, demos, and relevant materials, making the project accessible to all stakeholders.
 
-### 2. Pages
-- **Hosts the project website.**
-- GitHub Pages will be used to publish project documentation, demos, and other relevant materials, making them accessible to stakeholders.
+3. **Wiki**  
+   The project Wiki will serve as the repository for all essential documentation, including the Software Requirements Specification (SRS), system architecture, and design prototypes. It will help maintain up-to-date and organized documentation throughout the project lifecycle.
 
-### 3. Wiki
-- **Used for project documentation.**
-- The wiki will include key documents such as the Software Requirements Specification (SRS), system architecture, and design prototypes to maintain organized and up-to-date documentation.
-[Github Wiki](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team2/wiki)
+4. **Copilot Chat**  
+   Copilot Chat will act as an AI-powered real-time coding assistant. It will help developers with code suggestions, debugging assistance, and overall productivity improvements during the development phase.
 
-### 4. Copilot Chat
-- **AI-powered real-time coding assistance.**
-- Copilot Chat will be utilized to receive code suggestions and debugging help, improving productivity during development.
+5. **Copilot X**  
+   Copilot X enhances code completion with AI, making coding tasks more efficient by providing accurate code suggestions and completions. This will significantly speed up development by offering context-aware assistance.
 
-### 5. Copilot X
-- **Enhances code completion with AI.**
-- Copilot X will assist in writing efficient and accurate code by providing AI-driven suggestions and completions for complex coding tasks.
+6. **Actions**  
+   GitHub Actions will automate various project workflows, such as Continuous Integration/Continuous Deployment (CI/CD), testing, and code linting. This ensures seamless integration and automated deployment across different environments.
 
-### 6. Actions
-- **Automates workflows like CI/CD.**
-- GitHub Actions will be configured to automate testing, linting, and deployment of the chatbot, ensuring smooth and continuous integration across platforms.
+7. **Projects**  
+   GitHub Projects will be used to manage tasks, milestones, and project progress. This feature helps in assigning tasks and tracking progress, ensuring the project stays on schedule and tasks are properly prioritized.
 
+8. **Discussions**  
+   GitHub Discussions will serve as a platform for team communication, facilitating Q&A, announcements, brainstorming sessions, and idea sharing. This will encourage collaboration and foster an open dialogue within the team.
 
-### 7. Projects
-- **Manages tasks and milestones.**
-- We will organize and track our tasks using GitHub Projects, ensuring proper task assignment and progress tracking throughout the project lifecycle.
+9. **Issue Tracking**  
+   Issue tracking will be used to report and track bugs, feature requests, and development tasks. It allows for streamlined task management, ensuring proper prioritization and accountability for ongoing work.
 
-### 8. Discussions
-- **Facilitates team communication.**
-- GitHub Discussions will be used for Q&A, announcements, idea sharing, and feedback, fostering collaboration and keeping everyone informed.
-- [Github Discussion](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team2/discussions)
-
-### 9. Issue Tracking
-- **Tracks bugs, tasks, and enhancements.**
-- Issues will be used to report bugs, request new features, and track development tasks, ensuring smooth task management and prioritization.
-- [Issues Tracking](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team2/issues)
-
-### 10. Pull Requests
-- **Manages code reviews and merges.**
-- Pull requests will be used to propose and review changes to the codebase before merging, ensuring code quality and peer review throughout the project.
-- [Github pull request](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team2/pulls)
+10. **Pull Requests**  
+    Pull requests will be the primary method for submitting, reviewing, and merging code changes into the codebase. This ensures code quality and enables peer reviews before new code is integrated, enhancing the overall robustness of the project.
