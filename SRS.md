@@ -41,12 +41,12 @@
 
 ## **Introduction**
 
-##### **1.1 Background**
+### ** Background**
 The **Academic Chatbot Advisor** project is being developed as part of the course **CSE6550 (Fall 2024)** at **California State University, San Bernardino (CSUSB)**. The project aims to create a virtual assistant using **Natural Language Processing (NLP)** and **Artificial Intelligence (AI)** to assist students in their academic journey. The chatbot is designed to handle routine academic queries, automate responses to frequently asked questions, and provide personalized academic advice based on a student's academic record.
 
 With increasing student numbers and the growing demand for timely academic support, this chatbot will offer 24/7 assistance to reduce the workload on academic advisors and provide students with immediate guidance.
 
-##### **1.2 Objectives**
+### **Objectives**
 The objectives of the Academic Chatbot Advisor are as follows:
 - **Automated Academic Support**: Provide instant responses to common student queries related to courses, graduation requirements, GPA calculation, and academic policies.
 - **Personalized Recommendations**: Tailor advice based on each student’s academic records, helping them choose courses that align with their graduation plan.
@@ -54,7 +54,7 @@ The objectives of the Academic Chatbot Advisor are as follows:
 - **Enhanced User Experience**: Develop a user-friendly interface that allows students to interact easily, either via text or voice, available across multiple platforms (web and mobile).
 - **Data Security and Privacy**: Ensure the protection of student data in compliance with the **Family Educational Rights and Privacy Act (FERPA)**.
 
-##### ** Scope**
+### ** Scope**
 The scope of the project includes:
 - **Core Chatbot Features**: Basic functionality of answering FAQs related to course offerings, academic policies, and university-related information.
 - **Academic Guidance**: The ability to provide personalized academic advice based on the student's current status, completed courses, and future goals.
@@ -65,7 +65,7 @@ The scope of the project includes:
   - **Phase 2**: Integration with university databases for personalized assistance.
   - **Phase 3**: Improvement in natural language understanding and response generation for more complex academic queries.
 
-##### **1.4 Product Overview**
+### **1.4 Product Overview**
 The **Academic Chatbot Advisor** will serve as an accessible virtual assistant to guide students throughout their academic journey. It will help them track their academic progress, choose courses, and calculate their GPA, ensuring they stay on track for graduation. The system will provide real-time, accurate responses, reducing the dependency on human advisors for basic queries.
 
 
