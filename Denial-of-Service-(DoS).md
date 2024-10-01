@@ -46,7 +46,12 @@
 ```
 * Deploy Web Application Firewall (WAF)
   It can filter and block malicious traffic before it reaches your chatbot
-    * 
+  Reload Nginx Configuration
+  1. Block a Specific IP Address
+```bash
+   sudo iptables -A INPUT -s <malicious_ip> -j DROP
+```
+
 
 
    
