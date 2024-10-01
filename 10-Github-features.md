@@ -1,7 +1,7 @@
 ### **Introduction**
 This project focuses on developing an AI chatbot using Retrieval-Augmented Generation (RAG) techniques, designed for use in academic settings like IT support and academic advising. Hosted on GitHub, the platform enables version control, collaboration, and continuous improvement. The chatbot will be deployed using Docker for seamless cross-platform integration, ensuring efficient development and deployment.
 
-### **10 GitHub Features**
+### **Features**
 
 1. **Codespace**  
    Codespaces offers a cloud-based development environment. By using this, we ensure that every team member has access to a consistent and pre-configured workspace, minimizing configuration conflicts and environment-related issues.
