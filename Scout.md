@@ -1,7 +1,12 @@
-[Section 1](#section)<br/>
-[Section 2](#section-2)<br/>
-[Section 3](#section-3)<br/>
+[Installation](#Installation)<br/>
+[configuration](#configuration)<br/>
+[Implementation](#Implementation)<br/>
+[Usage](#Usage)<br/>
+[Troubleshooting](#Troubleshooting)<br/>
 
-## Section 1
-## Section 2
-## Section 3
+## Installation
+## Configuration
+## Implementation
+## Usage
+## Troubleshooting
+
