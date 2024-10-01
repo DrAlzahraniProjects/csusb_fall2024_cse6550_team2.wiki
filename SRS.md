@@ -1,19 +1,3 @@
-[Introduction](#Introduction)<br/>
-[Definitions, Acronyms and Abbreviations](#definitions-acronyms-and-abbreviations)<br/>
-[Functional Requirements](#functional-requirements)<br/>
-[Non-Functional Requirements](#non-functional-requirements)<br/>
-[External Interface Requirements](#external-interface-requirements)<br/>
-[System Overview Diagram](#system-overview-diagram)<br/>
-[Backend Architecture Diagram](#backend-architecture-diagram)<br/>
-[Data Flow Diagram](#data-flow-diagram)<br/>
-[Frontend Architecture Diagram](#frontend-architecture-diagram)<br/>
-[Deployment Diagram](#deployment-diagram)<br/>
-[NGINX and Proxy Setup Diagram](#nginx-and-proxy-setup-diagram)<br/>
-[Main Chatbot UI Layout](#main-chatbot-ui-layout)<br/>
-[Sidebar Design](#sidebar-design)<br/>
-[Feedback and Rating Interface](#feedback-and-rating-interface)<br/>
-
-
 # Software Requirements Specification (SRS) 
 ---
 for **CSE Academic Advisor chatbot**
@@ -43,6 +27,22 @@ Group Name:  [csusb_fall2024_cse6550_team2](csusb_fall2024_cse6550_team2)
 Instructor: - [Dr. Alzahrani](https://www.csusb.edu/profile/alzahran)
 
 Course: CSE 6550: Software Engineer Concepts - Fall 2024
+
+
+[Introduction](#Introduction)<br/>
+[Definitions, Acronyms and Abbreviations](#definitions-acronyms-and-abbreviations)<br/>
+[Functional Requirements](#functional-requirements)<br/>
+[Non-Functional Requirements](#non-functional-requirements)<br/>
+[External Interface Requirements](#external-interface-requirements)<br/>
+[System Overview Diagram](#system-overview-diagram)<br/>
+[Backend Architecture Diagram](#backend-architecture-diagram)<br/>
+[Data Flow Diagram](#data-flow-diagram)<br/>
+[Frontend Architecture Diagram](#frontend-architecture-diagram)<br/>
+[Deployment Diagram](#deployment-diagram)<br/>
+[NGINX and Proxy Setup Diagram](#nginx-and-proxy-setup-diagram)<br/>
+[Main Chatbot UI Layout](#main-chatbot-ui-layout)<br/>
+[Sidebar Design](#sidebar-design)<br/>
+[Feedback and Rating Interface](#feedback-and-rating-interface)<br/>
 
 
 ## Introduction
