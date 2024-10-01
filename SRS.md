@@ -18,10 +18,7 @@
 
 ---
 ## Prepared By 
- <html xmlns:o="urn:schemas-microsoft-com:office:office"
-xmlns:w="urn:schemas-microsoft-com:office:word"
-xmlns:m="http://schemas.microsoft.com/office/2004/12/omml"
-xmlns="http://www.w3.org/TR/REC-html40"><head></head>
+ 
 1 | Fnu, Farheen | 008428167@coyote.csusb.edu
 -- | -- | --
 2 | Kantumuchu, Ajayaman | 008745081@coyote.csusb.edu
