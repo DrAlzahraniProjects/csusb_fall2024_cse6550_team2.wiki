@@ -6,19 +6,19 @@
     Choose the appropriate version for your operating system (Windows, macOS, or Linux).
 
 ## Installation Steps
-For Windows:
+### For Windows:
 
     Download the installer.
     Run the installer and follow the on-screen prompts.
     Launch Burp Suite from the Start menu.
 
-For macOS:
+### For macOS:
 
     Download the .dmg file.
     Open the .dmg file and drag Burp Suite to the Applications folder.
     Launch Burp Suite from Applications.
 
-For Linux:
+### For Linux:
 
     Download the .sh file.
 
