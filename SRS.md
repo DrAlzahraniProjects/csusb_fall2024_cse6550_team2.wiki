@@ -37,7 +37,7 @@
 15 | Hernandez, Jason | 006904216@coyote.csusb.edu
 16 | Kassab, Joseph | 008456845@coyote.csusb.edu
 
-</html>
+
 
 ## **Introduction**
 
