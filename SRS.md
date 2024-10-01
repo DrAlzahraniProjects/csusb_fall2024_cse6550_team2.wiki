@@ -17,6 +17,30 @@
 ### **Software Requirements Specification (SRS) for Academic Chatbot Advisor**
 
 ---
+## Prepared By 
+ <html xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:w="urn:schemas-microsoft-com:office:word"
+xmlns:m="http://schemas.microsoft.com/office/2004/12/omml"
+xmlns="http://www.w3.org/TR/REC-html40"><head></head>
+1 | Fnu, Farheen | 008428167@coyote.csusb.edu
+-- | -- | --
+2 | Kantumuchu, Ajayaman | 008745081@coyote.csusb.edu
+3 | Kandikatla, Prasanth | 008480414@coyote.csusb.edu
+4 | Godugu, Arun | 008744938@coyote.csusb.edu
+5 | Hernandez, Jesse | 006904242@coyote.csusb.edu
+6 | Karamchedu, Shreya | 008765504@coyote.csusb.edu
+7 | Ketha, Shishir | 008745094@coyote.csusb.edu
+8 | Gurram, Vishnu | 008744977@coyote.csusb.edu
+9 | Erigela, Sandhya | 008460966@coyote.csusb.edu
+10 | Kanneti, Vedakshari | 008473017@coyote.csusb.edu
+11 | Gummalla, Jahnavi | 008771978@coyote.csusb.edu
+12 | Kabyo, Siyamul | 008154348@coyote.csusb.edu
+13 | Gorrepati, Abhishek | 008769027@coyote.csusb.edu
+14 | Jakkampudi, Sujana | 008424761@coyote.csusb.edu
+15 | Hernandez, Jason | 006904216@coyote.csusb.edu
+16 | Kassab, Joseph | 008456845@coyote.csusb.edu
+
+</html>
 
 ## **Introduction**
 
@@ -33,7 +57,7 @@ The objectives of the Academic Chatbot Advisor are as follows:
 - **Enhanced User Experience**: Develop a user-friendly interface that allows students to interact easily, either via text or voice, available across multiple platforms (web and mobile).
 - **Data Security and Privacy**: Ensure the protection of student data in compliance with the **Family Educational Rights and Privacy Act (FERPA)**.
 
-##### **1.3 Scope**
+##### ** Scope**
 The scope of the project includes:
 - **Core Chatbot Features**: Basic functionality of answering FAQs related to course offerings, academic policies, and university-related information.
 - **Academic Guidance**: The ability to provide personalized academic advice based on the student's current status, completed courses, and future goals.
@@ -47,11 +71,6 @@ The scope of the project includes:
 ##### **1.4 Product Overview**
 The **Academic Chatbot Advisor** will serve as an accessible virtual assistant to guide students throughout their academic journey. It will help them track their academic progress, choose courses, and calculate their GPA, ensuring they stay on track for graduation. The system will provide real-time, accurate responses, reducing the dependency on human advisors for basic queries.
 
----
-
-This SRS document outlines the project's objectives, scope, and key functionalities, helping to guide the development of the chatbot throughout the course of **CSE6550 (Fall 2024)**. As the project progresses, future enhancements will focus on expanding the chatbot's capabilities, including integration with predictive analytics for long-term academic and career planning. 
-
-Feel free to check out the latest progress on the project [here](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team2).
 
 
 # Definitions, Acronyms, and Abbreviations
