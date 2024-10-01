@@ -71,7 +71,7 @@ The scope of the project includes:
   - **Phase 2**: Integration with university databases for personalized assistance.
   - **Phase 3**: Improvement in natural language understanding and response generation for more complex academic queries.
 
-### **1.4 Product Overview**
+## Product Overview
 The **Academic Chatbot Advisor** will serve as an accessible virtual assistant to guide students throughout their academic journey. It will help them track their academic progress, choose courses, and calculate their GPA, ensuring they stay on track for graduation. The system will provide real-time, accurate responses, reducing the dependency on human advisors for basic queries.
 
 
