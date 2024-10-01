@@ -45,9 +45,9 @@ Instructor: - [Dr. Alzahrani](https://www.csusb.edu/profile/alzahran)
 Course: CSE 6550: Software Engineer Concepts - Fall 2024
 
 
-## **Introduction**
+## Introduction
 
-### ** Background**
+### Background
 The **Academic Chatbot Advisor** project is being developed as part of the course **CSE6550 (Fall 2024)** at **California State University, San Bernardino (CSUSB)**. The project aims to create a virtual assistant using **Natural Language Processing (NLP)** and **Artificial Intelligence (AI)** to assist students in their academic journey. The chatbot is designed to handle routine academic queries, automate responses to frequently asked questions, and provide personalized academic advice based on a student's academic record.
 
 With increasing student numbers and the growing demand for timely academic support, this chatbot will offer 24/7 assistance to reduce the workload on academic advisors and provide students with immediate guidance.
