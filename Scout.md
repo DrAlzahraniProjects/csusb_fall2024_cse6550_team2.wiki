@@ -38,6 +38,48 @@
      docker-scout --version
       
 ## Configuration
+Before configuring Docker Scout, ensure you have the following
+1. Docker Scout Installed: Make sure Docker Scout is already installed on your system
+2. Docker Engine Running: Docker Scout requires the Docker Engine to be running. 
+3. Verify by executing using following command in command prompt
+##
+    docker-scout --version
+**Windows:**
+1.Edit Docker\scout\config.yaml:
+##
+   enableTelemetry: true
+   updateFrequency: daily
+   scanOnBuild: true
+2. Authentication:
+##
+   apiKey: YOUR_API_KEY_HERE
+3. Set environment variables in PowerShell:
+##
+  $env:DOCKER_SCOUT_API_KEY = "YOUR_API_KEY_HERE"
+**macOS:**
+1. Modify ~/Library/Application Support/Docker/scout/config.yaml with the following settings:
+##
+  enableTelemetry: true
+  updateFrequency: daily
+  scanOnBuild: true
+2. Authentication:
+##
+  apiKey: YOUR_API_KEY_HERE
+3.Set environment variables in your shell profile (~/.zshrc or ~/.bash_profile):
+##
+  export DOCKER_SCOUT_API_KEY="YOUR_API_KEY_HERE"
+**Linux:**
+1. Update the config file located at ~/.docker/scout/config.yaml:
+##
+  enableTelemetry: true
+  updateFrequency: daily
+  scanOnBuild: true
+2. Authentication:
+##
+  apiKey: YOUR_API_KEY_HERE
+3. environment variables in .bashrc or .zshrc:
+##
+  export DOCKER_SCOUT_API_KEY="YOUR_API_KEY_HERE"
 ## Implementation
 ## Usage
 ## Troubleshooting
