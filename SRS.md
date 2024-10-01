@@ -1,6 +1,6 @@
 [Introduction](#Introduction)<br/>
 [Definitions, Acronyms and Abbreviations](#definitions-acronyms-and-abbreviations)<br/>
-[Funtional Requirements](#funtional-requirements)<br/>
+[Functional Requirements](#functional-requirements)<br/>
 [Non-Functional Requirements](#non-functional-requirements)<br/>
 [External Interface Requirements](#external-interface-requirements)<br/>
 
@@ -10,7 +10,7 @@
 * SRS: Software Requirements Specification
 * AI: Artificial Intelligence
 * FR: Functional Requirement
-* NFR: Non-funtional Requirment
+* NFR: Non-functional Requirement
 * RAG (Retrieval-Augmented Generation): A chatbot architecture that retrieves external information to generate answers.
 * Docker: A tool for creating and running containers to deploy applications.
 * UI: User Interface.
