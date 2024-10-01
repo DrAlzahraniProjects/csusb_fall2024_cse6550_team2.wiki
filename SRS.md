@@ -13,7 +13,7 @@
 [Sidebar Design](#sidebar-design)<br/>
 [Feedback and Rating Interface](#feedback-and-rating-interface)<br/>
 
-## Definitions, Acronyms, and Abbreviations
+# Definitions, Acronyms, and Abbreviations
 
 * SRS: Software Requirements Specification
 * AI: Artificial Intelligence
@@ -29,7 +29,7 @@
 * ZAP: Zed Attack Proxy 
 
 
-## Functional Requirements
+# Functional Requirements
 
 The chat Bot displays a box where the user is able enter a series of questions or statements. In the current version the bot can respond to:
 * "hi" with "Hello! How can I support you with your academic goals today?"
@@ -94,7 +94,7 @@ Users will be guided on how to rate chatbot responses, with real-time feedback l
 ### Troubleshooting
 If users experience issues like ratings not being stored or incorrect data appearing in reports, this section will provide steps to resolve them. The guide includes troubleshooting server-side storage issues, UI glitches, and incorrect configuration settings. The focus is on helping users and administrators quickly resolve feedback-related issues, ensuring minimal disruption to user interactions.
 
-## Non-Functional Requirements
+# Non-Functional Requirements
 
 ### Performance
 - The chatbot must respond to user queries within 2-3 seconds.
