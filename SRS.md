@@ -60,7 +60,7 @@ The objectives of the Academic Chatbot Advisor are as follows:
 - **Enhanced User Experience**: Develop a user-friendly interface that allows students to interact easily, either via text or voice, available across multiple platforms (web and mobile).
 - **Data Security and Privacy**: Ensure the protection of student data in compliance with the **Family Educational Rights and Privacy Act (FERPA)**.
 
-### ** Scope**
+### Scope
 The scope of the project includes:
 - **Core Chatbot Features**: Basic functionality of answering FAQs related to course offerings, academic policies, and university-related information.
 - **Academic Guidance**: The ability to provide personalized academic advice based on the student's current status, completed courses, and future goals.
