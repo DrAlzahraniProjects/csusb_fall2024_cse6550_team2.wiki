@@ -2,6 +2,16 @@
 [Conversation History](#conversation-history)<br/>
 [Rating System](#rating-system)<br/>
 [Non-Functional Requirements](#non-functional-requirements)<br/>
+
+## Definitions, Acronyms, and Abbreviations
+
+* RAG (Retrieval-Augmented Generation): A chatbot architecture that retrieves external information to generate answers.
+* Docker: A tool for creating and running containers to deploy applications.
+* UI: User Interface.
+* NLP: Natural Language Processing, a field of AI that deals with the interaction between computers and human languages.
+* API: Application Programming Interface, a set of functions and procedures for building software.
+
+
 ## Functional Requirements
 
 ## Metrics Tracking
