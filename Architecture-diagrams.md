@@ -20,18 +20,22 @@ System Architecture Diagram: An overview of the entire system, detailing how sub
 ## Implementation:
 1. High-Level Architecture Diagram/component level:
 <br/>
+Focus: Components or modules of a system and their relationships<br/>
 
 <img width="917" alt="image" src="https://github.com/user-attachments/assets/3c879b3a-8d54-4461-a4cc-aeacbbf67a76"><br/>
 
 2. Data Flow Diagram: <br/>
+Focus: The Data Flow Diagram (DFD) shows how data flows between the different components of the system. <br/>
 
 <img width="713" alt="image" src="https://github.com/user-attachments/assets/0bc4bfd8-3129-4358-b1a9-8de61053c6b7"> <br/>
 
 3. Deployment diagram:<br/>
+Focus: The deployment diagram outlines the infrastructure setup, highlighting where the chatbot and its components are hosted and deployed<br/>
 
 <img width="668" alt="image" src="https://github.com/user-attachments/assets/823eca70-fe9d-4b63-8c36-2b33008a6111"></br>
 
 4. System architecture diagram:<br/>
+Focus: This System Architecture Diagram provides a high-level view of the entire architecture for the Academic Advisor Chatbot, detailing how different components interact and communicate.
 
 <img width="956" alt="image" src="https://github.com/user-attachments/assets/7e1319be-a44c-4a5c-99d3-6f9b70fc3732"> <br/>
 
