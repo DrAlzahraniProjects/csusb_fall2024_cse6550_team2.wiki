@@ -1,7 +1,7 @@
 1. [Codespace](#codespace)<br/>
 2. [Pages](#pages)<br/>
 3. [Wiki](#wiki)<br/>
-
+4. [Copilot Chat](#copilot-chat)<br/>
 ---
 ## **1. Codespace**
 - **Purpose:** Cloud-based development environment.
