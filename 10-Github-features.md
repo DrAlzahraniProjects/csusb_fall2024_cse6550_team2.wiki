@@ -3,7 +3,7 @@
 3. [Wiki](#wiki)<br/>
 4. [Copilot Chat](#copilot-chat)<br/>
 ---
-## **1. Codespace**
+## Codespace
 - **Purpose:** Cloud-based development environment.
 - **Installation:**
    - Go to your GitHub repository, click on the `Code` button, and select **Open with Codespaces**.
@@ -15,7 +15,7 @@
 
 ---
 
-## **2. Pages**
+## Pages
 - **Purpose:** Host project documentation and demos.
 - **Installation:**
    - Go to **Settings** in your repository and enable **GitHub Pages** under the **Pages** section.
