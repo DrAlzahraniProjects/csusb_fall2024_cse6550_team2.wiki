@@ -1,7 +1,9 @@
-[Codespace](#codespace)<br/>
-[Pages](#pages)<br/>
+1.[Codespace](#codespace)<br/>
+2.[Pages](#pages)<br/>
+3.[Wiki](#wiki)<br/>
+
 ---
-### **1. Codespace**
+## **1. Codespace**
 - **Purpose:** Cloud-based development environment.
 - **Installation:**
    - Go to your GitHub repository, click on the `Code` button, and select **Open with Codespaces**.
@@ -13,7 +15,7 @@
 
 ---
 
-### **2. Pages**
+## **2. Pages**
 - **Purpose:** Host project documentation and demos.
 - **Installation:**
    - Go to **Settings** in your repository and enable **GitHub Pages** under the **Pages** section.
@@ -25,7 +27,7 @@
 
 ---
 
-### **3. Wiki**
+## **3. Wiki**
 - **Purpose:** Project documentation repository.
 - **Installation:**
    - Navigate to your repository and click the **Wiki** tab, then click **Create the first page**.
@@ -37,7 +39,7 @@
 
 ---
 
-### **4. Copilot Chat**
+## **4. Copilot Chat**
 - **Purpose:** Real-time AI-powered coding assistance.
 - **Installation:**
    - Enable GitHub Copilot in your IDE (VS Code, JetBrains, etc.).
@@ -49,7 +51,7 @@
 
 ---
 
-### **5. Copilot X**
+## **5. Copilot X**
 - **Purpose:** Enhanced AI-based code completion.
 - **Installation:**
    - Install GitHub Copilot in your IDE.
@@ -61,7 +63,7 @@
 
 ---
 
-### **6. Actions**
+## **6. Actions**
 - **Purpose:** Automate workflows for CI/CD.
 - **Installation:**
    - Go to the **Actions** tab in your repository and enable default workflows or create new ones.
@@ -73,7 +75,7 @@
 
 ---
 
-### **7. Projects**
+## **7. Projects**
 - **Purpose:** Task and milestone management.
 - **Installation:**
    - Access **Projects** under the repository tab, create a new project board.
@@ -85,7 +87,7 @@
 
 ---
 
-### **8. Discussions**
+## **8. Discussions**
 - **Purpose:** Facilitate team communication.
 - **Installation:**
    - Enable **Discussions** under the repository’s **Settings**.
@@ -97,7 +99,7 @@
 
 ---
 
-### **9. Issue Tracking**
+## **9. Issue Tracking**
 - **Purpose:** Track bugs, tasks, and features.
 - **Installation:**
    - Use the **Issues** tab to create and assign issues.
@@ -109,7 +111,7 @@
 
 ---
 
-### **10. Pull Requests**
+## **10. Pull Requests**
 - **Purpose:** Manage code reviews and merges.
 - **Installation:**
    - Navigate to **Pull Requests** and create a new one from any feature branch.
