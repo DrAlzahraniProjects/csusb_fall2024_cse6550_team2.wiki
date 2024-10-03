@@ -2,7 +2,14 @@
 2. [Pages](#pages)<br/>
 3. [Wiki](#wiki)<br/>
 4. [Copilot Chat](#copilot-chat)<br/>
+5. [Copilot X](#copilot-x)<br/>
+6. [Actions](#actions)<br/>
+7. [Projects](#projects)<br/>
+8. [ Discussions](#discussions)<br/>
+9. [ Issue Tracking](#issue-tracking)<br/>
+10. [Pull Requests](#pull-requests)<br/>
 ---
+
 ## Codespace
 - **Purpose:** Cloud-based development environment.
 - **Installation:**
@@ -27,7 +34,7 @@
 
 ---
 
-## **3. Wiki**
+## Wiki
 - **Purpose:** Project documentation repository.
 - **Installation:**
    - Navigate to your repository and click the **Wiki** tab, then click **Create the first page**.
@@ -39,7 +46,7 @@
 
 ---
 
-## **4. Copilot Chat**
+## Copilot Chat
 - **Purpose:** Real-time AI-powered coding assistance.
 - **Installation:**
    - Enable GitHub Copilot in your IDE (VS Code, JetBrains, etc.).
@@ -51,7 +58,7 @@
 
 ---
 
-## **5. Copilot X**
+## Copilot X
 - **Purpose:** Enhanced AI-based code completion.
 - **Installation:**
    - Install GitHub Copilot in your IDE.
@@ -63,7 +70,7 @@
 
 ---
 
-## **6. Actions**
+## Actions
 - **Purpose:** Automate workflows for CI/CD.
 - **Installation:**
    - Go to the **Actions** tab in your repository and enable default workflows or create new ones.
@@ -75,7 +82,7 @@
 
 ---
 
-## **7. Projects**
+## Projects
 - **Purpose:** Task and milestone management.
 - **Installation:**
    - Access **Projects** under the repository tab, create a new project board.
@@ -87,7 +94,7 @@
 
 ---
 
-## **8. Discussions**
+## Discussions
 - **Purpose:** Facilitate team communication.
 - **Installation:**
    - Enable **Discussions** under the repository’s **Settings**.
@@ -99,7 +106,7 @@
 
 ---
 
-## **9. Issue Tracking**
+## Issue Tracking
 - **Purpose:** Track bugs, tasks, and features.
 - **Installation:**
    - Use the **Issues** tab to create and assign issues.
@@ -111,7 +118,7 @@
 
 ---
 
-## **10. Pull Requests**
+## Pull Requests
 - **Purpose:** Manage code reviews and merges.
 - **Installation:**
    - Navigate to **Pull Requests** and create a new one from any feature branch.
