@@ -20,7 +20,6 @@
    - Use Codespaces for coding, testing, and debugging directly in the cloud.
 - **Link:** [GitHub Codespaces](https://docs.github.com/en/codespaces)
 
----
 
 ## Pages
 - **Purpose:** Host project documentation and demos.
@@ -32,7 +31,7 @@
    - Deploy your website using Jekyll, or upload HTML files directly.
 - **Link:** [GitHub Pages](https://docs.github.com/en/pages)
 
----
+
 
 ## Wiki
 - **Purpose:** Project documentation repository.
@@ -44,7 +43,6 @@
    - Add key documents like SRS, system architecture, etc.
 - **Link:** [GitHub Wiki](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team2/wiki)
 
----
 
 ## Copilot Chat
 - **Purpose:** Real-time AI-powered coding assistance.
@@ -56,7 +54,6 @@
    - Use the chat window for debugging, code suggestions, and pair programming.
 - **Link:** [GitHub Copilot](https://github.com/features/copilot)
 
----
 
 ## Copilot X
 - **Purpose:** Enhanced AI-based code completion.
@@ -68,7 +65,6 @@
    - Use Copilot X to improve coding productivity by accepting AI suggestions.
 - **Link:** [GitHub Copilot X](https://github.com/features/copilot-x)
 
----
 
 ## Actions
 - **Purpose:** Automate workflows for CI/CD.
@@ -80,7 +76,6 @@
    - Trigger workflows automatically on `push`, `pull`, or schedule.
 - **Link:** [GitHub Actions](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team2/actions/new)
 
----
 
 ## Projects
 - **Purpose:** Task and milestone management.
@@ -92,7 +87,6 @@
    - Use issues, pull requests, and tasks to manage the project lifecycle.
 - **Link:** [GitHub Projects](https://docs.github.com/en/issues/planning-and-tracking-with-projects)
 
----
 
 ## Discussions
 - **Purpose:** Facilitate team communication.
@@ -116,7 +110,6 @@
    - Manage the project’s progress through issues.
 - **Link:** [GitHub Issues](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team2/issues)
 
----
 
 ## Pull Requests
 - **Purpose:** Manage code reviews and merges.
