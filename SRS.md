@@ -3,7 +3,7 @@
 for **CSE Academic Advisor chatbot**
 
 ## Prepared by
-Group Name:  [csusb_fall2024_cse6550_team2](csusb_fall2024_cse6550_team2)
+Group Name: [csusb_fall2024_cse6550_team2](#csusb_fall2024_cse6550_team2)
 
  
 S.No | Name | Email
