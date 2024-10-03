@@ -8,7 +8,6 @@
 8. [ Discussions](#discussions)<br/>
 9. [ Issue Tracking](#issue-tracking)<br/>
 10. [Pull Requests](#pull-requests)<br/>
----
 
 ## Codespace
 - **Purpose:** Cloud-based development environment.
