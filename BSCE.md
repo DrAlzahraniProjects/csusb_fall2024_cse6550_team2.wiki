@@ -1,12 +1,12 @@
 # Table of contents
-1. Installation
-2. Configuration
-3. Usage
-4. Troubleshooting
-5. Resources
+1. [Installation](#installation)<br/>
+2. [Configuration](#configuration)<br/>
+3. [Usage](#usage)<br/>
+4. [Troubleshooting](#troubleshooting)<br/>
+5. [Resources](#resources)<br/>
 
 
-# Installation
+## Installation
  To install Burp Suite Community Edition, follow these steps:
 ## Download
 
@@ -38,7 +38,7 @@ Choose the appropriate version for your operating system (Windows, macOS, or Lin
 
 Follow the on-screen instructions to complete the installation.
 
-# Configuration
+## Configuration
 
 After installation, you need to configure Burp Suite to effectively use its features.
 Proxy Configuration
@@ -81,7 +81,7 @@ Burp Suite provides various features for web application testing. Here are some 
 * Right-click on the target and select Scan.
 * Review the findings for potential vulnerabilities.
 
-# Troubleshooting
+## Troubleshooting
 
 If you encounter issues while using Burp Suite, consider the following troubleshooting tips:
 
@@ -89,7 +89,7 @@ If you encounter issues while using Burp Suite, consider the following troublesh
 * SSL Errors: If you face SSL certificate errors, confirm that the Burp CA certificate is correctly installed in your browser.
 * Performance Issues: If Burp is slow or unresponsive, check your system resources and consider restarting the application.
 
-# Resources
+## Resources
 
 * Official Burp Suite Documentation: bash (https://portswigger.net/burp/documentation)
 
