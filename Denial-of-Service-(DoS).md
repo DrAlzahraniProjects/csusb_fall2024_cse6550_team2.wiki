@@ -39,9 +39,9 @@
                ```bash
                   notepad C:\nginx\html\custom_503.html
                ```
-           * Add the following content to the file
+            * Add the following content to the file
            
-             ```html
+              ```html
                 <!DOCTYPE html>
                 <html lang="en">
                 <head>
@@ -66,6 +66,7 @@
                     <h1>You’ve reached the limit of 10 questions per minute because the server has limited resources. Please try again in 3 minutes.</h1>
                  </body>
                  </html>
+
          * Test if Nginx is Running
            * Open a web browser and navigate to ```http://localhost```. You should see the Nginx welcome page
          - Install Nginx if it's not already installed
