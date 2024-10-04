@@ -19,7 +19,7 @@
        * Logs of all requests will be stored, and traffic monitoring tools will be used to detect anomalies or potential DoS attacks   
 ## Implementation and Configuration
 * This requires a combination of techniques at different layers of the network and application stack. Here are common prevention methods, along with examples of installation, configuration, and code for setup
-    1 Rate Limiting
+    1. Rate Limiting
        Rate limiting restricts the number of requests a user or IP can make to a service within a certain period. This helps prevent overwhelming a system with traffic
     * Step-by-step Setup
       * Install Nginx if it's not already installed
