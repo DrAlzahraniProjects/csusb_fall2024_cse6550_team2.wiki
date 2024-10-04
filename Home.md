@@ -15,7 +15,8 @@ This repository, **csusb_fall2024_cse6550_team2**, is dedicated to the developme
 
 ## Project Overview
 
-The Academic Chatbot Advisor is an AI-driven system designed to assist students by answering questions related to:
+The Academic Chatbot Advisor is an AI-driven system designed to assist students by answering questions related to the following key points.
+
 - Course selection and prerequisites
 - Academic planning and scheduling
 - Graduation requirements
