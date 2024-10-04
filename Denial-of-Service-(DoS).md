@@ -22,11 +22,12 @@
     1. Rate Limiting
        * Rate limiting restricts the number of requests a user or IP can make to a service within a certain period. This helps prevent overwhelming a system with traffic
        * Step-by-step Setup
-         * Install Nginx if it's not already installed
-           <syntaxhighlight lang="bash">
-           sudo apt update<br>
+         - Install Nginx if it's not already installed
+
+           ```bash
+           sudo apt update
            sudo apt install nginx
-           </syntaxhighlight>
+           ```
 
    
 
