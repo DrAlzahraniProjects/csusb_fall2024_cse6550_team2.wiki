@@ -26,12 +26,12 @@
            * Download the latest stable version of Nginx from the official website: ```Nginx Windows Download```
            * Extract the downloaded ```.zip file``` to a directory on your system ```(e.g., C:\nginx)```.
          * Start Nginx
-         - Open Command Prompt as Administrator, navigate to the folder where Nginx is installed, and run the following command to start Nginx
+           - Open Command Prompt as Administrator, navigate to the folder where Nginx is installed, and run the following command to start Nginx
 
-         ```bash
-            cd C:\nginx
-            start nginx
-         ```
+           ```bash
+              cd C:\nginx
+              start nginx
+           ```
 
          
          - Install Nginx if it's not already installed
