@@ -28,6 +28,11 @@
            sudo apt update
            sudo apt install nginx
            ```
+         - Configure rate limiting in the Nginx configuration file:
+
+           ```bash
+           sudo nano /etc/nginx/nginx.conf
+           ```
 
    
 
