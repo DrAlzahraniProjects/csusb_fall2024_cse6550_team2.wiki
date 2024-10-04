@@ -35,7 +35,7 @@
            ```
          - Add the Rate Limiting Configuration
           
-           <syntaxhighlight lang="python">
+           ```python
               http {
                   limit_req_zone $binary_remote_addr zone=one:10m rate=10r/m;  # Limit to 10 requests per minute
 
@@ -50,7 +50,7 @@
                     }
                 }
              }
-         </syntaxhighlight>
+         
 
 
    
