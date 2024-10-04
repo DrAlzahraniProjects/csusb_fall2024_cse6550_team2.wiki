@@ -28,10 +28,10 @@
          * Start Nginx
            - Open Command Prompt as Administrator, navigate to the folder where Nginx is installed, and run the following command to start Nginx
 
-           ```bash
-              cd C:\nginx
-              start nginx
-           ```
+             ```bash
+                cd C:\nginx
+                start nginx
+             ```
 
          
          - Install Nginx if it's not already installed
