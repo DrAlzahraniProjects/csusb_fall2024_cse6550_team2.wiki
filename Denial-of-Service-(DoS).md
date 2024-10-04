@@ -38,11 +38,9 @@
            ```nginx
               http {
                   limit_req_zone $binary_remote_addr zone=one:10m rate=10r/m;  # Limit to 10 requests per minute
-
                server {
                    listen 80;  # Adjust port as necessary
                    server_name your_domain.com;  # Replace with your domain
-
                    location / {
                        limit_req zone=one burst=20 nodelay;  # Allow bursts of up to 20
                        proxy_pass http://backend;  # Adjust backend server as needed
