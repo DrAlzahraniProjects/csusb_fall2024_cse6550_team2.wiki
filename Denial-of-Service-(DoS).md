@@ -24,10 +24,10 @@
        * Step-by-step Setup
          * Install Nginx if it's not already installed
             
-           <pre>
+           <syntaxhighlight lang="bash">
              sudo apt update
              sudo apt install nginx
-           </pre>
+           </syntaxhighlight>
 
    
 
