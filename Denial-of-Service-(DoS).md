@@ -33,6 +33,25 @@
            ```bash
            sudo nano /etc/nginx/nginx.conf
            ```
+         - Add the Rate Limiting Configuration
+          
+           ```ngnix
+              http {
+                  limit_req_zone $binary_remote_addr zone=one:10m rate=10r/m;  # Limit to 10 requests per minute
+
+               server {
+                   listen 80;  # Adjust port as necessary
+                   server_name your_domain.com;  # Replace with your domain
+
+                   location / {
+                       limit_req zone=one burst=20 nodelay;  # Allow bursts of up to 20
+                       proxy_pass http://backend;  # Adjust backend server as needed
+                       error_page 503 /custom_503.html;  # Custom error page
+                    }
+                }
+             }
+         ```
+
 
    
 
