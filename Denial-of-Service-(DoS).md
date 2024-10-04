@@ -60,12 +60,12 @@
                         font-size: 24px;
                         color: red;
                    }
-               </style>
-           </head>
-           <body>
-               <h1>You’ve reached the limit of 10 questions per minute because the server has limited resources. Please try again in 3 minutes.</h1>
-           </body>
-           </html>
+                  </style>
+               </head>
+               <body>
+                  <h1>You’ve reached the limit of 10 questions per minute because the server has limited resources. Please try again in 3 minutes.</h1>
+               </body>
+               </html>
 
          - Install Nginx if it's not already installed
 
