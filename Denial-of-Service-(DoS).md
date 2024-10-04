@@ -22,6 +22,8 @@
     1. Rate Limiting
        * Rate limiting restricts the number of requests a user or IP can make to a service within a certain period. This helps prevent overwhelming a system with traffic
        * Step-by-step Setup
+         * Download the latest stable version of Nginx from the official website: ```Nginx Windows Download```
+         * Extract the downloaded ```.zip file``` to a directory on your system ```(e.g., C:\nginx)```.
          - Install Nginx if it's not already installed
 
            ```bash
@@ -49,7 +51,12 @@
                         }
                     }
          
+          - Create a custom HTML file that will display the error message
 
+            ```bash
+               sudo nano /usr/share/nginx/html/custom_503.html
+            ```
+          
 
    
 
