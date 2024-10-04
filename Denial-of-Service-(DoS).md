@@ -22,8 +22,18 @@
     1. Rate Limiting
        * Rate limiting restricts the number of requests a user or IP can make to a service within a certain period. This helps prevent overwhelming a system with traffic
        * Step-by-step Setup
-         * Download the latest stable version of Nginx from the official website: ```Nginx Windows Download```
-         * Extract the downloaded ```.zip file``` to a directory on your system ```(e.g., C:\nginx)```.
+         * Download and installation
+           * Download the latest stable version of Nginx from the official website: ```Nginx Windows Download```
+           * Extract the downloaded ```.zip file``` to a directory on your system ```(e.g., C:\nginx)```.
+         * Start Nginx
+         - Open Command Prompt as Administrator, navigate to the folder where Nginx is installed, and run the following command to start Nginx
+
+         ```bash
+            cd C:\nginx
+            start nginx
+         ```
+
+         
          - Install Nginx if it's not already installed
 
            ```bash
