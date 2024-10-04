@@ -7,7 +7,7 @@ This repository, **csusb_fall2024_cse6550_team2**, is dedicated to the developme
 2. [Key Features](#key-features)<br/>
 3. [Technologies Used](#technologies-used)<br/>
 4. [Development Phases](#development-phases)<br/>
-5. [Contributing](#contributing)<br/>
+5. [Contributions](#contributions)<br/>
 6. [Useful Links](#useful-links)<br/>
 7. [Setup](#setup)<br/>
 
