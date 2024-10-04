@@ -35,6 +35,7 @@
          * Create a Custom Error Page
            * Create a custom error page that will be shown to users when they exceed the request limit
              - Navigate to the Nginx HTML directory ```(C:\nginx\html by default)``` and create an HTML file named ```custom_503.html```
+
                ```bash
                   notepad C:\nginx\html\custom_503.html
                ```
