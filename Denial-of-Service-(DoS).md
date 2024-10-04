@@ -45,9 +45,9 @@
                        limit_req zone=one burst=20 nodelay;  # Allow bursts of up to 20
                        proxy_pass http://backend;  # Adjust backend server as needed
                        error_page 503 /custom_503.html;  # Custom error page
+                              }
+                        }
                     }
-                }
-             }
          
 
 
