@@ -25,8 +25,8 @@
          * Install Nginx if it's not already installed
 
            <syntaxhighlight lang="bash">
-             sudo apt update<br>
-             sudo apt install nginx
+            sudo apt update<br>
+            sudo apt install nginx
            </syntaxhighlight>
 
    
