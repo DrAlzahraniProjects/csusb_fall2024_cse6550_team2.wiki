@@ -94,3 +94,5 @@ Real-Time Interaction: The system allows the user to interact with the results i
 
 ![image](https://github.com/user-attachments/assets/4a7bf5f7-e005-4259-98ac-120c26ea0b87)
 
+1. **User Queries**: 
+The flow starts when a user interacts with the Streamlit frontend by submitting a query or providing input. For example, the user might ask Streamlit to display a data visualization or run a specific machine learning model. The Streamlit frontend processes this request and prepares the data to be sent to the backend for further processing.
