@@ -92,7 +92,7 @@ Real-Time Interaction: The system allows the user to interact with the results i
 
 2. **Back end Architecture Diagram**
 
-![image](https://github.com/user-attachments/assets/4a7bf5f7-e005-4259-98ac-120c26ea0b87)
+![image](https://github.com/user-attachments/assets/d1a45c9a-b7b0-4470-93e9-896a3eca9ecd)
 
 This diagram represents the Backend Architecture for a Dockerized application where Mamba manages package dependencies, Streamlit serves as the frontend, and Jupyter handles backend computation. It illustrates the data flow from user queries to backend processing and result display.
 
