@@ -25,7 +25,7 @@ S.No | Name | Email
 15 | Hernandez, Jason | 006904216@coyote.csusb.edu
 16 | Kassab, Joseph | 008456845@coyote.csusb.edu
 
-Instructor: - [Dr. Alzahrani](https://www.csusb.edu/profile/alzahran)
+Instructor: - [Dr. Nabeel Alzahrani](https://www.csusb.edu/profile/alzahran)
 
 Course: CSE 6550: Software Engineer Concepts - Fall 2024
 
