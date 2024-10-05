@@ -68,6 +68,13 @@ for the feature where the user is able to input there own text and send it we us
 ### 4. Side bar 
 `st.sidebar` lets open a bar on the left side where we can put information. `st.sidebar.tile` for displaying a tile on the side bar . for our case we called it "Metric Summery". `st.sidebar.expander` to create small dropdown
 
+### 5. set_page_config
+we used this to set a custom tab title insted of app.py
+```
+st.set_page_config(page_title = "Academic Chatbot - Team2")#keep on top for tab title
+```
+![image](https://github.com/user-attachments/assets/3e7a08d3-bc86-4eea-afa2-77e9ad05c898)
+
 # Usage
 
 # Troubleshooting
