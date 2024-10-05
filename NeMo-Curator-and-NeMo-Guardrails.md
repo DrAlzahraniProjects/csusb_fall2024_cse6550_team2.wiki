@@ -1,4 +1,4 @@
-# NeMo Curator and NeMo Guardrails
+#  NeMo Curator and NeMo Guardrails
 
 ## Table of Contents
 1. [Installation](#installation)
@@ -59,14 +59,14 @@ COPY guardrails.yaml /app/guardrails.yaml
 ## Usage
 ### Running NeMo Curator
 Run NeMo Curator with specific commands:
-```Dockerfile
+```bash
 python -m nemo.collections.asr.models.automatic_speech_recognition \
     --config-file /app/guardrails.yaml
 ```
 
 ### Execute Guardrails
 You can implement Guardrails during model inference:
-```Dockerfile
+```python## # ### ### 
 from guardrails import Guard
 guard = Guard(config_path="/app/guardrails.yaml")
 response = guard.run(model_input)
