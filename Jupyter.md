@@ -43,6 +43,11 @@
 
 ## Implementation
 
+* This makes sure that jupyter is implemented
+
+![WhatsApp Image 2024-10-05 at 13 12 16_822c81c2](https://github.com/user-attachments/assets/f382b7ae-9068-4436-8175-f4fa49e80f5d)
+
+
 ## Usage
 * Using markdown and python we are able to create this
 
