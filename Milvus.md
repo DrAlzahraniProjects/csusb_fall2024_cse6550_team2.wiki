@@ -17,7 +17,7 @@ Milvus employs a distributed architecture with the following key components:
 
 ## 3. Installation Guide
 
-### Install Milvus using Conda
+### 3.1 Install Milvus using Conda
 
 1. Create a new conda environment:
    ```bash
