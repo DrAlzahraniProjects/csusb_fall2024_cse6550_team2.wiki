@@ -24,6 +24,22 @@
 * You can configure using the notebook using:
 ##
     jupyter notebook --generate-config
+##
+* Jupyter is configures the port and other setings:
+
+![image](https://github.com/user-attachments/assets/18c69976-150b-4067-8a62-08bf081b49c1)
+
+* You should be able to access the note book by using: 
+
+##
+    jupyter notebook
+##
+
+* the command should open the notebook
+
+![WhatsApp Image 2024-10-05 at 13 05 42_0fa1122c](https://github.com/user-attachments/assets/aa3c294d-7e44-4eb3-b00f-77c2d06ae3ca)
+
+
 
 ## Implementation
 
