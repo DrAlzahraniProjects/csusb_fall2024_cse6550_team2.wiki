@@ -68,3 +68,8 @@ This System Architecture Diagram provides a high-level view of the entire archit
 ###  System architecture diagram:
 * System Architecture Diagram gives a comprehensive view of the overall system design, showcasing the major components and how they interact with each other in terms of data flow and control. 
 * In the Academic Advisor Chatbot, the diagram would highlight the user interaction, core subsystems (chatbot, NLP engine, databases), and external APIs or services involved in delivering functionality.
+
+### Full System Architecture
+1. Front end Architecture Diagram 
+
+<img width="632" alt="FrontEnd_Architecture_Diagram" src="https://github.com/user-attachments/assets/2445e209-2d08-4a33-907a-d0707f22fe17">
