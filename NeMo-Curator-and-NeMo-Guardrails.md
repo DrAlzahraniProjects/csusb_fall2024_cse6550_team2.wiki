@@ -1,112 +1,105 @@
-# **NeMo Curator and Guardrails for the Academic Chatbot Advisor Project**
+# NeMo Curator and NeMo Guardrails
 
-This page details the role of [NeMo Curator and Guardrails](https://www.nvidia.com/en-us/ai-data-science/products/nemo/) in the development of our Academic Chatbot Advisor. These components are crucial for ensuring the chatbot's conversational accuracy, adherence to guidelines, and maintaining the intended functionality.
+## Table of Contents
+1. [Installation](#installation)
+2. [Configuration](#configuration)
+3. [Implementation](#implementation)
+4. [Usage](#usage)
+5. [Troubleshooting](#troubleshooting)
 
----
+## Installation
 
-### **What is NeMo Curator?**
-
-[NeMo Curator](https://developer.nvidia.com/blog/curating-trillion-token-datasets-introducing-nemo-data-curator/) is part of [NVIDIA’s NeMo (Neural Modules) framework](https://docs.nvidia.com/nemo-framework/user-guide/latest/nemotoolkit/core/neural_modules.html) . It offers a suite of tools for building, curating, and deploying conversational AI models. NeMo Curator allows us to fine-tune pre-trained language models, adapt them to specific use cases, and improve the chatbot’s ability to provide contextually accurate academic advice.
-
----
-
-### **Features of NeMo Curator:**
-
-Model Fine-tuning: Curator allows us to adapt NeMo's pre-trained language models to the academic domain by fine-tuning them on specific datasets (e.g., course catalogs, university policies).
-Data Augmentation: Helps generate synthetic data to improve the chatbot's training and make it more robust in answering diverse queries.
-Evaluation Metrics: Provides tools to assess model accuracy and identify areas for improvement, such as response quality or domain-specific relevance.
-
----
-
-### **Why NeMo Curator?**
-
-In the context of our project, NeMo Curator is used to:
-
-1. Enhance the chatbot’s understanding of academic terminology.
-
-2. Improve response quality in areas such as course selection, scheduling, and graduation requirements.
-
-3. Ensure that the responses are contextually relevant and aligned with university policies.
-
----
-
-### **What are NeMo Guardrails?**
-[NeMo Guardrails](https://docs.nvidia.com/nemo/guardrails/index.html) are the mechanisms in place to ensure the safety, reliability, and compliance of the chatbot's interactions. In AI-driven systems, especially ones providing academic advice, guardrails are essential to avoid providing incorrect or misleading information.
-
----
-
-### **Types of Guardrails:**
-
-Accuracy Guardrails:
-These ensure that the chatbot does not provide inaccurate academic guidance, such as incorrect course prerequisites or GPA calculations.
-
-Ethical Guardrails:
-Guardrails that prevent biased or harmful content in the chatbot's responses, ensuring it adheres to ethical guidelines and treats all users fairly.
-
-Policy Compliance Guardrails:
-These enforce the chatbot's adherence to university policies, academic regulations, and privacy laws (e.g., FERPA compliance).
-
----
-
-### **Why Guardrails?**
-
-Implementing guardrails is crucial for:
-
-1. Ensuring that the chatbot does not give erroneous advice that could affect students’ academic standing.
-2. Maintaining the ethical integrity of the chatbot’s interactions.
-3. Preventing the chatbot from accessing or sharing private student data without proper authorization.
-4. How We Use NeMo Curator and Guardrails in the Project.
-5. NeMo Curator enables the fine-tuning of our chatbot to understand academic-specific queries more accurately and respond with contextually appropriate answers.
-6. Guardrails ensure that every interaction is reliable, ethical, and complies with university regulations, avoiding potential errors that could mislead students.
-
----
-
-### **Technologies Supporting NeMo Curator and Guardrails**
-
-* NeMo Framework: Leveraged for building and fine-tuning the chatbot’s language models, ensuring they are optimized for academic purposes.
-* Guardrail Integration: Safeguards like filtering harmful content and verifying response accuracy are implemented using custom rules and ethical guidelines to uphold the chatbot’s integrity.
-
----
-### **Development Phases for NeMo Curator and Guardrails Integration**
-
-Phase 1 - Basic Guardrails:
-Implement guardrails for accuracy and ethics.
-Fine-tune models using NeMo Curator on general academic queries.
-
-Phase 2 - Advanced Guardrails:
-Extend guardrails to ensure policy compliance.
-Use NeMo Curator for complex academic scenarios like course planning and GPA calculation.
-
-Phase 3 - Continuous Improvement:
-Continuously update the guardrails and retrain models using NeMo Curator as more student data and feedback are collected.
-
----
-
-### **Contributing to NeMo Curator and Guardrails Development**
-
-We welcome contributions from team members to improve the functionality and safety of NeMo Curator and Guardrails. Please refer to our [Contribution Guidelines](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team2/wiki/NeMo-Curator-and-NeMo-Guardrails/_edit#) for details on how to get involved.
-
----
-### **Useful Links:**
-Project Repository: 
-```bash
-https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team2
+### Base Image
+We use `python:3.10-slim` as the base image for a lightweight container with necessary Python functionalities:
+```Dockerfile
+FROM python:3.10-slim
+ENV DEBIAN_FRONTEND=noninteractive
+```
+### Install System Dependencies
+Install essential dependencies:
+```Dockerfile
+RUN apt-get update && apt-get install -y wget
 ```
 
-NeMo Curator Documentation:
-```bash
-https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team2/wiki/NeMo-Curator-and-NeMo-Guardrails/_edit#
+### Install NeMo
+Install NeMo and its dependencies:
+
+```Dockerfile
+RUN pip install nemo_toolkit[all]
 ```
 
-Contribution Guidelines:
-```bash
-https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team2/wiki/NeMo-Curator-and-NeMo-Guardrails/_edit#
+### Install Additional Libraries
+If you need additional libraries for functionalities like Guardrails:
+
+```Dockerfile
+RUN pip install guardrails
 ```
 
-Academic Advisor Chatbot Introduction:
-```bash
-https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team2/wiki/NeMo-Curator-and-NeMo-Guardrails/introduction
+## Configuration
+### Set Environment Variables
+Add any necessary environment variables for NeMo Curator and Guardrails:
+```Dockerfile
+ENV NEMO_DATA_PATH=/data
+ENV GUARDRAILS_CONFIG=/app/guardrails.yaml
 ```
----
 
-This section of the wiki outlines the importance of NeMo Curator and Guardrails in making the chatbot both effective and reliable for academic advising at CSUSB.
+## Implementation
+### Create Directory Structure
+Create necessary directories for data and configuration:
+```Dockerfile
+RUN mkdir -p /data /app
+```
+
+### Copy Configuration Files
+Copy your configuration files for NeMo Guardrails:
+```Dockerfile
+COPY guardrails.yaml /app/guardrails.yaml
+```
+
+## Usage
+### Running NeMo Curator
+Run NeMo Curator with specific commands:
+```Dockerfile
+python -m nemo.collections.asr.models.automatic_speech_recognition \
+    --config-file /app/guardrails.yaml
+```
+
+### Execute Guardrails
+You can implement Guardrails during model inference:
+```Dockerfile
+from guardrails import Guard
+guard = Guard(config_path="/app/guardrails.yaml")
+response = guard.run(model_input)
+```
+
+### Expose Ports
+Expose required ports for your application if necessary:
+``Dockerfile
+EXPOSE 5000
+```
+
+### Running the Application
+Run the application with Python:
+```Dockerfile
+ENTRYPOINT ["python"]
+CMD ["app.py"]
+```
+
+## Troubleshooting
+### NeMo Installation Issues
+If you encounter issues during installation, ensure you have the correct permissions and environment:
+```bash
+pip check
+```
+
+### Guardrails Configuration Errors
+If there are errors with Guardrails, verify the YAML configuration file format:
+```bash
+cat /app/guardrails.yaml
+```
+
+### Testing Installed Libraries
+To check if NeMo and Guardrails are correctly installed, access the container:
+```bash
+
+
