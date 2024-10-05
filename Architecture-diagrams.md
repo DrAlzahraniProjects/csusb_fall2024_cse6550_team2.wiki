@@ -97,6 +97,6 @@ Real-Time Interaction: The system allows the user to interact with the results i
 This diagram represents the Backend Architecture for a Dockerized application where Mamba manages package dependencies, Streamlit serves as the frontend, and Jupyter handles backend computation. It illustrates the data flow from user queries to backend processing and result display.
 
 1. **User Queries**: 
-* The flow starts when a user interacts with the Streamlit frontend by submitting a query or providing input. For example, the user might ask Streamlit to display a data visualization or run a specific machine learning model.
-* The Streamlit frontend processes this request and prepares the data to be sent to the backend for further processing.
+  * The flow starts when a user interacts with the Streamlit frontend by submitting a query or providing input. For example, the user might ask Streamlit to display a data visualization or run a specific machine learning model.
+  * The Streamlit frontend processes this request and prepares the data to be sent to the backend for further processing.
 2. ****
