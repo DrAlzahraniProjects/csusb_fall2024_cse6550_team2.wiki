@@ -72,7 +72,7 @@ This System Architecture Diagram provides a high-level view of the entire archit
 ### Full System Architecture
 1. **Front end Architecture Diagram** 
 
-      <img width="632" height="600" alt="FrontEnd_Architecture_Diagram" src="https://github.com/user-attachments/assets/2445e209-2d08-4a33-907a-d0707f22fe17">
+      <img width="632" height="400" alt="FrontEnd_Architecture_Diagram" src="https://github.com/user-attachments/assets/2445e209-2d08-4a33-907a-d0707f22fe17">
 
 This diagram represents the Frontend Architecture for a Streamlit-based application that facilitates user interaction and communication with a backend for data processing and model inference. Here's a detailed breakdown of each block:
 
