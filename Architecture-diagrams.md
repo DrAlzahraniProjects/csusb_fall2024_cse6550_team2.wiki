@@ -91,3 +91,6 @@ Data Visualization: The response is returned to the frontend and visualized in a
 Real-Time Interaction: The system allows the user to interact with the results in real-time, enabling further queries or adjustments based on the results they receive.
 
 2. **Back end Architecture Diagram**
+
+![image](https://github.com/user-attachments/assets/4a7bf5f7-e005-4259-98ac-120c26ea0b87)
+
