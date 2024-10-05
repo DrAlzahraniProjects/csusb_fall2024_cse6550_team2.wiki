@@ -1,8 +1,8 @@
-[Installation steps](#Installation-steps)<br/>
-[Configuration](#Configuration)<br/>
-[Implementation](#Implemantation)<br/>
-[Usage](#Usage)<br/>
-[Troubleshooting](#Troubleshooting)<br/>
+1. [Installation steps](#Installation-steps)<br/>
+2. [Configuration](#Configuration)<br/>
+3. [Implementation](#Implemantation)<br/>
+4. [Usage](#Usage)<br/>
+5. [Troubleshooting](#Troubleshooting)<br/>
  
 ## Installation steps
 1. Install Jupyter:
