@@ -6,7 +6,7 @@
 
 
 # Installation
-inside the [Dockerfile](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team2/wiki/Docker-configuration) you need to install streamlit and its dependency:
+inside the [Dockerfile](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team2/wiki/Docker-configuration) you need to install Streamlit and its dependency:
 ## 1. Add python packages and requirements: 
 ```
 # Copy requirements.txt into the container
@@ -27,37 +27,32 @@ put this code int the CMD* of the Dockerfile. this is to run the application(Doc
 ```
 streamlit run app.py --server.port=5002
 ```
-
 once it is running from the commands from the README.MD, you can access the application at: http://localhost:82/team2 or http://127.0.0.1:5002/ or http://localhost:5002/
+
+
 # Configuration
-## 1. CSS
-change the style and look of the Strealit website by using
+## CSS
+with this code in the app.py we can include the css file to style the website
 ``` 
-st.markdown(f"""
-        ///css and HTML code go her
-    """, unsafe_allow_html=True)
+with open("assets/style.css") as f:
+    st.markdown(f'<style>{f.read()}</style>', unsafe_allow_html=True)
 ```
-for example we this to style the rating buttons
-``` 
-st.markdown(f"""
-        <div class="rating-buttons">
-            <span class="rating-icon" title="Like">👍</span>
-            <span class="rating-icon" title="Dislike">👎</span>
-        </div>
-    """, unsafe_allow_html=True)
-```
+
+
 # Implementation
 ## 1. Import
 to import Streamlit into the app.py we use 
 ```
-import streamlit as st
+import Streamlit as st
+import time
+
 ```
-this give us access to used Streamlits library and we are able to use its widgets.
+this give us access to used Streamlit's library and we are able to use its widgets. Time gives lets us use delays and keep track of the time.
 
 ## 2. Widgets
 Here are a couple of widgets that we used
 ### 1. Session States
-allows persistent variable storage across reruns, with callbacks enabling dynamic state manipulation. we used this for keeping track of Converstion between the AI and user as well as the Statistics
+allows persistent variable storage across reruns, with callbacks enabling dynamic state manipulation. we used this for keeping track of Conversation between the AI and user as well as the Statistics
 here is an example of how to use session states.
 ```
 user_input = st.session_state['user_input']
