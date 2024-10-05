@@ -5,7 +5,15 @@
 5. [Troubleshooting](#Troubleshooting)<br/>
  
 ## Installation steps
-1. Install Jupyter:
+1. Add jupyter as a requirement in requirement text
+
+![WhatsApp Image 2024-10-05 at 13 15 21_7d825322](https://github.com/user-attachments/assets/da05162c-eb94-47d6-8b07-ec8b323ab31b)
+
+2. Copy requirement to docker
+
+![WhatsApp Image 2024-10-05 at 13 16 23_bdd7d7a2](https://github.com/user-attachments/assets/f5d215c9-fc93-49d9-864f-3a0b8b1d626e)
+
+3. Install Jupyter:
 ##
     pip install jupyter
 
@@ -13,10 +21,10 @@
 
 ![image](https://github.com/user-attachments/assets/5cec705f-32c5-4f47-9f82-ad27fd50b792)
 
-2. Check if its installed:
+4. Check if its installed:
 ##
     jupyter --version
-3. Open Jypyter:
+5. Open Jypyter:
 ##
     jupyter notebook
 
