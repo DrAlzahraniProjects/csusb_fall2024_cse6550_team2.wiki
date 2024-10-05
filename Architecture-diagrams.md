@@ -72,4 +72,19 @@ This System Architecture Diagram provides a high-level view of the entire archit
 ### Full System Architecture
 1. Front end Architecture Diagram 
 
-<img width="632" alt="FrontEnd_Architecture_Diagram" src="https://github.com/user-attachments/assets/2445e209-2d08-4a33-907a-d0707f22fe17">
+      <img width="632" alt="FrontEnd_Architecture_Diagram" src="https://github.com/user-attachments/assets/2445e209-2d08-4a33-907a-d0707f22fe17">
+This diagram represents the Frontend Architecture for a Streamlit-based application that facilitates user interaction and communication with a backend for data processing and model inference. Here's a detailed breakdown of each block:
+
+1. **User Block**:
+Query: The user provides a query or input. For example, "Can you help me understand how machine learning algorithms work and suggest some key resources for beginners?".
+Reasonable Prompt: The user query is translated into a prompt that is understandable by the system for further processing.
+2. **Streamlit Frontend Block**:
+Query Processing: The user's prompt is processed within the Streamlit frontend. This involves cleaning the input and preparing it for interaction with the backend API.
+API Request: The processed query is sent to the backend via an API request. Streamlit acts as the interface that facilitates communication between the user and the backend.
+3. **API Call to Backend Block**:
+Data Processing: Once the query reaches the backend, it undergoes further processing, such as data extraction, validation, and formatting.
+Model Inference: If the application involves a machine learning model, this step triggers the model inference, where the processed query is fed into the model to generate a response.
+Response Handling: The backend prepares the response, which might include results from the model, data retrieval, or any additional processing, before sending it back to the frontend.
+4. **Response in UI Block**:
+Data Visualization: The response is returned to the frontend and visualized in a user-friendly manner. In this case, the Streamlit interface is responsible for rendering the output.
+Real-Time Interaction: The system allows the user to interact with the results in real-time, enabling further queries or adjustments based on the results they receive.
