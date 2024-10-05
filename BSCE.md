@@ -6,7 +6,7 @@
 5. [Resources](#resources)<br/>
 
 
-## Installation
+## 1. Installation
  To install Burp Suite Community Edition, follow these steps:
 ## Download
 
@@ -21,7 +21,7 @@ Choose the appropriate version for your operating system (Windows, macOS, or Lin
 3. Launch Burp Suite from the Start menu.
 
 
-## Configuration
+## 2. Configuration
 
 After installation, you need to configure Burp Suite to effectively use its features.
 Proxy Configuration
@@ -44,7 +44,9 @@ Proxy Configuration
 ![burp5](https://github.com/user-attachments/assets/ccb95ab3-c1b7-4b96-9caa-5c33d1617a17)
 
 * Configure your browser to use Burp as a proxy:
-        In your browser's network settings, bash set the HTTP proxy to 127.0.0.1 and port 8080. Usually all browsers proxy and port is the same as mentioned.
+        For firefox, go to browser's network settings, bash set the HTTP proxy to 127.0.0.1 and port 8080.
+![burp6](https://github.com/user-attachments/assets/991d712d-f811-4244-b114-25e0d2a15e80)
+
 
 ## SSL Certificate Installation
 
@@ -53,7 +55,7 @@ To intercept HTTPS traffic, you need to install the Burp SSL certificate: bash
 * Open your browser and navigate to http://burpsuite/.
 * Follow the prompts to download and install the Burp CA certificate.
 
-# Usage
+# 3. Usage
 
 Burp Suite provides various features for web application testing. Here are some essential functionalities:
 
@@ -75,7 +77,7 @@ Burp Suite provides various features for web application testing. Here are some 
 * Right-click on the target and select Scan.
 * Review the findings for potential vulnerabilities.
 
-## Troubleshooting
+## 4. Troubleshooting
 
 If you encounter issues while using Burp Suite, consider the following troubleshooting tips:
 
@@ -83,7 +85,7 @@ If you encounter issues while using Burp Suite, consider the following troublesh
 * SSL Errors: If you face SSL certificate errors, confirm that the Burp CA certificate is correctly installed in your browser.
 * Performance Issues: If Burp is slow or unresponsive, check your system resources and consider restarting the application.
 
-## Resources
+## 5. Resources
 
 * Official Burp Suite Documentation: bash (https://portswigger.net/burp/documentation)
 
