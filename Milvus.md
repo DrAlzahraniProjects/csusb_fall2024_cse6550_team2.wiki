@@ -24,9 +24,11 @@ Milvus employs a distributed architecture with the following key components:
       conda create -n milvus_env python=3.8
 
 Note: Milvus supports Python 3.6, 3.7, and 3.8.
+
 2. Activate conda environment:
    ```bash 
       conda activate milvus_env
+
 3. Install the Milvus client:
    ```bash 
       pip install pymilvus
