@@ -19,4 +19,4 @@
 * Clear Communication: Ensures that developers, designers, and other team members have a shared understanding of what the interface will look like.
 * Iterative Design: Allows for quick iteration and changes without the need for detailed design early in the process
 * ## Low fidelity view:
-![10 statistics report](https://github.com/user-attachments/assets/14ec5da0-28d5-4336-a7bd-827655e4e49b)
+![image](https://github.com/user-attachments/assets/6a5d6cd1-b19a-407e-84d7-f599c2c28667)
