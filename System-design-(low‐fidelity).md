@@ -19,4 +19,6 @@
 * Clear Communication: Ensures that developers, designers, and other team members have a shared understanding of what the interface will look like.
 * Iterative Design: Allows for quick iteration and changes without the need for detailed design early in the process
 * ## Low fidelity view:
+[Figma link](https://www.figma.com/proto/Edr2ZgMoHUkmgtcIxwpWo2/SRS-low-fidelity-wireframe?node-id=0-1&node-type=canvas&t=HJobOZqxwz4bz3bt-0&scaling=scale-down&content-scaling=fixed&page-id=0%3A1)
+
 ![image](https://github.com/user-attachments/assets/6a5d6cd1-b19a-407e-84d7-f599c2c28667)
