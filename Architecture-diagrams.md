@@ -89,3 +89,5 @@ Response Handling: The backend prepares the response, which might include result
 4. **Response in UI Block**:
 Data Visualization: The response is returned to the frontend and visualized in a user-friendly manner. In this case, the Streamlit interface is responsible for rendering the output.
 Real-Time Interaction: The system allows the user to interact with the results in real-time, enabling further queries or adjustments based on the results they receive.
+
+2. **Back end Architecture Diagram**
