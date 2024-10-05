@@ -20,23 +20,6 @@ Choose the appropriate version for your operating system (Windows, macOS, or Lin
 2. Run the installer and follow the on-screen prompts.
 3. Launch Burp Suite from the Start menu.
 
-### For macOS:
-
-1. Download the .dmg file.
-2. Open the .dmg file and drag Burp Suite to the Applications folder
-3. Launch Burp Suite from Applications.
-
-### For Linux:
-
-1. Download the .sh file.
-
-2. Open a terminal and navigate to the directory containing the .sh file.
-
-3. Run the installer:
-
-` bash chmod +x burpsuite_community_linux_v*.sh ./burpsuite_community_linux_v*.sh `
-
-Follow the on-screen instructions to complete the installation.
 
 ## Configuration
 
@@ -44,10 +27,19 @@ After installation, you need to configure Burp Suite to effectively use its feat
 Proxy Configuration
 
 * Launch Burp Suite.
+![burp1](https://github.com/user-attachments/assets/559b7f4c-84e2-4754-b239-57cf3024d8f6)
 
-* Go to the Proxy tab and select Options.
+* Go to the Proxy tab and select 
+![burp2](https://github.com/user-attachments/assets/bd2e399e-a416-4f43-8461-527c346e97a2)
+Options.
 
 * Ensure the proxy listener is enabled on the default port (usually 8080).
+![burp3](https://github.com/user-attachments/assets/91f7fcca-432b-4f0c-b9e8-7a4c51b2df98)
+
+![burp4](https://github.com/user-attachments/assets/6bb87345-82f1-431d-bb95-7c1ef983c85a)
+
+* Intercept on 
+![burp5](https://github.com/user-attachments/assets/ccb95ab3-c1b7-4b96-9caa-5c33d1617a17)
 
 * Configure your browser to use Burp as a proxy:
         In your browser's network settings, bash set the HTTP proxy to 127.0.0.1 and port 8080.
