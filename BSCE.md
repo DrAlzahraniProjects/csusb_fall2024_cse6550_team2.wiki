@@ -29,12 +29,14 @@ Proxy Configuration
 * Launch Burp Suite.
 ![burp1](https://github.com/user-attachments/assets/559b7f4c-84e2-4754-b239-57cf3024d8f6)
 
-* Go to the Proxy tab and select 
+* Select "Use Burp Defaults" and click "Start Burp" to access the main dashboard with tabs
 ![burp2](https://github.com/user-attachments/assets/bd2e399e-a416-4f43-8461-527c346e97a2)
-Options.
 
-* Ensure the proxy listener is enabled on the default port (usually 8080).
+
+* Go to the "Proxy" tab
 ![burp3](https://github.com/user-attachments/assets/91f7fcca-432b-4f0c-b9e8-7a4c51b2df98)
+
+* Ensure the proxy listener is enabled on the default port (usually 8080) in "Proxy settings"
 
 ![burp4](https://github.com/user-attachments/assets/6bb87345-82f1-431d-bb95-7c1ef983c85a)
 
@@ -42,7 +44,7 @@ Options.
 ![burp5](https://github.com/user-attachments/assets/ccb95ab3-c1b7-4b96-9caa-5c33d1617a17)
 
 * Configure your browser to use Burp as a proxy:
-        In your browser's network settings, bash set the HTTP proxy to 127.0.0.1 and port 8080.
+        In your browser's network settings, bash set the HTTP proxy to 127.0.0.1 and port 8080. Usually all browsers proxy and port is the same as mentioned.
 
 ## SSL Certificate Installation
 
