@@ -101,5 +101,8 @@ cat /app/guardrails.yaml
 ### Testing Installed Libraries
 To check if NeMo and Guardrails are correctly installed, access the container:
 ```bash
+docker exec -it <container_name> /bin/bash
+python -c "import nemo; import guardrails"
+```
 
 
