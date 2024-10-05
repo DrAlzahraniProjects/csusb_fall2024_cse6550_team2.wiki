@@ -70,9 +70,10 @@ This System Architecture Diagram provides a high-level view of the entire archit
 * In the Academic Advisor Chatbot, the diagram would highlight the user interaction, core subsystems (chatbot, NLP engine, databases), and external APIs or services involved in delivering functionality.
 
 ### Full System Architecture
-1. Front end Architecture Diagram 
+1. **Front end Architecture Diagram** 
 
-      <img width="632" alt="FrontEnd_Architecture_Diagram" src="https://github.com/user-attachments/assets/2445e209-2d08-4a33-907a-d0707f22fe17">
+      <img width="632" height="1000" alt="FrontEnd_Architecture_Diagram" src="https://github.com/user-attachments/assets/2445e209-2d08-4a33-907a-d0707f22fe17">
+
 This diagram represents the Frontend Architecture for a Streamlit-based application that facilitates user interaction and communication with a backend for data processing and model inference. Here's a detailed breakdown of each block:
 
 1. **User Block**:
