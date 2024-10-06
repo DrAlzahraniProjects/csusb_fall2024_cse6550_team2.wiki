@@ -80,6 +80,7 @@
 ##
 
 ## Troubleshooting
+* check for port conflicts 
 
 ##
     docker run -p 82:82 -p 5002:5002 -p 6002:6002 team2-app
