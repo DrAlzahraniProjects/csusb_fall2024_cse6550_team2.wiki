@@ -95,7 +95,7 @@ If any other question or statement is entered the bot will respond with "I'm sor
 ### 3.1 Metrics Tracking
 Metrics tracking is essential for evaluating the chatbot’s performance and identifying areas for improvement.
 
-### 3.1.1 Installation
+#### 3.1.1 Installation
 Users will install a dedicated metrics tracking tool (e.g., Prometheus or a custom-built module) integrated into the chatbot system. A step-by-step guide will walk through the setup, explaining how to connect the chatbot to the metrics dashboard. The user experience is focused on making sure the installation is seamless and requires minimal technical effort, particularly for non-developers.
 
 ### 3.1.2 Configuration
