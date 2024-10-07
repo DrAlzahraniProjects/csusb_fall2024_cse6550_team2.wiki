@@ -39,7 +39,7 @@ ZAP, or "Zed Attack Proxy," is an open-source web application security scanner d
   * Set your browser to use ZAP as a proxy:
      * Host: localhost
      * Port: 8080
-## Configuration
+## **Configuration**
 ## Step 1:Set Up ZAP Proxy
 * Open ZAP on your machine
 ![Screenshot 2024-10-06 222813](https://github.com/user-attachments/assets/91119275-4cf5-4e69-b405-8e686530df4d)
@@ -66,9 +66,13 @@ ZAP, or "Zed Attack Proxy," is an open-source web application security scanner d
 ![Screenshot 2024-10-06 224357](https://github.com/user-attachments/assets/4ad36040-4da6-48b5-a7a2-3c7abeb75e03)
 * In ZAP, you should see the traffic captured in the Sites or History tab
 ![Screenshot 2024-10-06 224427](https://github.com/user-attachments/assets/f3081438-dcc4-4743-aa49-9e6b7b534080)
-## Implementation
+## **Implementation**
 ## Step 1:Scanning a Target Website
-## Spider the website
+* Spider the website
+   * In ZAP, enter the URL of the website you want to scan in the URL to Attack field at the top
+     ![Screenshot 2024-10-06 224829](https://github.com/user-attachments/assets/5954ab44-eb0b-44bf-98e5-381e16656665)
+   * ZAP will crawl the site and find all accessible pages
+     ![Screenshot 2024-10-06 225039](https://github.com/user-attachments/assets/88a53a57-de16-432c-9806-057ec0161cc0)
 
 ## Usage
 ## Troubleshooting
