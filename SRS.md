@@ -31,13 +31,13 @@ Course: CSE 6550: Software Engineer Concepts - Fall 2024
 
 # Contents
 
-[Introduction](#Introduction)<br/>
-[Definitions, Acronyms and Abbreviations](#definitions-acronyms-and-abbreviations)<br/>
-[Functional Requirements](#functional-requirements)<br/>
-[Non-Functional Requirements](#non-functional-requirements)<br/>
-[External Interface Requirements](#external-interface-requirements)<br/>
+1. [Introduction](#Introduction)<br/>
+2. [Definitions, Acronyms and Abbreviations](#definitions-acronyms-and-abbreviations)<br/>
+3. [Functional Requirements](#functional-requirements)<br/>
+4. [Non-Functional Requirements](#non-functional-requirements)<br/>
+5. [External Interface Requirements](#external-interface-requirements)<br/>
 
-## Introduction
+## 1. Introduction
 
 ### Background
 The **Academic Chatbot Advisor** project is being developed as part of the course **CSE6550 (Fall 2024)** at **California State University, San Bernardino (CSUSB)**. The project aims to create a virtual assistant using **Natural Language Processing (NLP)** and **Artificial Intelligence (AI)** to assist students in their academic journey. The chatbot is designed to handle routine academic queries, automate responses to frequently asked questions, and provide personalized academic advice based on a student's academic record.
