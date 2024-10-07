@@ -6,7 +6,7 @@ ZAP, or "Zed Attack Proxy," is an open-source web application security scanner d
 [Usage](#Usage)<br/>
 [Troubleshooting](#Troubleshooting)<br/>
 
-## Installation steps
+## **Installation steps**
 ## 1.Download ZAP
  * Go to the [OWASP ZAP Downloads page ](https://www.zaproxy.org/download/)
  * Choose the appropriate installer for your operating system:
