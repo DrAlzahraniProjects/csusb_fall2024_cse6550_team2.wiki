@@ -7,7 +7,7 @@ ZAP, or "Zed Attack Proxy," is an open-source web application security scanner d
 [Troubleshooting](#Troubleshooting)<br/>
 
 ## Installation steps
-1.Download ZAP
+## 1.Download ZAP
 ##
  * Go to the [OWASP ZAP Downloads page ](https://www.zaproxy.org/download/)
  * Choose the appropriate installer for your operating system:
@@ -15,7 +15,7 @@ ZAP, or "Zed Attack Proxy," is an open-source web application security scanner d
     * Mac: .dmg
     * Linux: .tar.gz
 ##
-2.Install Zap
+## 2.Install Zap
 ##
  * Windows
     * Run the installer and follow the prompts
@@ -30,7 +30,7 @@ ZAP, or "Zed Attack Proxy," is an open-source web application security scanner d
 ##  
        ./zap.sh
 ##
-3. Launch ZAP
+## 3. Launch ZAP
 ##
  * Windows: Open ZAP from the start menu
  * Mac: Launch ZAP from applications
@@ -38,7 +38,7 @@ ZAP, or "Zed Attack Proxy," is an open-source web application security scanner d
 ##
     ./zap.sh
 ##
-4.Configure Proxy
+## 4.Configure Proxy
   * Set your browser to use ZAP as a proxy:
      * Host: localhost
      * Port: 8080
@@ -53,7 +53,7 @@ ZAP, or "Zed Attack Proxy," is an open-source web application security scanner d
 ![Screenshot 2024-10-06 223154](https://github.com/user-attachments/assets/f2fcad92-4d47-41d9-8b33-ec6760655aab)
 * Take note of the proxy IP (usually 127.0.0.1) and port
 ##
-##Step 2:Configure Your Browser to Use ZAP as a Proxy
+## Step 2:Configure Your Browser to Use ZAP as a Proxy
 ##
 * Open chrome and go to settings
 ![Screenshot 2024-10-06 223635](https://github.com/user-attachments/assets/729f01a6-55d4-488f-b031-8f36016886e7)
@@ -66,7 +66,7 @@ ZAP, or "Zed Attack Proxy," is an open-source web application security scanner d
 * Check the option to use this proxy for all protocols
 * Click OK to apply the settings
 ##
-##STEP 3:Test the Proxy Setup
+## STEP 3:Test the Proxy Setup
 ##
 * In your browser, visit a simple website (e.g., http://testphp.vulnweb.com/)
 ![Screenshot 2024-10-06 224357](https://github.com/user-attachments/assets/4ad36040-4da6-48b5-a7a2-3c7abeb75e03)
