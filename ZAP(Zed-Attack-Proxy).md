@@ -83,16 +83,36 @@ ZAP, or "Zed Attack Proxy," is an open-source web application security scanner d
 * Review the Results
    * As ZAP scans, it will log any security issues in the Alerts tab.
    * You can view detailed information about each alert, including risk levels and possible exploitations
-    
-
-## Usage
+    ![Screenshot 2024-10-06 225732](https://github.com/user-attachments/assets/ea3c74bf-e9d5-412e-8431-5cb675422dcd)
+## Step 2:Saving and Analyzing Reports
+* Generate a report:
+   * After scanning, go to Reports > Generate Report
+   * Choose the format (HTML, XML) and location to save the file
+    ![Screenshot 2024-10-06 225805](https://github.com/user-attachments/assets/c66b2d75-9480-4e00-ab78-1e824e2f5ed9)
+* Review Alerts
+   * ZAP will categorize the vulnerabilities found (e.g., XSS, SQL Injection) under the Alerts tab. Each alert has detailed descriptions and recommended fixes
 ## Troubleshooting
-![Screenshot 2024-10-06 224427](https://github.com/user-attachments/assets/f3081438-dcc4-4743-aa49-9e6b7b534080)
+## Step 1: Check Windows Firewall Settings
+* If ZAP can’t bind to a port or access certain resources, ensure that Windows Firewall isn’t blocking it. Allow ZAP through the firewall if necessary
+![Screenshot 2024-10-06 230252](https://github.com/user-attachments/assets/4ed70c50-7107-415f-895f-666e9c0a2f36)
+## Step 2: Permission Issues
+* Ensure that ZAP has the necessary permissions on your computer to intercept traffic, especially if testing local websites
+![Screenshot 2024-10-06 230313](https://github.com/user-attachments/assets/23f03840-27d3-41c9-8e05-766c800306fd)
+## Resources 
+## Step 1: ZAP User Guide
+* The official documentation provides detailed explanations on ZAP’s features, configuration, and usage: ZAP User Guide
+## Step 2: API Documentation
+* ZAP has a powerful REST API for automation and integration: ZAP API Documentation
+## Step 3: Tutorials and Getting Started Guides
+* OWASP ZAP Quick Start Guide: A beginner's guide to setting up ZAP and scanning for vulnerabilities 
+## Step 4: ZAP Add-ons Marketplace
+* ZAP has a built-in marketplace for add-ons to extend functionality, accessible from the ZAP UI under Manage Add-ons
 
 
 
-  
-  
+
+
+
   
 
 
