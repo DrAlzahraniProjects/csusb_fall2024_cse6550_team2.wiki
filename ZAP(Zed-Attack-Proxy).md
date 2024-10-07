@@ -99,12 +99,12 @@ ZAP, or "Zed Attack Proxy," is an open-source web application security scanner d
 * Ensure that ZAP has the necessary permissions on your computer to intercept traffic, especially if testing local websites
 ![Screenshot 2024-10-06 230313](https://github.com/user-attachments/assets/23f03840-27d3-41c9-8e05-766c800306fd)
 ## Resources 
-## Step 1: ZAP User Guide
-* The official documentation provides detailed explanations on ZAP’s features, configuration, and usage: ZAP User Guide
+## Step 1: ZAP User Guide 
+* The official documentation provides detailed explanations on ZAP’s features, configuration, and usage: ZAP User Guide [ZAP User Guide](https://www.zaproxy.org/docs/desktop/)
 ## Step 2: API Documentation
-* ZAP has a powerful REST API for automation and integration: ZAP API Documentation
+* ZAP has a powerful REST API for automation and integration: ZAP API Documentation[ ZAP API Documentation](https://www.zaproxy.org/docs/api/#introduction)
 ## Step 3: Tutorials and Getting Started Guides
-* OWASP ZAP Quick Start Guide: A beginner's guide to setting up ZAP and scanning for vulnerabilities 
+* OWASP ZAP Quick Start Guide: A beginner's guide to setting up ZAP and scanning for vulnerabilities [OWASP ZAP Quick Start Guide](https://www.zaproxy.org/docs/desktop/addons/quick-start/)
 ## Step 4: ZAP Add-ons Marketplace
 * ZAP has a built-in marketplace for add-ons to extend functionality, accessible from the ZAP UI under Manage Add-ons
 
