@@ -7,29 +7,29 @@ Group Name: [csusb_fall2024_cse6550_team2](#csusb_fall2024_cse6550_team2)
 
  
 S.No | Name | Email | GitHub username
--- | -- | --
-1 | Fnu, Farheen | 008428167@coyote.csusb.edu
-2 | Kantumuchu, Ajayaman | 008745081@coyote.csusb.edu
-3 | Kandikatla, Prasanth | 008480414@coyote.csusb.edu
-4 | Godugu, Arun | 008744938@coyote.csusb.edu
-5 | Hernandez, Jesse | 006904242@coyote.csusb.edu
-6 | Karamchedu, Shreya | 008765504@coyote.csusb.edu
-7 | Ketha, Shishir | 008745094@coyote.csusb.edu
-8 | Gurram, Vishnu | 008744977@coyote.csusb.edu
-9 | Erigela, Sandhya | 008460966@coyote.csusb.edu
-10 | Kanneti, Vedakshari | 008473017@coyote.csusb.edu
-11 | Gummalla, Jahnavi | 008771978@coyote.csusb.edu
-12 | Kabyo, Siyamul | 008154348@coyote.csusb.edu
-13 | Gorrepati, Abhishek | 008769027@coyote.csusb.edu
-14 | Jakkampudi, Sujana | 008424761@coyote.csusb.edu
-15 | Hernandez, Jason | 006904216@coyote.csusb.edu
-16 | Kassab, Joseph | 008456845@coyote.csusb.edu
+-- | -- | -- | --
+1 | Fnu, Farheen | 008428167@coyote.csusb.edu | farheen-akhter-code
+2 | Kantumuchu, Ajayaman | 008745081@coyote.csusb.edu | Ajayaman2627
+3 | Kandikatla, Prasanth | 008480414@coyote.csusb.edu | Prasanth-Kandikatla
+4 | Godugu, Arun | 008744938@coyote.csusb.edu | Arungodugu
+5 | Hernandez, Jesse | 006904242@coyote.csusb.edu | CSUSB-Jesse-Hernandez
+6 | Karamchedu, Shreya | 008765504@coyote.csusb.edu | shreya192-edu
+7 | Ketha, Shishir | 008745094@coyote.csusb.edu | ketha-shishir
+8 | Gurram, Vishnu | 008744977@coyote.csusb.edu | VishnuTejaG07
+9 | Erigela, Sandhya | 008460966@coyote.csusb.edu | ERIGELASANDHYA
+10 | Kanneti, Vedakshari | 008473017@coyote.csusb.edu | VedakshariKanneti
+11 | Gummalla, Jahnavi | 008771978@coyote.csusb.edu | Jahnavi24csusb
+12 | Kabyo, Siyamul | 008154348@coyote.csusb.edu | SiyamulHudaKabyo
+13 | Gorrepati, Abhishek | 008769027@coyote.csusb.edu | GorrepatiAbhishek
+14 | Jakkampudi, Sujana | 008424761@coyote.csusb.edu | sujanajayram
+15 | Hernandez, Jason | 006904216@coyote.csusb.edu | JasonHernandez24
+16 | Kassab, Joseph | 008456845@coyote.csusb.edu | Joseph-Kassab
 
 Instructor: - [Dr. Nabeel Alzahrani](https://www.csusb.edu/profile/alzahran)
 
 Course: CSE 6550: Software Engineer Concepts - Fall 2024
 
-# Contents
+## Contents
 
 1. [Introduction](#Introduction)<br/>
 2. [Definitions, Acronyms and Abbreviations](#definitions-acronyms-and-abbreviations)<br/>
@@ -92,7 +92,7 @@ The chatbot displays a box where the user is able enter a series of questions or
 
 If any other question or statement is entered the bot will respond with "I'm sorry, I don't have an answer for that right now."
 
-## 3.1 Metrics Tracking
+### 3.1 Metrics Tracking
 Metrics tracking is essential for evaluating the chatbot’s performance and identifying areas for improvement.
 
 ### 3.1.1 Installation
@@ -110,7 +110,7 @@ This section explains how users can access and interpret the metrics. It walks t
 ### 3.1.5 Troubleshooting
 Common user problems such as metrics not recording correctly or dashboard visualization issues are covered. For example, users may encounter situations where engagement data is missing—troubleshooting steps include checking server logs, verifying installation of tracking modules, and ensuring network connectivity. The focus is on guiding users to resolve issues quickly and effectively, ensuring minimal disruption to chatbot performance.
 
-## 3.2 Conversation History
+### 3.2 Conversation History
 The chatbot’s ability to maintain a conversation history enhances user engagement by providing context and continuity during sessions.
 
 ### 3.2.1 Installation
@@ -128,7 +128,7 @@ This section is designed for users to learn how to view their conversation histo
 ### 3.2.5 Troubleshooting
 Common issues like missing history logs or incorrect session storage are addressed here. For example, if a user’s previous conversation is not displaying correctly, the guide walks them through verifying database connections, checking for network disruptions, and ensuring proper configuration. The focus is on quick fixes that allow users to regain access to their conversation history without requiring deep technical support.
 
-## 3.3 Rating System
+### 3.3 Rating System
 The rating system allows users to provide feedback on the chatbot’s responses, improving overall accuracy and user satisfaction.
 
 ### 3.3.1 Installation
