@@ -68,7 +68,7 @@ ZAP, or "Zed Attack Proxy," is an open-source web application security scanner d
 ![Screenshot 2024-10-06 224427](https://github.com/user-attachments/assets/f3081438-dcc4-4743-aa49-9e6b7b534080)
 ## Implementation
 ## Step 1:Scanning a Target Website
-## Spider the website
+ Spider the website
 
 ## Usage
 ## Troubleshooting
