@@ -16,7 +16,7 @@ Figma Link
 ```bash
 https://www.figma.com/board/TpdZOpBvvsKrb4DgoMN9V4/academic-advisor-chatbot-model?node-id=0-1&node-type=canvas&t=KjRJyXehha04oVJn-0
 ```
-<img width="688" alt="architecture final 3" src="https://github.com/user-attachments/assets/b391da81-0cf0-4e4e-bc36-cad05a31a463">
+<img width="781" alt="architecture final 7" src="https://github.com/user-attachments/assets/ce7c7419-347e-4d69-80d8-bd8fa3cbbb47">
 
 
 ### Common Types of Architecture Diagrams:
