@@ -52,13 +52,32 @@ ZAP, or "Zed Attack Proxy," is an open-source web application security scanner d
 * Under the Local Proxy settings, ensure that the default proxy port is set (e.g., 8080). You can change this if needed
 ![Screenshot 2024-10-06 223154](https://github.com/user-attachments/assets/f2fcad92-4d47-41d9-8b33-ec6760655aab)
 * Take note of the proxy IP (usually 127.0.0.1) and port
+##
 ##Step 2:Configure Your Browser to Use ZAP as a Proxy
 ##
-* Open your preferred web browser (e.g., Chrome, Firefox)
-
+* Open chrome and go to settings
+![Screenshot 2024-10-06 223635](https://github.com/user-attachments/assets/729f01a6-55d4-488f-b031-8f36016886e7)
+* Check the system settings
+![Screenshot 2024-10-06 223822](https://github.com/user-attachments/assets/80788cc5-11b8-416a-b2ef-ff37f4e8767c)
+* Open the computer's proxy settings
+![Screenshot 2024-10-06 223837](https://github.com/user-attachments/assets/51fd24d3-2281-442d-ae3e-7f2657213b57)
+* Set the HTTP Proxy to 127.0.0.1 and the Port to 8080
+![Screenshot 2024-10-06 224207](https://github.com/user-attachments/assets/6e1d365f-c3d1-4281-ae26-c3316b6b207c)
+* Check the option to use this proxy for all protocols
+* Click OK to apply the settings
+##
+##STEP 3:Test the Proxy Setup
+##
+* In your browser, visit a simple website (e.g., http://testphp.vulnweb.com/)
+![Screenshot 2024-10-06 224357](https://github.com/user-attachments/assets/4ad36040-4da6-48b5-a7a2-3c7abeb75e03)
+* In ZAP, you should see the traffic captured in the Sites or History tab
+![Screenshot 2024-10-06 224427](https://github.com/user-attachments/assets/f3081438-dcc4-4743-aa49-9e6b7b534080)
+##
 ## Implementation
+
 ## Usage
 ## Troubleshooting
+![Screenshot 2024-10-06 224427](https://github.com/user-attachments/assets/f3081438-dcc4-4743-aa49-9e6b7b534080)
 
 
 
