@@ -48,14 +48,13 @@ Step 1:Set Up ZAP Proxy
 * Open ZAP on your machine
 ![Screenshot 2024-10-06 222813](https://github.com/user-attachments/assets/91119275-4cf5-4e69-b405-8e686530df4d)
 * Click on the Tools menu and choose Options
+![Screenshot 2024-10-06 222912](https://github.com/user-attachments/assets/0d345f16-023d-407c-a224-2515f1c2fd76)
+
 
 ## Implementation
 ## Usage
 ## Troubleshooting
 
-
-
-  
 
 
   
