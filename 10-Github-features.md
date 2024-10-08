@@ -9,7 +9,7 @@
 9. [ Issue Tracking](#issue-tracking)<br/>
 10. [Pull Requests](#pull-requests)<br/>
 
-## Codespace
+## 1. Codespace
 * **Purpose:** Cloud-based development environment.
 * **Installation:**
    - Go to your GitHub repository, click on the `Code` button, and select **Open with Codespaces**.
@@ -20,7 +20,7 @@
 * **Link:** [GitHub Codespaces](https://docs.github.com/en/codespaces)
 
 
-## Pages
+## 2. Pages
 * **Purpose:** Host project documentation and demos.
 * **Installation:**
    - Go to **Settings** in your repository and enable **GitHub Pages** under the **Pages** section.
@@ -32,7 +32,7 @@
 
 
 
-## Wiki
+## 3. Wiki
 * **Purpose:** Project documentation repository.
 * **Installation:**
    - Navigate to your repository and click the **Wiki** tab, then click **Create the first page**.
@@ -43,7 +43,7 @@
 * **Link:** [GitHub Wiki](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team2/wiki)
 
 
-## Copilot Chat
+## 4. Copilot Chat
 * **Purpose:** Real-time AI-powered coding assistance.
 * **Installation:**
    - Enable GitHub Copilot in your IDE (VS Code, JetBrains, etc.).
@@ -54,7 +54,7 @@
 * **Link:** [GitHub Copilot](https://github.com/features/copilot)
 
 
-## Copilot X
+## 5. Copilot X
 * **Purpose:** Enhanced AI-based code completion.
 * **Installation:**
    - Install GitHub Copilot in your IDE.
@@ -65,7 +65,7 @@
 * **Link:** [GitHub Copilot X](https://github.com/features/copilot-x)
 
 
-## Actions
+## 6. Actions
 * **Purpose:** Automate workflows for CI/CD.
 * **Installation:**
    - Go to the **Actions** tab in your repository and enable default workflows or create new ones.
@@ -76,7 +76,7 @@
 * **Link:** [GitHub Actions](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team2/actions/new)
 
 
-## Projects
+## 7. Projects
 * **Purpose:** Task and milestone management.
 * **Installation:**
    - Access **Projects** under the repository tab, create a new project board.
@@ -87,7 +87,7 @@
 * **Link:** [GitHub Projects](https://docs.github.com/en/issues/planning-and-tracking-with-projects)
 
 
-## Discussions
+## 8. Discussions
 * **Purpose:** Facilitate team communication.
 * **Installation:**
    - Enable **Discussions** under the repository’s **Settings**.
@@ -99,7 +99,7 @@
 
 ---
 
-## Issue Tracking
+## 9. Issue Tracking
 * **Purpose:** Track bugs, tasks, and features.
 * **Installation:**
    - Use the **Issues** tab to create and assign issues.
@@ -110,7 +110,7 @@
 * **Link:** [GitHub Issues](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team2/issues)
 
 
-## Pull Requests
+## 10. Pull Requests
 * **Purpose:** Manage code reviews and merges.
 * **Installation:**
    - Navigate to **Pull Requests** and create a new one from any feature branch.
