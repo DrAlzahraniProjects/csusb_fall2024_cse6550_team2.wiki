@@ -1,6 +1,3 @@
-# **Burp Suite Community Edition Installation Guide**
-
----
 
 ## **Step 1: Download Burp Suite Community Edition**
 
