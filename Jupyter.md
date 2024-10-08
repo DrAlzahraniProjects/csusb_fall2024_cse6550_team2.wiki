@@ -43,7 +43,8 @@
    ```
 
 2. Configure the port and other settings.  
-   ![Image](image)
+   
+![image](https://github.com/user-attachments/assets/0d82efbc-5a53-40ac-91c7-3c961f51956d)
 
 3. Access the notebook:  
    ```
