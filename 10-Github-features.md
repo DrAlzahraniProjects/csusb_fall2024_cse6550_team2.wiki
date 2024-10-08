@@ -1,5 +1,3 @@
----
-
 1. [Codespace](#codespace)<br/>
 2. [Pages](#pages)<br/>
 3. [Wiki](#wiki)<br/>
