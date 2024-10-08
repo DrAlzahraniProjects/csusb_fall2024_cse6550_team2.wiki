@@ -1,5 +1,4 @@
-
----  
+ 
 for **CSE Academic Advisor Chatbot**
 
 ## **Prepared by**  
