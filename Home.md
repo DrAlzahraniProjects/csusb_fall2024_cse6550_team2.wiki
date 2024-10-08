@@ -1,7 +1,3 @@
-I've accessed the Wiki for your project and noted its structure. Here’s how you can format the content for each section to make it look polished and professional in GitHub. You can copy and paste the following content into the respective sections of your Wiki:
-
----
-
 # **Welcome to the Academic Chatbot Advisor Project Wiki**  
 This repository, **csusb_fall2024_cse6550_team2**, is dedicated to the development of an **Academic Chatbot Advisor** for students at **California State University, San Bernardino (CSUSB)**. This project leverages modern technologies, including **Natural Language Processing (NLP)** and **Artificial Intelligence (AI)**, to build a virtual assistant that helps students navigate their academic journey efficiently.
 
