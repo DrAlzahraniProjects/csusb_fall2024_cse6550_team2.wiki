@@ -1,108 +1,143 @@
-#  NeMo Curator and NeMo Guardrails
 
-## Table of Contents
-1. [Installation](#installation)
-2. [Configuration](#configuration)
-3. [Implementation](#implementation)
-4. [Usage](#usage)
+## **Contents**
+1. [Installation](#installation)  
+2. [Configuration](#configuration)  
+3. [Implementation](#implementation)  
+4. [Usage](#usage)  
 5. [Troubleshooting](#troubleshooting)
 
-## Installation
+---
 
-### Base Image
-We use `python:3.10-slim` as the base image for a lightweight container with necessary Python functionalities:
-```Dockerfile
+## **1. Installation**
+
+### **Base Image**
+
+We use `python:3.10-slim` as the base image for a lightweight container:
+
+```dockerfile
 FROM python:3.10-slim
 ENV DEBIAN_FRONTEND=noninteractive
 ```
-### Install System Dependencies
+
+### **Install System Dependencies**
+
 Install essential dependencies:
-```Dockerfile
+
+```bash
 RUN apt-get update && apt-get install -y wget
 ```
 
-### Install NeMo
+### **Install NeMo**
+
 Install NeMo and its dependencies:
 
-```Dockerfile
+```bash
 RUN pip install nemo_toolkit[all]
 ```
 
-### Install Additional Libraries
-If you need additional libraries for functionalities like Guardrails:
+### **Install Additional Libraries**
 
-```Dockerfile
+Install Guardrails if needed:
+
+```bash
 RUN pip install guardrails
 ```
 
-## Configuration
-### Set Environment Variables
-Add any necessary environment variables for NeMo Curator and Guardrails:
-```Dockerfile
+---
+
+## **2. Configuration**
+
+### **Set Environment Variables**
+
+Add environment variables for NeMo Curator and Guardrails:
+
+```bash
 ENV NEMO_DATA_PATH=/data
 ENV GUARDRAILS_CONFIG=/app/guardrails.yaml
 ```
 
-## Implementation
-### Create Directory Structure
-Create necessary directories for data and configuration:
-```Dockerfile
+---
+
+## **3. Implementation**
+
+### **Create Directory Structure**
+
+Create directories for data and configuration:
+
+```bash
 RUN mkdir -p /data /app
 ```
 
-### Copy Configuration Files
-Copy your configuration files for NeMo Guardrails:
-```Dockerfile
+### **Copy Configuration Files**
+
+Copy configuration files for NeMo Guardrails:
+
+```bash
 COPY guardrails.yaml /app/guardrails.yaml
 ```
 
-## Usage
-### Running NeMo Curator
-Run NeMo Curator with specific commands:
+---
+
+## **4. Usage**
+
+### **Running NeMo Curator**
+
+Run NeMo Curator:
+
 ```bash
-python -m nemo.collections.asr.models.automatic_speech_recognition \
-    --config-file /app/guardrails.yaml
+python -m nemo.collections.asr.models.automatic_speech_recognition --config-file /app/guardrails.yaml
 ```
 
-### Execute Guardrails
-You can implement Guardrails during model inference:
-```python## # ### ### 
+### **Execute Guardrails**
+
+```python
 from guardrails import Guard
 guard = Guard(config_path="/app/guardrails.yaml")
 response = guard.run(model_input)
 ```
 
-### Expose Ports
-Expose required ports for your application if necessary:
-``Dockerfile
+### **Expose Ports**
+
+Expose necessary ports:
+
+```dockerfile
 EXPOSE 5000
 ```
 
-### Running the Application
-Run the application with Python:
-```Dockerfile
+### **Running the Application**
+
+Run with Python:
+
+```dockerfile
 ENTRYPOINT ["python"]
 CMD ["app.py"]
 ```
 
-## Troubleshooting
-### NeMo Installation Issues
-If you encounter issues during installation, ensure you have the correct permissions and environment:
+---
+
+## **5. Troubleshooting**
+
+### **NeMo Installation Issues**
+
+Ensure correct permissions and environment:
+
 ```bash
 pip check
 ```
 
-### Guardrails Configuration Errors
-If there are errors with Guardrails, verify the YAML configuration file format:
+### **Guardrails Configuration Errors**
+
+Verify the YAML configuration format:
+
 ```bash
 cat /app/guardrails.yaml
 ```
 
-### Testing Installed Libraries
-To check if NeMo and Guardrails are correctly installed, access the container:
+### **Testing Installed Libraries**
+
+Check if NeMo and Guardrails are correctly installed:
+
 ```bash
 docker exec -it <container_name> /bin/bash
 python -c "import nemo; import guardrails"
 ```
-
-
