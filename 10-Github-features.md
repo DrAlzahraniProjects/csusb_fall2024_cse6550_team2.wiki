@@ -97,6 +97,4 @@
 * **Installation:** Navigate to **Pull Requests** and create a new one from any feature branch.
 * **Configuration:** Set up branch protection rules to require review before merging.
 * **Implementation:** Collaborate with peers, conduct reviews, and merge code safely.
-* **Link:** [GitHub Pull Requests](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team2/pulls)\
-
----
+* **Link:** [GitHub Pull Requests](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team2/pulls)
