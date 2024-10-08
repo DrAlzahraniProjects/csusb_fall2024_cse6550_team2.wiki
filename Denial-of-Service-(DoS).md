@@ -1,3 +1,8 @@
+
+1. [Introduction](#introduction)
+2. [DoS Protection Policy](#dos-protection-policy)
+3. [Implementation and Configuration](#implementation-of-configuration)
+
 ## **1. Introduction**
 
 Denial of Service (DoS) is an attempt to attack a computer system, network, or service (like a chatbot) unavailable to users by sending too many requests which slows it down or completely stopping user access.
