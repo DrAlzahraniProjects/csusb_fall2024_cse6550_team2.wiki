@@ -1,4 +1,4 @@
-# Contents
+
 1. [Installation](#installation)<br/>
 2. [Configuration](#configuration)<br/>
 3. [Usage](#usage)<br/>
