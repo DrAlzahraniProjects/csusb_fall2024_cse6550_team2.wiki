@@ -43,7 +43,7 @@ The chatbot provides **24/7 academic assistance**, helping students make informe
 ---
 
 ## **5. Contributing**  
-We welcome contributions from all team members. Please refer to the **Contribution Guidelines** to learn more about how to participate in this project.
+We welcome contributions from all team members. Please refer to the **[Contribution Guidelines](#)** to learn more about how to participate in this project.
 
 - **Step 1**: Clone the repository.  
 - **Step 2**: Create your own branch.  
@@ -106,7 +106,7 @@ Run the Docker container to start the application. Use the command below:
 docker run -p 80:80 -p 5002:5002 -p 6002:6002 team2-app
 ```
 
-You can access the application at: [http://localhost/team2](http://localhost/team2) or [http://127.0.0.1:5002](http://127.0.0.1:5002) or [http://localhost:5002](http://localhost:5002)
+You can access the application at: [http://localhost/team2](http://localhost/team2) or [http://127.0.0.1:5002/](http://127.0.0.1:5002/) or [http://localhost:5002/](http://localhost:5002/)
 
 For further details on the project goals, architecture, or technical stack, feel free to explore the other wiki pages or reach out through the [discussion board](#).
 
