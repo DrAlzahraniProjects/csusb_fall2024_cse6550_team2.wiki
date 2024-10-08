@@ -23,11 +23,12 @@ ZAP, or "Zed Attack Proxy," is an open-source web application security scanner d
     * Extra the downloaded file
 ##
        tar -xzf ZAP_2.x.x_Linux.tar.gz
-
+##
    Navigate to the directory and run
 ##  
        ./zap.sh
 ##
+
 ### 3. Launch ZAP
  * Windows: Open ZAP from the start menu
  * Mac: Launch ZAP from applications
@@ -35,6 +36,7 @@ ZAP, or "Zed Attack Proxy," is an open-source web application security scanner d
 ##
     ./zap.sh
 ##
+
 ### 4.Configure Proxy
   * Set your browser to use ZAP as a proxy:
      * Host: localhost
