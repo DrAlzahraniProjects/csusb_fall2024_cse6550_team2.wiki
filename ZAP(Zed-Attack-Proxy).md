@@ -107,15 +107,3 @@ ZAP, or "Zed Attack Proxy," is an open-source web application security scanner d
 * OWASP ZAP Quick Start Guide: A beginner's guide to setting up ZAP and scanning for vulnerabilities [OWASP ZAP Quick Start Guide](https://www.zaproxy.org/docs/desktop/addons/quick-start/)
 ## Step 4: ZAP Add-ons Marketplace
 * ZAP has a built-in marketplace for add-ons to extend functionality, accessible from the ZAP UI under Manage Add-ons
-
-
-
-
-
-
-  
-
-
-
-
-
