@@ -1,11 +1,12 @@
-## Introduction
+## 1. Introduction
 * Denial of Service (DoS) is an attempt to attack a computer system, network, or service (like a chatbot) unavailable to users by sending too many requests which slows it down or completely stopping user access.
 * General types of DoS attacks are
      * Flooding Attacks: Sending an overwhelming number of requests to the system to exhaust resources.
      * Application-Layer Attacks: Targeting the software or application (like a chatbot) by exploiting specific weaknesses in how it processes requests.
      * Distributed Denial of Service (DDoS): Similar to a DoS attack, but carried out from multiple machines or networks.
 * Flooding Attack is the most common threat that would be expected to happen for this chatbot project.
-## DoS Protection Policy
+
+## 2. DoS Protection Policy
 * To protect the chatbot against DoS attacks, we are implementing the following measures
      * Rate Limiting
        * A user will be restricted to 10 questions per minute. If the limit is exceeded, the user will receive the following message
@@ -16,8 +17,9 @@
      * Bot Detection
        * Basic bot detection will be implemented to recognize and block automated systems trying to flood the chatbot with requests
      * Logging and Monitoring
-       * Logs of all requests will be stored, and traffic monitoring tools will be used to detect anomalies or potential DoS attacks   
-## Implementation and Configuration
+       * Logs of all requests will be stored, and traffic monitoring tools will be used to detect anomalies or potential DoS attacks
+   
+## 3. Implementation and Configuration
 * This requires a combination of techniques at different layers of the network and application stack. Here are common prevention methods, along with examples of installation, configuration, and code for setup
     1. Rate Limiting
        * Rate limiting restricts the number of requests a user or IP can make to a service within a certain period. This helps prevent overwhelming a system with traffic
@@ -101,7 +103,3 @@
             ```bash
                sudo nano /usr/share/nginx/html/custom_503.html
             ```
-          
-
-   
-
