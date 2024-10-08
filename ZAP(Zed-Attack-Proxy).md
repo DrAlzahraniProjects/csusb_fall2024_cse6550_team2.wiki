@@ -97,6 +97,23 @@ ZAP, or "Zed Attack Proxy," is an open-source web application security scanner d
 * Review Alerts
    * ZAP will categorize the vulnerabilities found (e.g., XSS, SQL Injection) under the Alerts tab. Each alert has detailed descriptions and recommended fixes
 
+---
+
+## **Usage**
+
+### **1. Scanning a Target Website**
+- **Spider the Website**: Enter the URL of the website you want to scan in the "URL to Attack" field. ZAP will crawl the site to find all accessible pages.
+- **Perform Active Scanning**: After the spider completes, click the "+" symbol and select "Active Scan" to perform vulnerability tests.
+
+### **2. Review the Results**
+- Alerts tab: ZAP logs any security issues detected during the scan. You can view detailed information about each alert, including risk levels and potential exploitations.
+
+### **3. Saving and Analyzing Reports**
+- Generate a report by navigating to **Reports > Generate Report**. Choose the desired format (HTML, XML) and location to save the file.
+- Review alerts categorized under the Alerts tab for vulnerabilities such as XSS or SQL Injection, each with detailed descriptions and recommended fixes.
+
+---
+
 ## Troubleshooting
 ### Step 1: Check Windows Firewall Settings
 * If ZAP can’t bind to a port or access certain resources, ensure that Windows Firewall isn’t blocking it. Allow ZAP through the firewall if necessary
