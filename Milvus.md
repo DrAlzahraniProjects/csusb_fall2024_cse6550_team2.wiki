@@ -1,3 +1,9 @@
+## Contents
+1. [What is Milvus?](#what-is-milvus)
+2. [Key Features](#key-features)
+3. [Milvus Architecture](#milvs-architecture)
+4. [Installation Guide](#installation-guide)
+
 ## 1. What is Milvus?
 
 <img width="164" alt="image" src="https://github.com/user-attachments/assets/6c6c8a86-d2ab-42e3-9945-7b2d6d219d1f">
