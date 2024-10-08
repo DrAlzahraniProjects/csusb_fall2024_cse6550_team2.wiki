@@ -1,6 +1,14 @@
 # **Welcome to the Academic Chatbot Advisor Project Wiki**  
 This repository, **csusb_fall2024_cse6550_team2**, is dedicated to the development of an **Academic Chatbot Advisor** for students at **California State University, San Bernardino (CSUSB)**. This project leverages modern technologies, including **Natural Language Processing (NLP)** and **Artificial Intelligence (AI)**, to build a virtual assistant that helps students navigate their academic journey efficiently.
 
+1. [Project Overview](#project-overview)<br/>
+2. [Key Features](#key-features)<br/>
+3. [Technologies Used](#technologies-used)<br/>
+4. [Development Phases](#development-phases)<br/>
+5. [Contributions](#contributions)<br/>
+6. [Useful Links](#useful-links)<br/>
+7. [Setup](#setup)<br/>
+
 ---
 
 ## **1. Project Overview**  
@@ -109,5 +117,3 @@ docker run -p 80:80 -p 5002:5002 -p 6002:6002 team2-app
 You can access the application at: [http://localhost/team2](http://localhost/team2) or [http://127.0.0.1:5002/](http://127.0.0.1:5002/) or [http://localhost:5002/](http://localhost:5002/)
 
 For further details on the project goals, architecture, or technical stack, feel free to explore the other wiki pages or reach out through the [discussion board](#).
-
----
