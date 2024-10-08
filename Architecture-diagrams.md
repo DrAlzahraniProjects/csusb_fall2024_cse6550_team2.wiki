@@ -49,6 +49,7 @@ Data Visualization: The response is returned to the frontend and visualized in a
 Real-Time Interaction: The system allows the user to interact with the results in real-time, enabling further queries or adjustments based on the results they receive.
 
 2. **Back end Architecture Diagram**
+Below architecture diagram represents how the backend components like Docker, Mamba, Streamlit, and Jupyter work together
 
 ![image](https://github.com/user-attachments/assets/d1a45c9a-b7b0-4470-93e9-896a3eca9ecd)
 
