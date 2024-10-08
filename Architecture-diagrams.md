@@ -52,27 +52,13 @@ Real-Time Interaction: The system allows the user to interact with the results i
 
 2. **Back end Architecture Diagram**
 
-
-
 ![image](https://github.com/user-attachments/assets/d1a45c9a-b7b0-4470-93e9-896a3eca9ecd)
 
 This diagram represents the Backend Architecture for a Dockerized application where Mamba manages package dependencies, Streamlit serves as the frontend, and Jupyter handles backend computation. It illustrates the data flow from user queries to backend processing and result display.
 
-1. **User Queries**: 
-  * The flow starts when a user interacts with the Streamlit frontend by submitting a query or providing input. For example, the user might ask Streamlit to display a data visualization or run a specific machine learning model.
-  * The Streamlit frontend processes this request and prepares the data to be sent to the backend for further processing.
+1. **User Queries:** The flow starts when a user interacts with the Streamlit frontend by submitting a query or providing input. For example, the user might ask Streamlit to display a data visualization or run a specific machine learning model. The Streamlit frontend processes this request and prepares the data to be sent to the backend for further processing.
 
-2. **API Call and Request**
-  *  API Call: Streamlit sends an API request to the backend. This request contains the user’s input or query and is forwarded to Jupyter for processing.
-  *  This communication is managed by an API that sends the input to the backend and awaits a response.
-3.  **Docker and Jupyter Process the Request**
-  *  The Docker container houses the entire environment, ensuring that Jupyter and Streamlit are running smoothly without compatibility issues. Docker also ensures consistency across different systems and hosts.
-  *  Mamba manages the package dependencies inside the Docker container, ensuring all the necessary libraries (like machine learning libraries, data visualization tools, etc.) are available for Jupyter to process the query.
-  *  Jupyter handles the backend computation. For instance, it may run a data analysis, train a machine learning model, or fetch data from a database. The results are then sent back to Streamlit through the same API.
-4.  **Response Handling and Data Output**
-  *  Data Flow: Jupyter processes the input based on the user’s request and sends the result back to the Streamlit frontend.
-  *  Streamlit receives the processed data and formats it for display in the user interface.
-5.  **Displaying Results in UI**
-
-  *  Data Output: Streamlit takes the processed data and displays the results to the user in real-time, whether it’s a data visualization, prediction result, or a response from the backend.
-  *  The user can then interact with the results, ask follow-up questions, or provide new inputs, restarting the flow.
+2. **API Call and Request:** Streamlit sends an API request to the backend. This request contains the user’s input or query and is forwarded to Jupyter for processing. This communication is managed by an API that sends the input to the backend and awaits a response.
+3.  **Docker and Jupyter Process the Request:** The Docker container houses the entire environment, ensuring that Jupyter and Streamlit are running smoothly without compatibility issues. Docker also ensures consistency across different systems and hosts. Mamba manages the package dependencies inside the Docker container, ensuring all the necessary libraries (like machine learning libraries, data visualization tools, etc.) are available for Jupyter to process the query. Jupyter handles the backend computation. For instance, it may run a data analysis, train a machine learning model, or fetch data from a database. The results are then sent back to Streamlit through the same API.
+4.  **Response Handling and Data Output:** Jupyter processes the input based on the user’s request and sends the result back to the Streamlit frontend. Streamlit receives the processed data and formats it for display in the user interface.
+5.  **Displaying Results in UI:** Streamlit takes the processed data and displays the results to the user in real-time, whether it’s a data visualization, prediction result, or a response from the backend. The user can then interact with the results, ask follow-up questions, or provide new inputs, restarting the flow.
