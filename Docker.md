@@ -1,4 +1,4 @@
-# Contents
+
 * [Installation](#Installation)
 * [Configuration](#Configuration)
 * [Implementation](#Implementation)
