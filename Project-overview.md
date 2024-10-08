@@ -3,59 +3,62 @@
 
 ---
 
-The **Academic Chatbot Advisor** is a collaborative initiative by students at **California State University, San Bernardino (CSUSB)** for the **CSE6550 (Fall 2024)** course. The chatbot uses **Natural Language Processing (NLP)** to assist students with academic queries such as course selection, GPA calculation, and graduation requirements. Its real-time capabilities aim to streamline the advisory process.
+The Academic Chatbot Advisor project is a collaborative initiative by a team of students at California State University, San Bernardino (CSUSB) as part of the course CSE6550 (Fall 2024). The project focuses on developing an intelligent conversational agent designed to assist students with their academic queries. The chatbot leverages Natural Language Processing (NLP) to simulate an interactive academic advisor that can provide real-time assistance on various academic matters.
+
+## **Key Objectives:**
+
+- **Automated Academic Guidance**: The primary goal of the chatbot is to help students access academic information anytime by answering questions related to course selection, academic progress, graduation requirements, GPA, and university policies.
+
+- **Integration with University Databases**: The chatbot will integrate with the university’s internal databases, allowing it to provide personalized responses. For example, it will use a student's academic records to suggest courses based on their completed credits, program requirements, and personal academic goals.
+
+- **User-Friendly and Scalable**: The project aims to create a user-friendly interface that will be available across web and mobile platforms. The chatbot must handle multiple queries simultaneously, especially during peak academic periods, such as enrollment or exam times.
+
+## **Features and Functionalities:**
+
+- **Natural Language Processing**: The chatbot uses NLP to understand user input and generate appropriate responses, simulating a natural conversation.
+
+- **Personalized Course Recommendations**: Based on the student's academic record, the chatbot can suggest relevant courses and provide advice on course prerequisites.
+
+- **Real-Time GPA Calculation**: The system can access student data and calculate their GPA based on the most recent grades.
+
+- **24/7 Availability**: Unlike human advisors, the chatbot is available around the clock, ensuring that students can receive assistance whenever needed.
+
+- **Feedback Mechanism**: The system includes a thumbs-up/thumbs-down feature to rate the chatbot’s responses, ensuring continuous improvement based on user feedback.
+
+## **Scope of the Project:**
+
+- **Phase 1**: Development of basic chatbot functionalities, such as answering FAQs and simple queries related to course offerings and academic policies.
+
+- **Phase 2**: Integration with student databases for personalized responses and academic tracking.
+
+- **Phase 3**: Enhancement of the NLP engine for more complex queries and improving the chatbot’s ability to provide detailed academic advice.
+
+*Future Plans*: There may be future integration with predictive analytics to provide students with long-term course planning and career advice based on academic performance and goals.
+
+## **Technologies Used:**
+
+- **Frontend**: HTML, CSS, and JavaScript for the user interface.
+
+- **Backend**: Python, Flask framework, and integration with university APIs to fetch real-time data.
+
+- **Natural Language Processing**: Python libraries such as NLTK, Spacy, or similar frameworks to process student queries and generate responses.
+
+- **Database**: SQL or NoSQL databases to store academic data and user interaction logs.
+
+## **Collaboration and Version Control:**
+
+The project development is managed through GitHub, where team members use branches and pull requests to contribute code. The repository hosts code for both frontend and backend components, along with system design documents and collaboration discussions.
+
+You can access the repository here for more detailed updates on the project’s progress.
+
+## **Challenges and Expected Impact:**
+
+- **Scalability**: Ensuring the system can handle a large number of simultaneous users during busy academic seasons.
+
+- **Data Security**: Handling sensitive student data securely and ensuring compliance with FERPA (Family Educational Rights and Privacy Act) standards.
+
+- **Impact**: The chatbot has the potential to reduce the workload on academic advisors by answering routine questions, providing students with quicker, more accessible support, and offering personalized advice based on real-time data.
+
+This project will serve as a valuable tool for both students and academic staff, streamlining the advisory process and improving the overall student experience at CSUSB.
 
 ---
-
-## **Key Objectives**
-
-- **Automated Academic Guidance**: Provides real-time assistance on academic matters like course selection, GPA, and university policies.
-- **Integration with University Databases**: Personalized responses using student academic records to recommend courses.
-- **User-Friendly and Scalable**: Ensures ease of use and handles multiple queries during peak times.
-
----
-
-## **Features and Functionalities**
-
-- **NLP**: Understands user input and generates conversational responses.
-- **Personalized Course Recommendations**: Suggests relevant courses based on the student’s academic record.
-- **Real-Time GPA Calculation**: Automatically calculates GPA from real-time data.
-- **24/7 Availability**: Available at all times for immediate assistance.
-- **Feedback Mechanism**: Thumbs-up/thumbs-down feature for continuous improvement.
-
----
-
-## **Scope of the Project**
-
-- **Phase 1**: Develop basic functionalities like answering FAQs.
-- **Phase 2**: Integrate with student databases for personalized responses.
-- **Phase 3**: Enhance NLP for complex queries and detailed academic advice.
-
-*Future Plans*: Integrating predictive analytics for long-term course planning and career advice.
-
----
-
-## **Technologies Used**
-
-- **Frontend**: HTML, CSS, JavaScript.
-- **Backend**: Python, Flask, and university API integrations.
-- **NLP**: Libraries like NLTK, Spacy for processing queries.
-- **Database**: SQL/NoSQL for storing data and user logs.
-
----
-
-## **Collaboration and Version Control**
-
-The project is managed through **GitHub** using branches and pull requests for collaboration. The repository hosts code for both the frontend and backend, including system design documents and collaboration discussions.
-
-[Link to Repository](#)
-
----
-
-## **Challenges and Expected Impact**
-
-- **Scalability**: Managing high query loads during academic peak times.
-- **Data Security**: Ensuring compliance with **FERPA** standards for student data security.
-- **Impact**: Reducing advisor workload by handling routine questions and providing real-time, personalized support.
-
-This project will improve the student experience by providing quicker access to academic advice and reducing the dependency on human advisors.
