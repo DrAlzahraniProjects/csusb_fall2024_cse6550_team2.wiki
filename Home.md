@@ -54,10 +54,10 @@ We welcome contributions from all team members. Please refer to the **Contributi
 ## **6. Useful Links**  
 
 - [Project Repository](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team2)  
-- Project Discussions  
-- Documentation  
+- [Project Discussions](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team2/wiki/Project-Discussions)
+- [Documentation](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team2/wiki/Documentation)  
 - [Introduction](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team2/wiki/Introduction)  
-- [Architecture diagrams](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team2/wiki/Architecture-diagrams)  
+- [Architecture Diagrams](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team2/wiki/Architecture-Diagrams)  
 - [BSCE](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team2/wiki/BSCE)  
 - [DoS](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team2/wiki/DoS)  
 - [Docker](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team2/wiki/Docker)  
@@ -106,8 +106,8 @@ Run the Docker container to start the application. Use the command below:
 docker run -p 80:80 -p 5002:5002 -p 6002:6002 team2-app
 ```
 
-You can access the application at: [http://localhost/team2](http://localhost/team2) or [http://127.0.0.1:5002](http://127.0.0.1:5002).
+You can access the application at: [http://localhost/team2](http://localhost/team2) or [http://127.0.0.1:5002](http://127.0.0.1:5002) or [http://localhost:5002](http://localhost:5002)
 
-For further details on the project goals, architecture, or technical stack, feel free to explore the other wiki pages or reach out through the discussion board.
+For further details on the project goals, architecture, or technical stack, feel free to explore the other wiki pages or reach out through the [discussion board](#).
 
 ---
