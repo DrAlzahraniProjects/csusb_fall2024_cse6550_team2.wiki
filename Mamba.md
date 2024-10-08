@@ -1,30 +1,36 @@
-# Mamba
-
-## Table of Contents
-1. [Installation](#installation)
-2. [Configuration](#configuration)
-3. [Implementation](#implementation)
-4. [Usage](#usage)
+## **Contents**
+1. [Installation](#installation)  
+2. [Configuration](#configuration)  
+3. [Implementation](#implementation)  
+4. [Usage](#usage)  
 5. [Troubleshooting](#troubleshooting)
 
-## Installation
+---
 
-### Base Image
+## **1. Installation**
+
+### **Base Image**
+
 We use `python:3.10-slim` as the base image for a lightweight container with necessary Python functionalities:
-```Dockerfile
+
+```dockerfile
 FROM python:3.10-slim
 ENV DEBIAN_FRONTEND=noninteractive
 ```
 
-### Install System Dependencies
+### **Install System Dependencies**
+
 Install essential dependencies:
-```Dockerfile
+
+```bash
 RUN apt-get update && apt-get install -y wget nginx
 ```
 
-### Install Mambaforge
+### **Install Mambaforge**
+
 Install Mambaforge based on system architecture:
-```Dockerfile
+
+```bash
 RUN ARCH=$(uname -m) && \
     if [ "$ARCH" = "x86_64" ]; then \
         wget https://github.com/conda-forge/miniforge/releases/latest/download/Mambaforge-Linux-x86_64.sh; \
@@ -37,59 +43,97 @@ RUN ARCH=$(uname -m) && \
     rm Mambaforge-Linux-*.sh && \
     apt-get clean
 ```
-## Configuration
 
-### Set Mambaforge in PATH
+---
+
+## **2. Configuration**
+
+### **Set Mambaforge in PATH**
+
 Add Mambaforge to the system path:
-```Dockerfile
+
+```bash
 ENV PATH="/root/mambaforge/bin:$PATH"
 ```
-### Create Python 3.10 Environment
+
+### **Create Python 3.10 Environment**
+
 Create a new environment and clean cache:
-```Dockerfile
+
+```bash
 RUN /root/mambaforge/bin/mamba create -n team_env python=3.10 -y && \
     /root/mambaforge/bin/mamba clean --all -f -y
 ```
-## Implementation
-### Activate the Environment
+
+---
+
+## **3. Implementation**
+
+### **Activate the Environment**
+
 Activate the environment on each shell:
-```Dockerfile
+
+```bash
 SHELL ["/bin/bash", "-c"]
 RUN echo "source /root/mambaforge/bin/activate team_env" >> ~/.bashrc
 ```
-### Install Python Packages
+
+### **Install Python Packages**
+
 Install required packages from `requirements.txt`:
-```Dockerfile
+
+```dockerfile
 COPY requirements.txt /app/requirements.txt
 RUN /bin/bash -c "source ~/.bashrc && mamba install --yes --file /app/requirements.txt && mamba clean --all -f -y"
 ```
-## Usage
-### NGINX Setup
+
+---
+
+## **4. Usage**
+
+### **NGINX Setup**
+
 Copy NGINX configuration:
-```Dockerfile
+
+```dockerfile
 COPY nginx.conf /etc/nginx/nginx.conf
 ```
-### Expose Ports
+
+### **Expose Ports**
+
 Expose required ports for services like Streamlit:
-```Dockerfile
+
+```dockerfile
 EXPOSE 5003
 EXPOSE 6003
 ```
-### Running the Application
+
+### **Running the Application**
+
 Run the application with Python:
-```Dockerfile
+
+```dockerfile
 ENTRYPOINT ["python"]
 CMD ["app.py"]
 ```
-## Troubleshooting
-### Mambaforge Installation Issues
+
+---
+
+## **5. Troubleshooting**
+
+### **Mambaforge Installation Issues**
+
 Ensure you are using a supported architecture. Check it using:
-```Dockerfile
+
+```bash
 RUN uname -m
 ```
-### Python Packages Not Installing
+
+### **Python Packages Not Installing**
+
 If package installation fails, verify the `requirements.txt` format and contents. To troubleshoot, access the container:
-```Dockerfile
+
+```bash
 docker exec -it <container_name> /bin/bash
 source /root/mambaforge/bin/activate team_env
 mamba install --yes --file /app/requirements.txt
