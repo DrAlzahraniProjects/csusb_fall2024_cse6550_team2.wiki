@@ -1,3 +1,5 @@
+---
+
 1. [Codespace](#codespace)<br/>
 2. [Pages](#pages)<br/>
 3. [Wiki](#wiki)<br/>
@@ -9,12 +11,16 @@
 9. [ Issue Tracking](#issue-tracking)<br/>
 10. [Pull Requests](#pull-requests)<br/>
 
+---
+
 ## 1. Codespace
 * **Purpose:** Cloud-based development environment.
 * **Installation:** Go to your GitHub repository, click on the `Code` button, and select **Open with Codespaces**.
 * **Configuration:** Customize your environment by adding a `.devcontainer` folder with the necessary configuration files (e.g., Dockerfile, devcontainer.json).
 * **Implementation:** Use Codespaces for coding, testing, and debugging directly in the cloud.
 * **Link:** [GitHub Codespaces](https://docs.github.com/en/codespaces)
+
+---
 
 ## 2. Pages
 * **Purpose:** Host project documentation and demos.
@@ -23,12 +29,16 @@
 * **Implementation:** Deploy your website using Jekyll, or upload HTML files directly.
 * **Link:** [GitHub Pages](https://docs.github.com/en/pages)
 
+---
+
 ## 3. Wiki
 * **Purpose:** Project documentation repository.
 * **Installation:** Navigate to your repository and click the **Wiki** tab, then click **Create the first page**.
 * **Configuration:** Organize your Wiki with folders or sections for different aspects of your project.
 * **Implementation:** Add key documents like SRS, system architecture, etc.
 * **Link:** [GitHub Wiki](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team2/wiki)
+
+---
 
 ## 4. Copilot Chat
 * **Purpose:** Real-time AI-powered coding assistance.
@@ -37,6 +47,7 @@
 * **Implementation:** Use the chat window for debugging, code suggestions, and pair programming.
 * **Link:** [GitHub Copilot](https://github.com/features/copilot)
 
+---
 
 ## 5. Copilot X
 * **Purpose:** Enhanced AI-based code completion.
@@ -45,6 +56,7 @@
 * **Implementation:** Use Copilot X to improve coding productivity by accepting AI suggestions.
 * **Link:** [GitHub Copilot X](https://github.com/features/copilot-x)
 
+---
 
 ## 6. Actions
 * **Purpose:** Automate workflows for CI/CD.
@@ -53,6 +65,7 @@
 * **Implementation:** Trigger workflows automatically on `push`, `pull`, or schedule.
 * **Link:** [GitHub Actions](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team2/actions/new)
 
+---
 
 ## 7. Projects
 * **Purpose:** Task and milestone management.
@@ -61,6 +74,7 @@
 * **Implementation:** Use issues, pull requests, and tasks to manage the project lifecycle.
 * **Link:** [GitHub Projects](https://docs.github.com/en/issues/planning-and-tracking-with-projects)
 
+---
 
 ## 8. Discussions
 * **Purpose:** Facilitate team communication.
@@ -78,10 +92,13 @@
 * **Implementation:** Manage the project’s progress through issues.
 * **Link:** [GitHub Issues](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team2/issues)
 
+---
 
 ## 10. Pull Requests
 * **Purpose:** Manage code reviews and merges.
 * **Installation:** Navigate to **Pull Requests** and create a new one from any feature branch.
 * **Configuration:** Set up branch protection rules to require review before merging.
 * **Implementation:** Collaborate with peers, conduct reviews, and merge code safely.
-* **Link:** [GitHub Pull Requests](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team2/pulls)
+* **Link:** [GitHub Pull Requests](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team2/pulls)\
+
+---
