@@ -11,8 +11,7 @@
 
 ## 1. Codespace
 * **Purpose:** Cloud-based development environment.
-* **Installation:**
-   - Go to your GitHub repository, click on the `Code` button, and select **Open with Codespaces**.
+* **Installation:** Go to your GitHub repository, click on the `Code` button, and select **Open with Codespaces**.
 * **Configuration:**
    - Customize your environment by adding a `.devcontainer` folder with the necessary configuration files (e.g., Dockerfile, devcontainer.json).
 * **Implementation:**
