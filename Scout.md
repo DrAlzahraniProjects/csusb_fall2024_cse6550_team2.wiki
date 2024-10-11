@@ -164,6 +164,18 @@ docker run -d --name docker-scout-container docker-scout-image
 ### **Accessing Docker Scout Interface**
 
 If Docker Scout provides a web interface, you can access it via your web browser at `http://localhost:5000` or the port you have configured.
+![WhatsApp Image 2024-10-11 at 1 00 31 AM](https://github.com/user-attachments/assets/08e3248f-68c5-4a93-8096-f9fb8ae5c685)
+![WhatsApp Image 2024-10-11 at 12 03 01 AM](https://github.com/user-attachments/assets/866efb16-b90b-4195-b3c1-dea026c2496b)
+![WhatsApp Image 2024-10-11 at 1 01 50 AM](https://github.com/user-attachments/assets/c74f36a4-dea8-44a1-a19d-0dcb291fe719)
+![WhatsApp Image 2024-10-11 at 12 04 49 AM](https://github.com/user-attachments/assets/ad64b590-4428-4b57-a353-ce5889a9a5e9)
+![WhatsApp Image 2024-10-11 at 12 05 43 AM](https://github.com/user-attachments/assets/2249cad7-d24d-4d8b-9ddd-2c0fb7f7e5ca)
+![What
+![WhatsApp Image 2024-10-11 at 12 14 35 AM](https://github.com/user-attachments/assets/7c9d89af-6ba2-4544-ae3f-e7d9b9f60dd4)
+sApp Image 20
+![WhatsApp Image 2024-10-11 at 12 22 48 AM](https://github.com/user-attachments/assets/9f91fd22-6ac4-4b00-bc0c-c5389ab8db76)
+24-10-11 at 12 10 06 AM](https://github.com/user-attachments/assets/d4bbcafc-0180-4f1e-8149-f08e6e594ac7)
+![WhatsApp Image 2024-10-11 at 12 14 35 AM](https://github.com/user-attachments/assets/0f88f6d4-f19f-41f3-9f07-77591b4cf8ee)
+![WhatsApp Image 2024-10-11 at 12 22 48 AM](https://github.com/user-attachments/assets/34d61676-f403-452c-8638-4d9e1c7de8ce)
 
 ---
 
