@@ -172,6 +172,8 @@ You can now use your Langchain-powered chatbot in various ways:
 * Interactive Chatbot: Create a loop to continuously accept user input and provide responses.
 * Integrations: Integrate with web frameworks (e.g., Flask or FastAPI) for deploying your chatbot as a web app.
 * Logging: Implement logging to keep track of interactions for future analysis.
+![WhatsApp Image 2024-10-11 at 02 41 28_121714f2](https://github.com/user-attachments/assets/313790da-f0dc-409a-a070-9ac467ecb1f3)
+
 
 ## 5. Troubleshooting
 * API Key Errors: Ensure your API keys are correct and that you have sufficient permissions for the services.
