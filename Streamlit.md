@@ -50,8 +50,12 @@ To include the CSS file for styling the website, add the following code in `app.
 with open("assets/style.css") as f:
     st.markdown(f'<style>{f.read()}</style>', unsafe_allow_html=True)
 ```
+This is where we placed the styling in order to stay organized
+
+![image](https://github.com/user-attachments/assets/030ba6ca-bc1d-4e19-98b1-0ac85bccc3c5)
 
 ---
+
 
 ## **3. Implementation**
 
@@ -78,24 +82,30 @@ with open("assets/style.css") as f:
      ```python
      user_input = st.text_input("Your message:")
      ```
+   - ![image](https://github.com/user-attachments/assets/1ddf9ad3-6ca9-4f29-b5e2-7f9d5937153b)
 
-   - **Sidebar**: Create a sidebar for additional information.
+   - **Sidebar**: Create a sidebar for additional information that can be opened an closed. We used it to store the metric data for the chat bot.
      ```python
      st.sidebar.title("Metric Summary")
      st.sidebar.expander("Expand for more info")
      ```
+     ![image](https://github.com/user-attachments/assets/fa63fd25-bd05-41aa-8dd1-fb109c06a89a)
 
-   - **Set Page Config**: Set a custom tab title:
+    - **Set Page Config**: Set a custom tab title of the users choice and by default the tab title is "app".
      ```python
      st.set_page_config(page_title="Academic Chatbot - Team2")
      ```
+     ![image](https://github.com/user-attachments/assets/b16e6013-e625-4ea7-869e-da2b21a7d224)
+
 
 ---
 
 ## **4. Usage**
 
 ### **Running the Application**:
-- Start the application using the command specified in the Dockerfile. Access the app through your web browser using the provided URLs.
+- Start the application using the command specified in the Dockerfile. Access the app through your web browser using the provided URLs. If you see this message then the server is running and streamlet is working.
+
+![image](https://github.com/user-attachments/assets/371b078c-8a41-4158-a228-badc8b8eda16)
 
 ### **Interacting with the Chatbot**:
 - Users can input their questions, receive responses, and navigate through various features of the application.
