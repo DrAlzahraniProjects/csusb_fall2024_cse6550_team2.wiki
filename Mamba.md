@@ -9,132 +9,116 @@
 
 ## **1. Installation**
 
-### **Base Image**
-
-We use `python:3.10-slim` as the base image for a lightweight container with necessary Python functionalities:
-
-```dockerfile
-FROM python:3.10-slim
-ENV DEBIAN_FRONTEND=noninteractive
-```
-
-### **Install System Dependencies**
-
-Install essential dependencies:
+Mamba requires Conda to be installed first, so we'll start with installing either Miniconda or Anaconda. You can choose depending on your needs.
+* Install Miniconda (lightweight version):
 
 ```bash
-RUN apt-get update && apt-get install -y wget nginx
+wget https://repo.anaconda.com/miniconda/Miniconda3-latest-Linux-x86_64.sh
+bash Miniconda3-latest-Linux-x86_64.sh
 ```
 
-### **Install Mambaforge**
-
-Install Mambaforge based on system architecture:
+Follow the prompts to complete the installation.
+* Install Anaconda (full distribution):
 
 ```bash
-RUN ARCH=$(uname -m) && \
-    if [ "$ARCH" = "x86_64" ]; then \
-        wget https://github.com/conda-forge/miniforge/releases/latest/download/Mambaforge-Linux-x86_64.sh; \
-    elif [ "$ARCH" = "aarch64" ]; then \
-        wget https://github.com/conda-forge/miniforge/releases/latest/download/Mambaforge-Linux-aarch64.sh; \
-    else \
-        echo "Unsupported architecture: $ARCH" && exit 1; \
-    fi && \
-    bash Mambaforge-Linux-*.sh -b && \
-    rm Mambaforge-Linux-*.sh && \
-    apt-get clean
+wget https://repo.anaconda.com/archive/Anaconda3-latest-Linux-x86_64.sh
+bash Anaconda3-latest-Linux-x86_64.sh
 ```
 
----
+***
+Follow the instructions provided during the installation.
+
+Once Conda or Anaconda is installed, install Mamba in the base environment:
+```bash
+conda install mamba -n base -c conda-forge
+```
+This command installs Mamba system-wide within your Conda base environment.
 
 ## **2. Configuration**
 
-### **Set Mambaforge in PATH**
-
-Add Mambaforge to the system path:
-
-```bash
-ENV PATH="/root/mambaforge/bin:$PATH"
-```
-
-### **Create Python 3.10 Environment**
-
-Create a new environment and clean cache:
+After installation, configure Mamba by setting up environments where you will manage your dependencies.
+* Create a new environment:
 
 ```bash
-RUN /root/mambaforge/bin/mamba create -n team_env python=3.10 -y && \
-    /root/mambaforge/bin/mamba clean --all -f -y
+mamba create -n myenv python=3.9
 ```
-
----
+Replace `myenv` with your desired environment name and select the Python version you need.
+* Activate the environment:
+```bash
+mamba activate myenv
+```
+You can customize your environment further by installing specific versions of other packages as needed.
 
 ## **3. Implementation**
 
-### **Activate the Environment**
+Mamba simplifies package management with much faster package resolution than Conda. To implement it in your workflow:
 
-Activate the environment on each shell:
+* Use Mamba to install packages in your environment. For example:
+```bash
+mamba install numpy pandas
+```
+This installs NumPy and Pandas into the active environment.
+* Use Mamba to update packages:
+```bash
+mamba update package-name
+```
+* Create environment files for reproducibility:
 
 ```bash
-SHELL ["/bin/bash", "-c"]
-RUN echo "source /root/mambaforge/bin/activate team_env" >> ~/.bashrc
+mamba env export > environment.yml
+
 ```
+This will help others replicate your environment easily.
 
-### **Install Python Packages**
-
-Install required packages from `requirements.txt`:
-
-```dockerfile
-COPY requirements.txt /app/requirements.txt
-RUN /bin/bash -c "source ~/.bashrc && mamba install --yes --file /app/requirements.txt && mamba clean --all -f -y"
-```
-
----
 
 ## **4. Usage**
+This will help others replicate your environment easily.
 
-### **NGINX Setup**
+* Activate the environment when starting your project:
 
-Copy NGINX configuration:
+```bash
+mamba activate myenv
+```
+* Install or update packages faster than Conda:
 
-```dockerfile
-COPY nginx.conf /etc/nginx/nginx.conf
+```bash
+mamba install <package-name>
+```
+* Deactivate the environment after finishing:
+```bash
+mamba deactivate
 ```
 
-### **Expose Ports**
+* List all environments:
+```bash
+mamba env list
 
-Expose required ports for services like Streamlit:
-
-```dockerfile
-EXPOSE 5003
-EXPOSE 6003
 ```
-
-### **Running the Application**
-
-Run the application with Python:
-
-```dockerfile
-ENTRYPOINT ["python"]
-CMD ["app.py"]
-```
-
----
 
 ## **5. Troubleshooting**
 
-### **Mambaforge Installation Issues**
+* Issue: Mamba command not found after installation.
 
-Ensure you are using a supported architecture. Check it using:
-
-```bash
-RUN uname -m
-```
-
-### **Python Packages Not Installing**
-
-If package installation fails, verify the `requirements.txt` format and contents. To troubleshoot, access the container:
+* Solution: Make sure that Conda is properly initialized. Run:
 
 ```bash
-docker exec -it <container_name> /bin/bash
-source /root/mambaforge/bin/activate team_env
-mamba install --yes --file /app/requirements.txt
+conda init bash
+source ~/.bashrc
+
 ```
+Then, try reinstalling Mamba if necessary.
+
+* Issue: Environment activation doesn’t work.
+
+* Solution: Ensure that Mamba is installed in the base environment, and the environment is created correctly. Verify by running:
+
+```bash
+mamba --version
+```
+* Issue: Slow package resolution or broken dependencies.
+
+* Solution: Run Mamba with the `--strict-channel-priority` flag to avoid conflicts:
+```bash
+mamba install --strict-channel-priority <package-name>
+```
+For more troubleshooting tips, visit the [Mamba documentation](https://mamba.readthedocs.io/).
