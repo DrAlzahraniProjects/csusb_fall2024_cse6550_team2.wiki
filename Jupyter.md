@@ -66,6 +66,11 @@
 
 ![image](https://github.com/user-attachments/assets/0d5a2726-df25-49f9-b84d-929775bde2aa)
 
+by doing this
+
+![image](https://github.com/user-attachments/assets/d1b66590-f075-4ab5-8fd8-58f7e1e06f25)
+
+
 * Markdown allows us to write well formatted notes using
 ##
     # for titles
@@ -75,9 +80,9 @@
 ##
 
 * Jupyter allows us to put python normally alongside the markdowns
-##
-   print("Hello, World - Team 2!")
-##
+
+![image](https://github.com/user-attachments/assets/a3e29b2c-edc6-42c5-a32f-280db01216f5)
+
 
 ## Troubleshooting
 * check for port conflicts 
