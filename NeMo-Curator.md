@@ -23,7 +23,7 @@ FROM python:3.9-slim
 
 Install the essential system dependencies required for the NeMo setup, such as ```wget``` and ```git```.
 
-```bash
+```dockerfile
 RUN apt-get update && apt-get install -y wget
 ```
 
@@ -31,7 +31,7 @@ RUN apt-get update && apt-get install -y wget
 
 Install Mamba for efficient package management. You can also directly install Python packages with pip or Mamba based on your requirements.
 
-```bash
+```dockerfile
 RUN /root/miniconda3/bin/conda install mamba -c conda-forge -y \
 
     && /root/miniconda3/bin/mamba create -n team2_env python=3.11 -y \
@@ -42,8 +42,10 @@ RUN /root/miniconda3/bin/conda install mamba -c conda-forge -y \
 
 Install Guardrails if needed:
 
-```bash
-RUN pip install guardrails
+```dockerfile
+RUN mamba install -c conda-forge nemo_toolkit[all]
+
+RUN pip install nemo-curator==0.3.0
 ```
 
 ---
