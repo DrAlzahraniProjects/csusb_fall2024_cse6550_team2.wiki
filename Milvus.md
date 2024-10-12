@@ -52,7 +52,7 @@ def insert_data(collection, texts, model):
     print(f"Inserted {len(texts)} records into '{collection.name}'.")
 
 ```
-### 2.3 Configuration Setup
+### 3. Configuration Setup
 * **docker-compose.yml**: Defines and manages the multi-container setup.
 * **.env.local and .env.prod**: Store environment-specific variables like MILVUS_HOST, MILVUS_PORT, and HUGGINGFACE_TOKEN.
 * **config.toml**: Configures Streamlit settings to enable auto-reload and set server parameters.
