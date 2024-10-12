@@ -100,7 +100,7 @@ response = guard.run(model_input)
 Expose necessary ports:
 
 ```dockerfile
-EXPOSE 5000
+EXPOSE 5002
 ```
 
 ### **Running the Application**
