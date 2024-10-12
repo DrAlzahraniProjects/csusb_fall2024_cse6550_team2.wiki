@@ -138,6 +138,9 @@ If you encounter errors like "No such file or directory," ensure the directory f
 ##
      if not os.path.exists(directory_path):
         os.makedirs(directory_path)
+
+![image](https://github.com/user-attachments/assets/165d100e-96e1-4e41-ab7f-629a581b660d)
+
 * Dimension Mismatch
 Ensure the dimensionality of the vectors matches the index configuration. For example, if you create an index with dimension = 128, make sure the vectors being added have 128 dimensions.
 
@@ -145,3 +148,5 @@ Ensure the dimensionality of the vectors matches the index configuration. For ex
 Verify all required libraries are installed (faiss, numpy). If you encounter import errors, you can install the libraries with:
 ##
      pip install faiss-cpu numpy
+
+![WhatsApp Image 2024-10-12 at 01 20 17_6ed25336](https://github.com/user-attachments/assets/5bc3c3f2-0c23-4c54-b358-41e3a8a79036)
