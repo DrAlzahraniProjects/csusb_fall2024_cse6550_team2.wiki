@@ -15,7 +15,7 @@ Course: **CSE 6550: Software Engineering Concepts - Fall 2024**
 
 ---
 
-## **Contents**  
+### **Contents**  
 - [1. Introduction](#1-introduction)  
 - [2. Overall Description](#2-overall-description)  
   - 2.1 Product Perspective  
@@ -28,14 +28,25 @@ Course: **CSE 6550: Software Engineering Concepts - Fall 2024**
   - 3.3 Hardware Interfaces  
   - 3.4 Communications Interfaces  
 - [4. System Features](#4-system-features)  
-  - 4.1 Course Recommendation System  
-  - 4.2 GPA Calculator  
-  - 4.3 FAQ Automation  
+  - 4.1 Query Processing  
+    - Description and Priority  
+    - Stimulus/Response Sequences  
+    - Functional Requirements  
+  - 4.2 Feedback Mechanism  
+    - Description and Priority  
+    - Stimulus/Response Sequences  
+    - Functional Requirements  
+  - 4.3 Usage Statistics and Analytics  
+    - Description and Priority  
+    - Stimulus/Response Sequences  
+    - Functional Requirements  
 - [5. Non-functional Requirements](#5-non-functional-requirements)  
   - 5.1 Performance Requirements  
   - 5.2 Security Requirements  
   - 5.3 Usability  
   - 5.4 Availability  
+- [Appendix A – Definitions and Acronyms](#appendix-a--definitions-and-acronyms)  
+- [Appendix B – References](#appendix-b--references)
 
 ---
 
@@ -85,30 +96,83 @@ All communication between the chatbot and the backend servers will occur over se
 ---
 
 ### **4. System Features**  
-The system includes various essential features that allow it to deliver accurate and personalized academic guidance. These features include the **Course Recommendation System**, **GPA Calculator**, and **FAQ Automation**, which are integral to providing students with reliable academic support.
+The system includes several essential features that enable it to deliver accurate and personalized academic guidance. These features include **Query Processing**, **Feedback Mechanism**, and **Usage Statistics and Analytics**.
 
-#### 4.1 Course Recommendation System  
-The **Course Recommendation System** will analyze a student’s academic progress to provide personalized suggestions for future course enrollments. This feature will access the student’s transcript and compare completed courses with the degree requirements. By doing so, it will recommend courses that align with the student's current academic standing and long-term goals. This system will help students avoid unnecessary courses and ensure they remain on track for graduation.
+#### 4.1 Query Processing  
 
-#### 4.2 GPA Calculator  
-The **GPA Calculator** will allow students to calculate their current GPA based on their most recent grades. The system will access the university’s database to fetch grade data in real-time and compute the GPA using the university’s official grading scale. Students will also have the option to input hypothetical grades to see how their GPA might change based on future performance. This feature will help students better understand their academic standing and make informed decisions about course selection and study habits.
+**Description and Priority**  
+The **Query Processing** feature is a crucial component of the chatbot, allowing students to submit academic inquiries through a chat interface. This feature employs Natural Language Processing (NLP) techniques to interpret the user's intent and context. Its high priority is due to its central role in facilitating effective communication between students and the system.
 
-#### 4.3 FAQ Automation  
-The chatbot will maintain a comprehensive database of **Frequently Asked Questions (FAQs)**, providing students with instant answers to common academic queries. When students ask a question, the system will automatically pull the relevant information from this database and provide an accurate response. This automation reduces the need for human advisors to answer repetitive queries and ensures students receive immediate, reliable information.
+**Stimulus/Response Sequences**  
+1. The student submits a question in the chat box.
+2. The chatbot processes the input using NLP algorithms.
+3. The system retrieves relevant information from the database.
+4. The chatbot provides an appropriate response in the chat window.
+
+**Functional Requirements**  
+- The system shall accept text input from users.
+- The system shall analyze queries and return responses within **2-3 seconds**.
+- The system shall support multiple simultaneous queries from different users.
+
+#### 4.2 Feedback Mechanism  
+
+**Description and Priority**  
+The **Feedback Mechanism** allows students to rate the chatbot's responses using a thumbs-up/thumbs-down feature. This mechanism is essential for maintaining the quality of interactions and driving continuous improvement based on user feedback.
+
+**Stimulus/Response Sequences**  
+1. After receiving a response, the student can select a thumbs-up or thumbs-down.
+2. The feedback is logged in the system for analysis and future enhancements.
+
+**Functional Requirements**  
+- The system shall provide options for users to give feedback on chatbot responses.
+- The system shall store feedback for analysis and performance tracking.
+- The system shall utilize feedback to refine response accuracy and relevance.
+
+#### 4.3 Usage Statistics and Analytics  
+
+**Description and Priority**  
+The **Usage Statistics and Analytics** feature is designed to track various performance metrics of the chatbot. It captures data on user interactions, query volumes, and response times, which are critical for assessing the chatbot's effectiveness and identifying areas for improvement.
+
+**Stimulus/Response Sequences**  
+1. The system records each user interaction in a log.
+2. The system aggregates this data for reporting and analysis.
+
+**Functional Requirements**  
+- The system shall log user interactions, including timestamps and query types.
+- The system shall generate reports on user engagement and response times.
+- The system shall analyze usage patterns to inform future development.
 
 ---
 
 ### **5. Non-functional Requirements**  
-The non-functional requirements define how the system performs, ensuring that it meets the necessary security, scalability, and usability standards. These requirements ensure that the chatbot functions effectively, even under heavy use.
+Non-functional requirements define the operational attributes of the system, ensuring it meets quality standards for performance, security, usability, and availability.
 
 #### 5.1 Performance Requirements  
-The system must be capable of processing queries and delivering responses within **2-3 seconds**. During peak academic periods, such as course registration, the system must support **up to 150 concurrent users** without experiencing significant performance degradation. The architecture must facilitate efficient resource management to ensure a seamless user experience, even when usage spikes occur. Furthermore, the chatbot should be designed to automatically scale resources based on real-time demand, ensuring consistent performance across varying loads.
+The system shall be designed to respond to user queries within **2-3 seconds** to ensure a smooth user experience. Additionally, it must support up to **150 concurrent users** without noticeable degradation in performance, particularly during peak times such as registration periods.
 
 #### 5.2 Security Requirements  
-The system must comply with the **Family Educational Rights and Privacy Act (FERPA)** to protect the privacy of student data. All data exchanged between the chatbot and the database must be encrypted both in transit and at rest. Additionally, the system must include user authentication measures to ensure only authorized students can access their academic records. Logging and monitoring of interactions will be implemented to quickly identify and respond to any security incidents. Regular security assessments will ensure that the system is resilient against potential threats.
+The system must comply with the **Family Educational Rights and Privacy Act (FERPA)** to safeguard student information. All data transactions between the chatbot and university databases shall be encrypted, ensuring both data in transit and at rest are secure. Furthermore, user authentication measures must be in place to restrict access to authorized individuals only.
 
 #### 5.3 Usability  
-The chatbot’s interface should be intuitive and easy to use, requiring minimal guidance or training for students and academic staff. The design must follow best practices for accessibility, ensuring that all students, including those with disabilities, can interact with the system effectively. The system must provide clear error messages and guidance in case of incorrect input or system errors, improving the overall user experience. Usability testing will be conducted to gather feedback and make iterative improvements to the interface.
+The chatbot's interface should be intuitive, requiring minimal training for users to navigate effectively. It must adhere to best practices for accessibility, ensuring all students, including those with disabilities, can utilize the system. Clear error messages should guide users in case of incorrect input or system failures, enhancing the overall user experience.
 
 #### 5.4 Availability  
-The system must maintain an availability rate of **99.9%** during critical academic periods, such as registration and exam times. This will ensure that students can rely on the chatbot for assistance when they need it most. To achieve this, the system should include backup and recovery processes to minimize downtime in the event of a system failure. The system should also be regularly updated with security patches and performance improvements to ensure it remains reliable and secure.
+The system must maintain an availability rate of **99.9%**, particularly during critical academic periods. This requirement ensures that students can rely on the chatbot for assistance whenever needed. The system should include backup processes and regular maintenance to minimize downtime and enhance reliability.
+
+---
+
+## **Appendix A – Definitions and Acronyms**  
+- **AI**: Artificial Intelligence  
+- **API**: Application Programming Interface  
+- **FR**: Functional Requirement  
+- **NFR**: Non-functional Requirement  
+- **NLP**: Natural Language Processing  
+- **SRS**: Software Requirements Specification  
+- **FERPA**: Family Educational Rights and Privacy Act  
+
+---
+
+## **Appendix B – References**  
+- CSUSB [Website](https://www.csusb.edu)  
+- IEEE SRS Standards [Link](https://ieeexplore.ieee.org/document/748830)  
+- Relevant Academic Literature and Articles on NLP and Chatbots
