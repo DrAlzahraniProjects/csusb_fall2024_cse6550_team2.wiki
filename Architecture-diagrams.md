@@ -12,11 +12,8 @@
 Architecture diagrams describe the structure and organization of a system and its components at a high level. They show how different parts of a system (modules, components, subsystems) are related and how they communicate with one another.
 
 ## Architecture Diagram:
-Figma Link
-```bash
-https://www.figma.com/board/TpdZOpBvvsKrb4DgoMN9V4/academic-advisor-chatbot-model?node-id=0-1&node-type=canvas&t=KjRJyXehha04oVJn-0
-```
-<img width="761" alt="final 10" src="https://github.com/user-attachments/assets/15b98922-4ba1-4d43-8fb1-00a25c0a7c79">
+<img width="784" alt="image" src="https://github.com/user-attachments/assets/43012b5a-2c68-4b13-a8ef-4f85324bd2cb">
+
 
 
 ### Common Types of Architecture Diagrams:
