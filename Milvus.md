@@ -1,6 +1,6 @@
 ## Contents
 1. [Milvus Background](#Installation)<br/>
-2. [Implementation](#Implementation)<br/>
+2. [Implementation Details](#Implementation)<br/>
 2. [Configuration](#Configuration)<br/>
 3. [Troubleshooting](#Troubleshooting)<br/>
 4. [Integrating Data](#IntegratingData)<br/>
@@ -23,3 +23,30 @@ The Milvus distribution standalone, comprising three services—etcd, minio, and
 ### 1.3 A screen grab of the build as it appears in the CLI 
 
 <img width="930" alt="image" src="https://github.com/user-attachments/assets/e94d6027-f2c7-491a-b37b-1918f34efa56">
+
+## 2. Implementation Details
+
+<img width="937" alt="image" src="https://github.com/user-attachments/assets/50f2b35f-8b1f-41fd-bcb7-eb9423740080">
+ion
+### 2.1 Code Walkthrough
+#### 2.2 Milvus Connection and Collection Setup
+
+<img width="818" alt="image" src="https://github.com/user-attachments/assets/9da13762-aa5b-407d-9e4b-cf2cc0d31461">
+
+### 2.3 Data Insertion
+```
+def insert_data(collection, texts, model):
+    # Encode texts to get embeddings
+    embeddings = model.encode(texts).tolist()
+
+    # Prepare data for insertion
+    data = [
+        texts,
+        embeddings
+    ]
+
+    # Insert data into Milvus
+    collection.insert(data)
+    print(f"Inserted {len(texts)} records into '{collection.name}'.")
+
+```
