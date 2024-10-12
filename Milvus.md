@@ -30,11 +30,11 @@ The Milvus distribution standalone, comprising three services—etcd, minio, and
 
 ### 2.1 Code Walkthrough
 
-#### 2.2 Milvus Connection and Collection Setup
+#### 2.1.1 Milvus Connection and Collection Setup
 
 <img width="818" alt="image" src="https://github.com/user-attachments/assets/9da13762-aa5b-407d-9e4b-cf2cc0d31461">
 
-### 2.3 Data Insertion
+### 2.2 Data Insertion
 ```
 def insert_data(collection, texts, model):
     # Encode texts to get embeddings
