@@ -35,23 +35,6 @@ The Milvus distribution standalone, comprising three services—etcd, minio, and
 
 <img width="818" alt="image" src="https://github.com/user-attachments/assets/9da13762-aa5b-407d-9e4b-cf2cc0d31461">
 
-### 2.2 Data Insertion
-```
-def insert_data(collection, texts, model):
-    # Encode texts to get embeddings
-    embeddings = model.encode(texts).tolist()
-
-    # Prepare data for insertion
-    data = [
-        texts,
-        embeddings
-    ]
-
-    # Insert data into Milvus
-    collection.insert(data)
-    print(f"Inserted {len(texts)} records into '{collection.name}'.")
-
-```
 ### 3. Configuration Setup
 
 * **docker-compose.yml**: Defines and manages the multi-container setup.
@@ -71,3 +54,22 @@ def insert_data(collection, texts, model):
 #### 4.3 Monitoring and Logging
 
 <img width="936" alt="image" src="https://github.com/user-attachments/assets/d7733141-481a-40a3-826c-d015b4481ef1">
+
+#### 5. Integrating Data
+
+```
+def insert_data(collection, texts, model):
+    # Encode texts to get embeddings
+    embeddings = model.encode(texts).tolist()
+
+    # Prepare data for insertion
+    data = [
+        texts,
+        embeddings
+    ]
+
+    # Insert data into Milvus
+    collection.insert(data)
+    print(f"Inserted {len(texts)} records into '{collection.name}'.")
+
+```
