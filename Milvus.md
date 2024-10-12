@@ -1,6 +1,5 @@
 ## Contents
 1. [Milvus Background](#Installation)<br/>
-   1.1 Installation><br/>
 2. [Implementation](#Implementation)<br/>
 3. [Troubleshooting](#Troubleshooting)<br/>
 4. [Integrating Data](#Integrating Data)<br/>
