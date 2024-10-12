@@ -1,5 +1,6 @@
 ## Contents
 1. [Milvus Background] (#Installation)
+
 1.1 Installation
 2. [Implementation](#Implementation)
 3. [Configuration](#Configuration)
