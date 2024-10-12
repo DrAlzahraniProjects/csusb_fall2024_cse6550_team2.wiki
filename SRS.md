@@ -1,184 +1,104 @@
-# Software Requirements Specification
-
+# **Software Requirements Specification (SRS)**  
 for **CSE Academic Advisor Chatbot**
+
+---
 
 ## **Prepared by**  
 Group Name: [csusb_fall2024_cse6550_team2](#csusb_fall2024_cse6550_team2)
 
-| S.No | Name                   | Email                          | GitHub Username           |
-|------|------------------------|-------------------------------|---------------------------|
-| 1    | Fnu, Farheen            | 008428167@coyote.csusb.edu     | farheen-akhter-code        |
-| 2    | Kantumuchu, Ajayaman    | 008745081@coyote.csusb.edu     | Ajayaman2627               |
-| 3    | Kandikatla, Prasanth    | 008480414@coyote.csusb.edu     | Prasanth-Kandikatla        |
-| 4    | Godugu, Arun            | 008744938@coyote.csusb.edu     | Arungodugu                 |
-| 5    | Hernandez, Jesse        | 006904242@coyote.csusb.edu     | CSUSB-Jesse-Hernandez      |
-| 6    | Karamchedu, Shreya      | 008765504@coyote.csusb.edu     | shreya192-edu              |
-| 7    | Ketha, Shishir          | 008745094@coyote.csusb.edu     | ketha-shishir              |
-| 8    | Gurram, Vishnu          | 008744977@coyote.csusb.edu     | VishnuTejaG07              |
-| 9    | Erigela, Sandhya        | 008460966@coyote.csusb.edu     | ERIGELASANDHYA             |
-| 10   | Kanneti, Vedakshari     | 008473017@coyote.csusb.edu     | VedakshariKanneti          |
-| 11   | Gummalla, Jahnavi       | 008771978@coyote.csusb.edu     | Jahnavi24csusb             |
-| 12   | Kabyo, Siyamul          | 008154348@coyote.csusb.edu     | SiyamulHudaKabyo           |
-| 13   | Gorrepati, Abhishek     | 008769027@coyote.csusb.edu     | GorrepatiAbhishek          |
-| 14   | Jakkampudi, Sujana      | 008424761@coyote.csusb.edu     | sujanajayram               |
-| 15   | Hernandez, Jason        | 006904216@coyote.csusb.edu     | JasonHernandez24           |
-| 16   | Kassab, Joseph          | 008456845@coyote.csusb.edu     | Joseph-Kassab              |
+| S.No | Name           | Email                        | GitHub Username  |  
+|------|----------------|------------------------------|------------------|  
+| 1.   | Gummalla, Jahnavi | 008771978@coyote.csusb.edu | Jahnavi24csusb    |  
 
-Instructor: - [Dr. Nabeel Alzahrani](https://www.csusb.edu/profile/alzahran)
-
+Instructor: - [Dr. Nabeel Alzahrani](https://www.csusb.edu/profile/alzahran)  
 Course: **CSE 6550: Software Engineering Concepts - Fall 2024**
 
 ---
 
 ## **Contents**  
 - [1. Introduction](#1-introduction)  
-  - 1.1 Document Purpose  
-  - 1.2 Product Scope  
-  - 1.3 Intended Audience and Document Overview  
-  - 1.4 Definitions, Acronyms, and Abbreviations  
-  - 1.5 Document Conventions  
-  - 1.6 References and Acknowledgments  
 - [2. Overall Description](#2-overall-description)  
-  - 2.1 Product Overview  
-  - 2.2 Product Functionality  
-  - 2.3 Design and Implementation Constraints  
+  - 2.1 Product Perspective  
+  - 2.2 Product Functions  
+  - 2.3 User Classes and Characteristics  
   - 2.4 Assumptions and Dependencies  
-- [3. Specific Requirements](#3-specific-requirements)  
-  - 3.1 External Interface Requirements  
-  - 3.2 Functional Requirements  
-  - 3.3 Use Case Model  
-- [4. Other Non-functional Requirements](#4-other-non-functional-requirements)  
-  - 4.1 Performance Requirements  
-  - 4.2 Safety and Security Requirements  
-  - 4.3 Software Quality Attributes  
-- [5. Other Requirements](#5-other-requirements)  
-- [Appendix A – Data Dictionary](#appendix-a--data-dictionary)  
-- [Appendix B - Group Log](#appendix-b--group-log)
+- [3. External Interface Requirements](#3-external-interface-requirements)  
+  - 3.1 User Interfaces  
+  - 3.2 Software Interfaces  
+  - 3.3 Hardware Interfaces  
+  - 3.4 Communications Interfaces  
+- [4. System Features](#4-system-features)  
+  - 4.1 Course Recommendation System  
+  - 4.2 GPA Calculator  
+  - 4.3 FAQ Automation  
+- [5. Non-functional Requirements](#5-non-functional-requirements)  
+  - 5.1 Performance Requirements  
+  - 5.2 Security Requirements  
+  - 5.3 Usability  
+  - 5.4 Availability  
 
 ---
 
-## **1. Introduction**  
-### 1.1 Document Purpose  
-This document outlines the software requirements for the **CSE Academic Advisor Chatbot**, developed for **CSE6550** at **California State University, San Bernardino (CSUSB)**. The purpose is to define the chatbot’s functions, features, and behavior, aiming to automate student advising through natural language processing (NLP) and artificial intelligence (AI).
-
-### 1.2 Product Scope  
-The **Academic Chatbot Advisor** will automate responses to student queries related to academics, such as course selection, GPA calculation, and graduation requirements. It will provide 24/7 academic support, offer personalized recommendations based on student data, and integrate with the university’s internal systems.
-
-### 1.3 Intended Audience and Document Overview  
-This document is intended for:
-- **Developers**: To understand how to build the system.
-- **Testers**: To develop appropriate test cases.
-- **Project Managers**: To ensure the project meets its goals.
-- **Instructors**: To evaluate whether the system meets course objectives.
-
-### 1.4 Definitions, Acronyms, and Abbreviations  
-- **AI**: Artificial Intelligence  
-- **API**: Application Programming Interface  
-- **FR**: Functional Requirement  
-- **NFR**: Non-functional Requirement  
-- **NLP**: Natural Language Processing  
-- **SRS**: Software Requirements Specification  
-- **FERPA**: Family Educational Rights and Privacy Act
-
-### 1.5 Document Conventions  
-This document uses **IEEE SRS** guidelines for format and structure. Headings are indicated by `#` for markdown compatibility.
-
-### 1.6 References and Acknowledgments  
-- [CSUSB](https://www.csusb.edu)  
-- [IEEE SRS Standards](https://ieeexplore.ieee.org/document/748830)
+### **1. Introduction**  
+This **Software Requirements Specification (SRS)** outlines the objectives, functionalities, and technical requirements for the **Academic Chatbot Advisor**. Developed as part of the **CSE6550 course (Fall 2024)** at **California State University, San Bernardino (CSUSB)**, the project aims to create a virtual assistant powered by Natural Language Processing (NLP). The system automates responses to academic queries, such as course selection, GPA calculation, and graduation requirements, reducing the workload on human advisors. The chatbot will be accessible via web and mobile platforms to provide students with round-the-clock academic assistance.
 
 ---
 
-## **2. Overall Description**
+### **2. Overall Description**
 
-### 2.1 Product Overview  
-The **CSE Academic Advisor Chatbot** is a virtual assistant that provides academic guidance to students. The chatbot will interact through a web or mobile interface, answering questions related to courses, grades, and other academic queries using real-time data from the university systems.  
-The chatbot will reduce the workload on human advisors and provide a more efficient way for students to receive academic support.  
+#### 2.1 Product Perspective  
+The **Academic Chatbot Advisor** is a web-based and mobile-accessible tool that enhances the academic advisory process by automating answers to frequently asked questions. Integrated with CSUSB’s internal databases, the system delivers personalized academic advice to students, helping them manage academic progress more efficiently. Designed to handle high traffic during peak academic periods, such as course registration, the chatbot offers students real-time access to academic resources.
 
-### 2.2 Product Functionality  
-- **Automated Responses**: Provides responses to routine academic questions.  
-- **Personalized Advice**: Uses student records to provide tailored recommendations.  
-- **Integration**: Connects with university databases for real-time data.  
-- **Metrics Tracking**: Tracks user engagement and chatbot performance.  
+#### 2.2 Product Functions  
+The chatbot provides several key functionalities, including answering academic FAQs, calculating GPA in real-time, and offering personalized course recommendations. Through these functions, the chatbot ensures students receive immediate support and guidance, enhancing the overall academic experience. Additionally, it reduces the dependency on human advisors for routine inquiries, allowing them to focus on more complex issues.
 
-### 2.3 Design and Implementation Constraints  
-- Must adhere to **FERPA** guidelines to protect student information.  
-- The chatbot should function across both **web** and **mobile** platforms.  
-- Performance should not degrade with up to **150 concurrent users**.
+#### 2.3 User Classes and Characteristics  
+The primary users of this system include **students**, **academic advisors**, and **administrators**. **Students** are the primary beneficiaries who will use the chatbot to obtain academic information. **Advisors** may review the chatbot’s recommendations to ensure consistency with academic policies. **Administrators** maintain the chatbot's functionality, ensuring its accuracy and integration with university systems.
 
-### 2.4 Assumptions and Dependencies  
-- The university databases and APIs will be available for integration.  
-- The chatbot will use **Python** and **Streamlit** for deployment.  
-- Users will have stable internet access to interact with the chatbot.
+#### 2.4 Assumptions and Dependencies  
+The system assumes that students will use it on web browsers or mobile devices with an active internet connection. Integration with CSUSB’s internal databases is necessary to provide accurate, real-time academic information. The chatbot also relies on external NLP libraries for processing student queries effectively.
 
 ---
 
-## **3. Specific Requirements**
+### **3. External Interface Requirements**
 
-### 3.1 External Interface Requirements  
-#### User Interfaces  
-The chatbot will provide a text-based interface for interacting with students. Responses to common academic queries will be displayed in real-time. The user interface must be accessible via both desktop and mobile devices.
+#### 3.1 User Interfaces  
+The system provides a text-based conversational interface, accessible through web browsers and mobile devices. Students can input queries into the interface, and responses will appear in a natural language format. The interface is designed to be simple and intuitive, ensuring ease of use across all platforms.
 
-#### Hardware Interfaces  
-The system will interact with the university’s databases via **API calls**. No specific hardware requirements for end users are anticipated.
+#### 3.2 Software Interfaces  
+The chatbot integrates with CSUSB’s student databases to retrieve academic records such as course enrollments, grades, and program requirements. The system uses secure APIs to communicate with the database, ensuring that all interactions are encrypted and protected.
 
-#### Software Interfaces  
-The chatbot will integrate with NLP libraries (such as **LangChain**) and university databases for real-time academic data access.
+#### 3.3 Hardware Interfaces  
+The system must operate on servers capable of handling multiple connections, ensuring that the chatbot remains responsive during periods of high usage. No specialized hardware is required for students or faculty members to access the system.
 
----
-
-### 3.2 Functional Requirements  
-- **F1**: The chatbot shall respond to greetings with predefined answers like "Hello! How can I support you with your academic goals today?".  
-- **F2**: The chatbot shall provide personalized course recommendations based on the student's academic record.  
-- **F3**: The system shall store a 30-day conversation history for each user.
+#### 3.4 Communications Interfaces  
+All data transmission between the user and the system is conducted over **HTTP/HTTPS** with **SSL encryption**. This ensures that sensitive academic data is securely transferred between the chatbot and backend systems.
 
 ---
 
-### 3.3 Use Case Model  
-**Use Case U1: Handle Routine Queries**  
-- **Author**: Team Member  
-- **Purpose**: Respond to frequently asked questions about academic policies, courses, and requirements.  
-- **Actors**: Student, University Database  
-- **Basic Flow**: Student queries the system → Chatbot fetches data → Chatbot provides a response.
+### **4. System Features**
+
+#### 4.1 Course Recommendation System  
+The **Course Recommendation System** suggests courses based on the student's academic history. By comparing completed courses with degree requirements, the system provides personalized recommendations that align with the student’s academic goals. This system helps students make informed decisions during the course registration process.
+
+#### 4.2 GPA Calculator  
+The **GPA Calculator** allows students to calculate their current GPA based on real-time data. The system fetches the necessary grades from the university’s database and computes the GPA using the official grading scale. Students can also input hypothetical grades to predict potential GPA changes.
+
+#### 4.3 FAQ Automation  
+The chatbot automates responses to frequently asked questions (FAQs) concerning academic policies, course prerequisites, and university procedures. By drawing on a comprehensive database of FAQs, the chatbot provides immediate, accurate answers, reducing the need for human advisors to handle routine queries.
 
 ---
 
-## **4. Other Non-functional Requirements**  
+### **5. Non-functional Requirements**
 
-### 4.1 Performance Requirements  
-- The system shall respond within **2-3 seconds** to user queries.  
-- The system must handle up to **150 concurrent users** without degradation in performance.
+#### 5.1 Performance Requirements  
+The system must deliver responses within **2-3 seconds** to maintain an efficient user experience. During peak times, the chatbot must support up to **150 concurrent users** without any significant degradation in performance.
 
-### 4.2 Safety and Security Requirements  
-- The system must ensure **FERPA compliance** for student data.  
-- Encryption of data in **transit** and **at rest** must be implemented.
+#### 5.2 Security Requirements  
+Compliance with **FERPA** regulations is mandatory to protect student privacy. All student data must be encrypted during both storage and transmission. The system must implement authentication mechanisms to ensure that only authorized users can access personal academic records.
 
-### 4.3 Software Quality Attributes  
-4.3.1 **Reliability**: The system should provide **99.9% uptime during critical academic periods such as course registration and advising sessions.  
+#### 5.3 Usability  
+The chatbot’s user interface should be intuitive and require minimal training. It must also be accessible to students with disabilities by adhering to industry-standard accessibility guidelines. Clear error messages will help users correct any mistakes during their interaction with the chatbot.
 
-4.3.2 **Maintainability**: The codebase must be modular, with clear documentation and comments, to facilitate future updates and bug fixes. Continuous integration and automated testing will be implemented to ensure system stability during updates.
-
----
-
-## **5. Other Requirements**  
-- **Internationalization**: Future versions of the chatbot should support multiple languages to cater to a diverse student body.  
-- **Scalability**: The system must be scalable to accommodate an increase in users during peak periods, such as enrollment or exam times.
-
----
-
-## **Appendix A – Data Dictionary**  
-
-| **Variable**   | **Description**            | **Data Type** |  
-|----------------|----------------------------|---------------|  
-| `user_query`   | Stores the student's input  | String        |  
-| `response`     | The chatbot's reply         | String        |  
-| `student_data` | Academic data of the user   | Object        |  
-| `metrics`      | Tracks chatbot performance  | Object        |
-
----
-
-## **Appendix B - Group Log**  
-* **Meeting Minutes**: Regular meetings logged with team updates.  
-* **Group Activities**: Each member's contributions noted.
-
----
+#### 5.4 Availability  
+The system must ensure **99.9% uptime**, especially during critical academic periods such as course registration and exams. Backup and recovery procedures will be implemented to minimize downtime in the event of a system failure.
