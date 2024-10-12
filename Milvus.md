@@ -27,8 +27,9 @@ The Milvus distribution standalone, comprising three services—etcd, minio, and
 ## 2. Implementation Details
 
 <img width="937" alt="image" src="https://github.com/user-attachments/assets/50f2b35f-8b1f-41fd-bcb7-eb9423740080">
-ion
+
 ### 2.1 Code Walkthrough
+
 #### 2.2 Milvus Connection and Collection Setup
 
 <img width="818" alt="image" src="https://github.com/user-attachments/assets/9da13762-aa5b-407d-9e4b-cf2cc0d31461">
