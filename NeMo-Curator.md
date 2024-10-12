@@ -11,32 +11,34 @@ NeMo Curator is a module in NVIDIA's NeMo framework, designed to manage and depl
 
 ## **1. Installation**
 
-### **Base Image**
+### **Step-1: Base Image**
 
-We use `python:3.10-slim` as the base image for a lightweight container:
+We start with the Python 3.9 slim image as the base for efficiency in both size and performance.
 
 ```dockerfile
-FROM python:3.10-slim
-ENV DEBIAN_FRONTEND=noninteractive
+FROM python:3.9-slim
 ```
 
-### **Install System Dependencies**
+### **Step-2: Install System Dependencies**
 
-Install essential dependencies:
+Install the essential system dependencies required for the NeMo setup, such as ```wget``` and ```git```.
 
 ```bash
 RUN apt-get update && apt-get install -y wget
 ```
 
-### **Install NeMo**
+### **Step-3: Install Mamba and Python packages**
 
-Install NeMo and its dependencies:
+Install Mamba for efficient package management. You can also directly install Python packages with pip or Mamba based on your requirements.
 
 ```bash
-RUN pip install nemo_toolkit[all]
+RUN /root/miniconda3/bin/conda install mamba -c conda-forge -y \
+
+    && /root/miniconda3/bin/mamba create -n team2_env python=3.11 -y \
+    && /root/miniconda3/bin/mamba clean --all -f -y
 ```
 
-### **Install Additional Libraries**
+### **Step-4: Install NeMo Toolkit and Nemo Curator**
 
 Install Guardrails if needed:
 
