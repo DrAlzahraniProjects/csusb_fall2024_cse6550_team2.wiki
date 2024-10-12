@@ -12,17 +12,7 @@
 Architecture diagrams describe the structure and organization of a system and its components at a high level. They show how different parts of a system (modules, components, subsystems) are related and how they communicate with one another.
 
 ## Architecture Diagram:
-<img width="824" alt="image" src="https://github.com/user-attachments/assets/928d60c9-7eaa-4b7d-b7b6-2f0e63f6b77f">
-
-
-
-
-### Common Types of Architecture Diagrams:
-Component Diagram: Describes the high-level architecture of a system by showing its major components and their relationships.<br/>
-Deployment Diagram: Shows the physical or logical deployment of software artifacts on hardware nodes.<br/>
-Data Flow Diagram (DFD): Shows the movement of data between system components or subsystems.<br/>
-System Architecture Diagram: An overview of the entire system, detailing how subsystems or layers are organized and interact.<br/>
-
+<img width="844" alt="image" src="https://github.com/user-attachments/assets/1940602f-1f88-4077-b1cc-66f3a8f18f98">
 
 
 ### Full System Architecture
