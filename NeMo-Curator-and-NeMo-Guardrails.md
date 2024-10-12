@@ -1,11 +1,11 @@
 NeMo Curator is a module in NVIDIA's NeMo framework, designed to manage and deploy neural network models for a variety of tasks such as automatic speech recognition (ASR), natural language processing (NLP), and text-to-speech (TTS). This guide provides comprehensive steps to set up NeMo Curator within a Miniconda-based Docker environment, aligned with a robust AI project workflow.
 
 
-1. [Installation](#installation)  
-2. [Configuration](#configuration)  
-3. [Implementation](#implementation)  
-4. [Usage](#usage)  
-5. [Troubleshooting](#troubleshooting)
+1. [Installation](#installation)<br/>
+2. [Configuration](#configuration)<br/>
+3. [Implementation](#implementation)<br/>
+4. [Usage](#usage)<br/>
+5. [Troubleshooting](#troubleshooting)<br/>
 
 ---
 
