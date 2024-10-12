@@ -40,7 +40,7 @@ RUN /root/miniconda3/bin/conda install mamba -c conda-forge -y \
 
 ### **Step-4: Install NeMo Toolkit and Nemo Curator**
 
-Install Guardrails if needed:
+Install NeMo toolkit and NeMo curator 
 
 ```dockerfile
 RUN mamba install -c conda-forge nemo_toolkit[all]
