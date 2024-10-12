@@ -55,7 +55,7 @@ The Milvus distribution standalone, comprising three services—etcd, minio, and
 
 <img width="936" alt="image" src="https://github.com/user-attachments/assets/d7733141-481a-40a3-826c-d015b4481ef1">
 
-#### 5. Integrating Data
+### 5. Integrating Data
 
 ```
 def insert_data(collection, texts, model):
