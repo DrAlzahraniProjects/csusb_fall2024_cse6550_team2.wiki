@@ -2,7 +2,7 @@
 1. [Milvus Background](#Installation)<br/>
 2. [Implementation](#Implementation)<br/>
 3. [Troubleshooting](#Troubleshooting)<br/>
-4. [Integrating Data](#Integrating Data)<br/>
+4. [Integrating Data](#IntegratingData)<br/>
 
 ## 1. Milvus Background
 
