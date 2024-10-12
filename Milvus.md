@@ -20,3 +20,6 @@ The Milvus distribution standalone, comprising three services—etcd, minio, and
  ```
    docker-compose up --build -d
    ```  
+### 1.3 A screen grab of the build as it appears in the CLI 
+
+<img width="930" alt="image" src="https://github.com/user-attachments/assets/e94d6027-f2c7-491a-b37b-1918f34efa56">
