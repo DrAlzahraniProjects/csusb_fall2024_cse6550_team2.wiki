@@ -52,14 +52,18 @@ RUN pip install nemo-curator==0.3.0
 
 ## **2. Configuration**
 
-### **Set Environment Variables**
+### **Step-1: Set Environment Variables**
 
-Add environment variables for NeMo Curator and Guardrails:
+Set up environment variables to manage data paths and configuration files.
 
 ```bash
 ENV NEMO_DATA_PATH=/data
-ENV GUARDRAILS_CONFIG=/app/guardrails.yaml
+ENV CURATOR_CONFIG=/app/curator_config.yaml
+
 ```
+### **Step 2: NeMo Curator Configuration**
+
+Create the configuration file for NeMo Curator (```curator_config.yaml```) and ensure it’s copied into the Docker container. Example configuration:
 
 ---
 
