@@ -72,6 +72,7 @@ This is where we placed the styling in order to stay organized
      ```python
      user_input = st.session_state['user_input']
      ```
+     ![image](https://github.com/user-attachments/assets/a356b04e-3b42-4d5b-b761-a9e878ef504b)
 
    - **Markdown**: Used to display styled text. We used it to display the rating buttons
      ```python
@@ -131,3 +132,7 @@ This is where we placed the styling in order to stay organized
 
 3. **Access Issues**:  
    If you cannot access the application, verify the ports specified in the Dockerfile and ensure there are no conflicts with other applications.
+   
+   ![image](https://github.com/user-attachments/assets/4fa01a00-6bed-4bbd-b867-b1a1e71d3f9e)
+
+   ![image](https://github.com/user-attachments/assets/b41544a0-f5c6-462a-89be-b27827a798a3)
