@@ -73,10 +73,13 @@ This is where we placed the styling in order to stay organized
      user_input = st.session_state['user_input']
      ```
 
-   - **Markdown**: Used to display styled text.
+   - **Markdown**: Used to display styled text. We used it to display the rating buttons
      ```python
      st.markdown(body, unsafe_allow_html=False)
      ```
+ 
+   ![image](https://github.com/user-attachments/assets/e289194f-dffd-4851-9287-084b6b9043c8)
+
 
    - **Text Input**: For user input, use:
      ```python
@@ -120,7 +123,11 @@ This is where we placed the styling in order to stay organized
    Ensure that Docker Desktop is open and running.
 
 2. **Streamlit Errors**:  
-   Check for errors in the terminal when running the app. Look for missing dependencies or incorrect configurations in the `requirements.txt`.
+   Check for errors in the terminal and on the stream lit port, when running the app. Look for missing dependencies, incorrect configurations in the `requirements.txt`, and errors in app.py.
+   
+   
+   ![image](https://github.com/user-attachments/assets/327083ab-b39b-4406-8461-c07364c6a445)
+
 
 3. **Access Issues**:  
    If you cannot access the application, verify the ports specified in the Dockerfile and ensure there are no conflicts with other applications.
