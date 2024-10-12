@@ -24,16 +24,24 @@ Install pip: pip is bundled with Python, but if you need to reinstall or upgrade
        python -m venv chatbot-env
        chatbot-env\Scripts\activate
 
-![WhatsApp Image 2024-10-11 at 02 46 54_55676f8e](https://github.com/user-attachments/assets/f3c699d8-bcd8-4495-a15d-f31153d0be51)
+![Group 2](https://github.com/user-attachments/assets/233a9ead-aa42-4b28-9fff-3726294682c5)
+
+* Installing through command prompt:
+##
+     pip install langchain
+
+![WhatsApp Image 2024-10-12 at 00 51 48_098289cb](https://github.com/user-attachments/assets/4ffe6ddf-e968-4d63-bd77-7cdc2f1bd57a)
 
 * Install LangChain and any additional dependencies using pip:
 ##
        pip install langchain
        pip install transformers
        pip install torch
-![WhatsApp Image 2024-10-11 at 02 47 49_0c62bc75](https://github.com/user-attachments/assets/8eba2c24-2298-4fd5-b97d-482e59f2e36f)
+![WhatsApp Image 2024-10-12 at 00 27 59_0cf1e932](https://github.com/user-attachments/assets/cad22099-4539-423d-b1e9-4ea10aa19921)
 
-![WhatsApp Image 2024-10-11 at 02 49 57_6adca328](https://github.com/user-attachments/assets/b8545527-0523-4c7e-b51d-2089769ae5ff)
+![WhatsApp Image 2024-10-12 at 00 27 58_be61abf1](https://github.com/user-attachments/assets/fa31f09b-48e6-4073-af43-4b9888f6a42b)
+
+![WhatsApp Image 2024-10-12 at 00 27 57_76694aed](https://github.com/user-attachments/assets/4bd70f9d-2377-46ac-bc49-1e6f19c79a35)
 
 ### **MacOS**
 * Install Python: macOS comes with Python, but it might be outdated. It’s recommended to install a modern version via [Homebrew](https://brew.sh/):
@@ -93,9 +101,7 @@ Install pip: pip is bundled with Python, but if you need to reinstall or upgrade
        response = generator(prompt, max_length=100, num_return_sequences=1)
 
        print(response[0]['generated_text'])
-![WhatsApp Image 2024-10-11 at 02 39 08_4b5c6335](https://github.com/user-attachments/assets/db528d90-f960-4d96-a508-b077125b3d7e)
-![WhatsApp Image 2024-10-11 at 02 48 34_adba9c01](https://github.com/user-attachments/assets/ad5226d3-9fb9-4c3b-b9e4-53cfd35bafa5)
-
+![WhatsApp Image 2024-10-12 at 00 38 40_4391cbe9](https://github.com/user-attachments/assets/a0242ab4-f75b-41c2-95dc-d043d390ad2e)
 
 ## 3. Implementation
 ### **Basic Setup**
@@ -126,6 +132,9 @@ Here's a simple example of setting up a chatbot using Langchain:
        # Print the result
        print(response)
 ![WhatsApp Image 2024-10-11 at 02 41 28_1d11af0f](https://github.com/user-attachments/assets/7baffa5a-1bb0-4299-a2c4-709184273a0f)
+
+* Working of the above implementation is below:
+
 ![WhatsApp Image 2024-10-11 at 02 51 04_03603512](https://github.com/user-attachments/assets/8e25a324-fe00-48b9-8b52-030a5023028a)
 
 ### **Adding Memory**
@@ -142,6 +151,8 @@ Here's a simple example of setting up a chatbot using Langchain:
        # Use the chatbot with memory
        response = chatbot_with_memory.run(prompt)
        print(response)
+
+![image](https://github.com/user-attachments/assets/6dd4db23-1d86-41ad-b241-1557dbf9e583)
 
 ### **FAISS for Retrieval**
 ##
