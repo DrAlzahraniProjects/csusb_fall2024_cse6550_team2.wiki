@@ -3,7 +3,7 @@
 2. [Implementation Details](#Implementation)<br/>
 2. [Configuration](#Configuration)<br/>
 3. [Troubleshooting](#Troubleshooting)<br/>
-4. [Integrating Data](#IntegratingData)<br/>
+4. [Usage](#IntegratingData)<br/>
 
 ## 1. Milvus Background
 
@@ -51,11 +51,13 @@ The Milvus distribution standalone, comprising three services—etcd, minio, and
 
 * **Indexing in Milvus**: Choosing appropriate indexing parameters (IVF_FLAT, nlist, nprobe) based on dataset size and query requirements.
 
+<img width="467" alt="image" src="https://github.com/user-attachments/assets/6d95b93c-8154-4dcb-a944-f0818c0a73ea">
+
 #### 4.3 Monitoring and Logging
 
 <img width="936" alt="image" src="https://github.com/user-attachments/assets/d7733141-481a-40a3-826c-d015b4481ef1">
 
-### 5. Integrating Data
+### 5. Usage
 
 ```
 def insert_data(collection, texts, model):
