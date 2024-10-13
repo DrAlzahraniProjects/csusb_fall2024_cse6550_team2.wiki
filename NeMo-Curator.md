@@ -153,7 +153,7 @@ docker exec -it <container_name> ls /data/audio_files/
 
 ```
 
-### **Step 3: Model Loading Issues**
+### **Step-3: Model Loading Issues**
 
 Check the container logs for any issues with model loading or transcription:
 
@@ -161,3 +161,16 @@ Check the container logs for any issues with model loading or transcription:
 docker logs <container_name>
 
 ```
+
+### **Step-4: Rebuild Docker Image**
+
+Delete the current docker image:
+```bash
+docker stop container_id
+```
+Rebuild Docker Image:
+```bash
+docker build -t team2-app .
+```
+
+Delete the current docker image and rebuild the latest image to avoid errors due to cache.
