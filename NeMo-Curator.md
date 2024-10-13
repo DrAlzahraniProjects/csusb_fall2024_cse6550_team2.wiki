@@ -65,46 +65,56 @@ ENV CURATOR_CONFIG=/app/curator_config.yaml
 
 Create the configuration file for NeMo Curator (```curator_config.yaml```) and ensure it’s copied into the Docker container. Example configuration:
 
+```yaml
+model:
+  type: "asr"
+  pretrained_model: "QuartzNet15x5"
+  data:
+    path: "/data/audio_files"
+```
 ---
 
 ## **3. Implementation**
 
-### **Create Directory Structure**
+### **Step 1: Running NeMo Curator**
 
-Create directories for data and configuration:
+To run NeMo Curator, load the ASR model based on the configuration file inside the container:
 
 ```bash
-RUN mkdir -p /data /app
+python -m nemo.collections.asr.models.automatic_speech_recognition --config-file /app/curator_config.yaml
+
 ```
 
-### **Copy Configuration Files**
+### **Step 2: Integrating NeMo Curator**
 
-Copy configuration files for NeMo Guardrails:
+You can integrate NeMo Curator into your Python applications like so:
 
-```bash
-COPY guardrails.yaml /app/guardrails.yaml
+```python
+import nemo.collections.asr as nemo_asr
+
+# Load a pre-trained ASR model
+asr_model = nemo_asr.models.ASRModel.from_pretrained(model_name="QuartzNet15x5")
+
+# Transcribe an audio file
+transcription = asr_model.transcribe(paths2audio_files=['/data/audio_files/sample.wav'])
+print(transcription)
+
 ```
 
 ---
 
 ## **4. Usage**
 
-### **Running NeMo Curator**
+### **ASR Inference Example**
 
-Run NeMo Curator:
+After setting up NeMo Curator, you can transcribe audio files with the following Python code:
 
 ```bash
-python -m nemo.collections.asr.models.automatic_speech_recognition --config-file /app/guardrails.yaml
+audio_file = '/data/audio_files/sample.wav'
+transcription = asr_model.transcribe(paths2audio_files=[audio_file])
+print(f"Transcription: {transcription[0]}")
+
 ```
-
-### **Execute Guardrails**
-
-```python
-from guardrails import Guard
-guard = Guard(config_path="/app/guardrails.yaml")
-response = guard.run(model_input)
-```
-
 ### **Expose Ports**
 
 Expose necessary ports:
@@ -118,17 +128,15 @@ EXPOSE 5002
 Run with Python:
 
 ```dockerfile
-ENTRYPOINT ["python"]
-CMD ["app.py"]
+CMD ["sh", "-c", "streamlit run app.py --server.port=5002 --server.address=0.0.0.0 --server.baseUrlPath=/team2", "tail -f /dev/null"]
 ```
 
 ---
 
 ## **5. Troubleshooting**
 
-### **NeMo Installation Issues**
-
-Ensure correct permissions and environment:
+### **Step 1: Verifying Installation**
+Check whether NeMo is installed properly by opening an interactive terminal inside the container and running:
 
 ```bash
 pip check
