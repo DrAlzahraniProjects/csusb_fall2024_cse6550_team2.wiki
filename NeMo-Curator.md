@@ -105,7 +105,7 @@ print(transcription)
 
 ## **4. Usage**
 
-### **ASR Inference Example**
+### **Step-1: ASR Inference Example**
 
 After setting up NeMo Curator, you can transcribe audio files with the following Python code:
 
@@ -115,7 +115,7 @@ transcription = asr_model.transcribe(paths2audio_files=[audio_file])
 print(f"Transcription: {transcription[0]}")
 
 ```
-### **Expose Ports**
+### **Step-2: Expose Ports**
 
 Expose necessary ports:
 
@@ -123,7 +123,7 @@ Expose necessary ports:
 EXPOSE 5002
 ```
 
-### **Running the Application**
+### **Step-3: Running the Application**
 
 Run with Python:
 
