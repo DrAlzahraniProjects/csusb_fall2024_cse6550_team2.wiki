@@ -45,20 +45,19 @@ RUN pip install --no-cache-dir nemo_toolkit[all] nemo-guardrails
 Set up environment variables to manage data paths and configuration files.
 
 ```bash
-ENV NEMO_DATA_PATH=/data
-ENV CURATOR_CONFIG=/app/curator_config.yaml
+ENV GUARDRAILS_CONFIG=/app/guardrails_config.yaml
 
 ```
 ### **Step 2: NeMo Curator Configuration**
 
-Create the configuration file for NeMo Curator (```curator_config.yaml```) and ensure it’s copied into the Docker container. Example configuration:
+Create the configuration file for NeMo Curator (```guardrails_config.yaml```) and ensure it’s copied into the Docker container. Example configuration:
 
 ```yaml
-model:
-  type: "asr"
-  pretrained_model: "QuartzNet15x5"
-  data:
-    path: "/data/audio_files"
+guardrails:
+  - type: "block"
+    condition: "intent == 'sensitive_topic'"
+    message: "Sorry, I cannot discuss this topic."
+
 ```
 ---
 
