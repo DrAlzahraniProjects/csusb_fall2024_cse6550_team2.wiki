@@ -68,6 +68,8 @@ ENV NEMO_DATA_PATH=/data
 ENV CURATOR_CONFIG=/app/curator_config.yaml
 
 ```
+<img width="569" alt="Screenshot 2024-10-13 at 11 06 22 PM" src="https://github.com/user-attachments/assets/26585ded-a76e-466b-ab3d-f101c6bd7cb5">
+
 ### **Step 2: NeMo Curator Configuration**
 
 Create the configuration file for NeMo Curator (```curator_config.yaml```) and ensure it’s copied into the Docker container. Example configuration:
@@ -107,6 +109,8 @@ transcription = asr_model.transcribe(paths2audio_files=['/data/audio_files/sampl
 print(transcription)
 
 ```
+<img width="799" alt="Screenshot 2024-10-13 at 11 09 14 PM" src="https://github.com/user-attachments/assets/92150e27-e886-477e-9352-c36bb7b80057">
+
 
 ---
 
@@ -129,6 +133,9 @@ Expose necessary ports:
 ```dockerfile
 EXPOSE 5002
 ```
+<img width="482" alt="Screenshot 2024-10-13 at 11 11 31 PM" src="https://github.com/user-attachments/assets/bfb7afb2-9173-4198-aeb1-74386a8056aa">
+
+
 
 ### **Step-3: Running the Application**
 
@@ -137,6 +144,8 @@ Run with Python:
 ```dockerfile
 CMD ["sh", "-c", "streamlit run app.py --server.port=5002 --server.address=0.0.0.0 --server.baseUrlPath=/team2", "tail -f /dev/null"]
 ```
+<img width="884" alt="Screenshot 2024-10-13 at 11 12 26 PM" src="https://github.com/user-attachments/assets/d6933ba2-e78f-437d-ab16-dab41116f940">
+
 
 ---
 
