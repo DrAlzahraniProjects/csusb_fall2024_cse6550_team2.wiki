@@ -48,7 +48,7 @@ Set up environment variables to manage data paths and configuration files.
 ENV GUARDRAILS_CONFIG=/app/guardrails_config.yaml
 
 ```
-### **Step 2: NeMo Curator Configuration**
+### **Step 2: NeMo Guardrails Configuration**
 
 Create the configuration file for NeMo Curator (```guardrails_config.yaml```) and ensure it’s copied into the Docker container. Example configuration:
 
