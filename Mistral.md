@@ -29,19 +29,34 @@
    Lets see this with an example
 
    ```python
-      from document_loading import (
-      load_documents_from_directory,
-      load_or_create_faiss_vector_store,
-      get_hybrid_retriever
-      )
+        from document_loading import (
+        load_documents_from_directory,
+        load_or_create_faiss_vector_store,
+        get_hybrid_retriever
+        )
 
-     # Specify the path where documents are stored
-     document_path = "data/textbook"
+        # Specify the path where documents are stored
+        document_path = "data/textbook"
 
-     # Load documents from the given directory
-     documents = load_documents_from_directory(document_path)
+        # Load documents from the given directory
+        documents = load_documents_from_directory(document_path)
 
-     # Create or load an existing FAISS vector store for fast retrieval
-     faiss_store = load_or_create_faiss_vector_store(documents, 
-     "pdf_collection", "faiss_indexes")
+        # Create or load an existing FAISS vector store for fast retrieval
+        faiss_store = load_or_create_faiss_vector_store(documents, 
+        "pdf_collection", "faiss_indexes")
    ```
+### Mistral API Configuration:
+  To configure the Mistral AI model, load the API key and set parameters like ⁠ temperature ⁠ and ⁠ max_tokens ⁠:
+  ```bash
+     ⁠ from langchain_mistralai import ChatMistralAI
+
+      def load_llm_api():
+         api_key = os.getenv("MISTRAL_API_KEY")
+         return ChatMistralAI(
+            model="open-mistral-7b",
+            mistral_api_key=api_key,
+            temperature=0.2,
+            max_tokens=256,
+            top_p=0.4
+      )
+ ⁠   
