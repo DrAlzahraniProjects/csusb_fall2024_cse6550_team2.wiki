@@ -9,6 +9,7 @@
 
 ## 1. Installation
 To install Burp Suite Community Edition, follow these steps:
+
 ### Download
 
 Visit the [Burp Suite Downloads page](https://portswigger.net/burp/communitydownload).
@@ -37,11 +38,11 @@ Proxy Configuration
 ![burp2](https://github.com/user-attachments/assets/5e21f410-2e29-4e0f-b978-225607d78710)
 
 
-* Go to the "Proxy" tab
+* Go to the "Proxy" tab.
 
 ![burp3](https://github.com/user-attachments/assets/25df9202-07de-4d88-9162-88c6f243d246)
 
-* Ensure the proxy listener is enabled on the default port (usually 8080) in "Proxy settings"
+* Ensure the proxy listener is enabled on the default port (usually 8080) in "Proxy settings".
 
 ![burp4](https://github.com/user-attachments/assets/00a104e7-3b44-449e-8642-9bfc4e479b6e)
 
@@ -61,14 +62,13 @@ To intercept HTTPS traffic, you need to install the Burp SSL certificate: bash
 
 ![burp7](https://github.com/user-attachments/assets/9f219ec7-1d51-4d83-914b-17f2a83ae5dc)
 
-* Search for certificate in the search tab
+* Search for certificate in the search tab.
 
 ![burp8](https://github.com/user-attachments/assets/304ef1cf-ff0a-4d39-8ed2-0f951bbe7b41)
 
 * Move to the Authorities tab, click Import.
 
 ![burp9](https://github.com/user-attachments/assets/f084b0cf-cc5a-4787-b526-cdd527a3f589)
-
 
 
 ## 3. Implementation
@@ -93,7 +93,27 @@ Burp Suite provides various features for web application testing. Here are some 
 
 ![burp12](https://github.com/user-attachments/assets/50d3badc-5c43-471c-90f0-cc5e85ce9669)
 
- 
+
+##  4. Usage
+
+### Repeater for testing
+
+* Selected WebSocket request to test for vulnerabilities in a WebSocket request, send this to repeater and view the request in the repeater tab.
+
+![burp13](https://github.com/user-attachments/assets/6d964806-2ddd-4a88-94cc-9d4226471f66)
+
+* The request is attempting to upgrade the connection to a WebSocket. View Request in repeater tab. 
+
+![burp14](https://github.com/user-attachments/assets/4f3996f6-ca90-41d8-b38c-5c779668faff)
+
+* Click on 'Send' for any kind of modification or to get a response from server.
+
+![burp16](https://github.com/user-attachments/assets/5e8a9e6f-9fb6-449c-9249-39a40e674dc8)
+
+* Original request response.
+
+![burp15](https://github.com/user-attachments/assets/018ae213-ac2c-499d-8617-e23e843470d9)
+
 
 ### Spidering a Website
 
