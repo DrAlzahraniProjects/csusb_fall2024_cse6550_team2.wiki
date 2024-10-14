@@ -6,8 +6,8 @@
 5. [Troubleshooting](#Troubleshooting)<br/>
 
 # 1. Installation
-    Once Docker is installed, clone the Mistral repository
-    ```bash
-       git clone https://opendev.org/openstack/mistral
-       cd mistral
-    ```
+  Once Docker is installed, clone the Mistral repository
+  ```bash
+     git clone https://opendev.org/openstack/mistral
+     cd mistral
+  ```
