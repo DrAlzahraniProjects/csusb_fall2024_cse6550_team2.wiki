@@ -1,9 +1,10 @@
 
 1. [Installation](#installation)<br/>
 2. [Configuration](#configuration)<br/>
-3. [Usage](#usage)<br/>
-4. [Troubleshooting](#troubleshooting)<br/>
-5. [Resources](#resources)<br/>
+3. [Implementation](#implementation)<br/>
+4. [Usage](#usage)<br/>
+5. [Troubleshooting](#troubleshooting)<br/>
+
 
 
 ## 1. Installation
@@ -70,7 +71,7 @@ To intercept HTTPS traffic, you need to install the Burp SSL certificate: bash
 
 
 
-## 3. Usage
+## 3. Implementation
 
 Burp Suite provides various features for web application testing. Here are some essential functionalities:
 
@@ -106,18 +107,10 @@ Burp Suite provides various features for web application testing. Here are some 
 * Right-click on the target and select Scan.
 * Review the findings for potential vulnerabilities.
 
-## 4. Troubleshooting
+## 5. Troubleshooting
 
 If you encounter issues while using Burp Suite, consider the following troubleshooting tips:
 
 * Proxy Issues: Ensure your browser is correctly configured to route traffic through Burp Suite's proxy.
 * SSL Errors: If you face SSL certificate errors, confirm that the Burp CA certificate is correctly installed in your browser.
 * Performance Issues: If Burp is slow or unresponsive, check your system resources and consider restarting the application.
-
-## 5. Resources
-
-* Official Burp Suite Documentation: bash (https://portswigger.net/burp/documentation)
-
-* Burp Suite Community Forum: bash (https://community.portswigger.net/)
-
-* Burp Suite Tutorials: bash (https://portswigger.net/web-security)
