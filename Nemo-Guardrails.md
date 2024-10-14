@@ -59,6 +59,11 @@ guardrails:
     message: "Sorry, I cannot discuss this topic."
 
 ```
+Copy the configuration file into the Docker container:
+
+```dockerfile
+COPY guardrails_config.yaml /app/guardrails_config.yaml
+```
 ---
 
 ## **3. Implementation**
