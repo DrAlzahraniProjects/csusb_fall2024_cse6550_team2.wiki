@@ -18,6 +18,8 @@ We start with the Python 3.9 slim image as the base for efficiency in both size 
 ```dockerfile
 FROM python:3.9-slim
 ```
+<img width="496" alt="Screenshot 2024-10-13 at 10 51 25 PM" src="https://github.com/user-attachments/assets/2ffbcfbe-b343-46d7-8814-194d0bb9b368">
+
 
 ### **Step-2: Install System Dependencies**
 
@@ -26,6 +28,8 @@ Install the essential system dependencies required for the NeMo setup, such as `
 ```dockerfile
 RUN apt-get update && apt-get install -y wget
 ```
+<img width="528" alt="Screenshot 2024-10-13 at 10 54 31 PM" src="https://github.com/user-attachments/assets/e9c9b314-aabb-4759-80d1-5c4fd88c569c">
+
 
 ### **Step-3: Install NeMo Toolkit and Nemo Guardrails**
 
@@ -35,6 +39,8 @@ Install NeMo toolkit and NeMo guardrails
 RUN pip install --no-cache-dir nemo_toolkit[all] nemo-guardrails
 
 ```
+<img width="676" alt="Screenshot 2024-10-13 at 11 01 50 PM" src="https://github.com/user-attachments/assets/5abe2890-0824-4648-9557-2b3e16ecc53d">
+
 
 ---
 
