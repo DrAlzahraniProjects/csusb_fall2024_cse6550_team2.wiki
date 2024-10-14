@@ -14,3 +14,5 @@
     jupyter
     mistral
  ```
+![img1](https://github.com/user-attachments/assets/85813b27-4f7a-4df3-9536-91297935303a)
+ 
