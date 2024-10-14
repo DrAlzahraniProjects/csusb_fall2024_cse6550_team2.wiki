@@ -27,25 +27,13 @@ Install the essential system dependencies required for the NeMo setup, such as `
 RUN apt-get update && apt-get install -y wget
 ```
 
-### **Step-3: Install Mamba and Python packages**
+### **Step-3: Install NeMo Toolkit and Nemo Guardrails**
 
-Install Mamba for efficient package management. You can also directly install Python packages with pip or Mamba based on your requirements.
-
-```dockerfile
-RUN /root/miniconda3/bin/conda install mamba -c conda-forge -y \
-
-    && /root/miniconda3/bin/mamba create -n team2_env python=3.11 -y \
-    && /root/miniconda3/bin/mamba clean --all -f -y
-```
-
-### **Step-4: Install NeMo Toolkit and Nemo Curator**
-
-Install NeMo toolkit and NeMo curator 
+Install NeMo toolkit and NeMo guardrails 
 
 ```dockerfile
-RUN mamba install -c conda-forge nemo_toolkit[all]
+RUN pip install --no-cache-dir nemo_toolkit[all] nemo-guardrails
 
-RUN pip install nemo-curator==0.3.0
 ```
 
 ---
