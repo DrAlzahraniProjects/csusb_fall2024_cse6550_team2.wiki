@@ -185,6 +185,7 @@ Delete the current docker image:
 docker stop 8ba42b6ac65a893856c37939f4bee62cf64ae2f6372e53989c22272a8854aae5
 ```
 <img width="885" alt="Screenshot 2024-10-13 at 11 31 51 PM" src="https://github.com/user-attachments/assets/52259a3d-6139-4872-9668-96cbac9b0e47">
+
 Rebuild Docker Image:
 ```bash
 docker build -t team2-app .
