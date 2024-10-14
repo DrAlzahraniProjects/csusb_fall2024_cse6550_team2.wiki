@@ -6,13 +6,11 @@
 5. [Troubleshooting](#Troubleshooting)<br/>
 
 # 1. Installation
-  Once Docker is installed, clone the Mistral repository
-  ```bash
-     git clone https://opendev.org/openstack/mistral
-     cd mistral
-  ```
-  
-  Use Docker Compose to build and start the Mistral services
-  ```bash
-     docker-compose up
-  ```
+ Updated docker file with Mistral installation
+ 1. You can add mistral to your requirements.txt to install it with the other Python packages
+ * requirements.txt
+ ```bash
+    streamlit
+    jupyter
+    mistral
+ ```
