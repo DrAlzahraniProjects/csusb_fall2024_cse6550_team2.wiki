@@ -7,7 +7,6 @@
 
 ## 1. Installation
       Once Docker is installed, clone the Mistral repository
-
       ```bash
          git clone https://opendev.org/openstack/mistral
          cd mistral
