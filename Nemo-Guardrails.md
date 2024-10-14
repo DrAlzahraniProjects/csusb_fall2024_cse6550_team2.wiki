@@ -1,1 +1,176 @@
 NeMo Guardrails is a feature within NVIDIA's NeMo framework that ensures AI-powered systems (e.g., conversational agents, models) follow specific, user-defined constraints or "guardrails" to make their outputs reliable, safe, and relevant. This guide provides steps to implement NeMo Guardrails within a Python 3.10 slim Dockerized environment.
+
+
+1. [Installation](#installation)<br/>
+2. [Configuration](#configuration)<br/>
+3. [Implementation](#implementation)<br/>
+4. [Usage](#usage)<br/>
+5. [Troubleshooting](#troubleshooting)<br/>
+
+---
+
+## **1. Installation**
+
+### **Step-1: Base Image**
+
+We start with the Python 3.9 slim image as the base for efficiency in both size and performance.
+
+```dockerfile
+FROM python:3.9-slim
+```
+
+### **Step-2: Install System Dependencies**
+
+Install the essential system dependencies required for the NeMo setup, such as ```wget``` and ```git```.
+
+```dockerfile
+RUN apt-get update && apt-get install -y wget
+```
+
+### **Step-3: Install Mamba and Python packages**
+
+Install Mamba for efficient package management. You can also directly install Python packages with pip or Mamba based on your requirements.
+
+```dockerfile
+RUN /root/miniconda3/bin/conda install mamba -c conda-forge -y \
+
+    && /root/miniconda3/bin/mamba create -n team2_env python=3.11 -y \
+    && /root/miniconda3/bin/mamba clean --all -f -y
+```
+
+### **Step-4: Install NeMo Toolkit and Nemo Curator**
+
+Install NeMo toolkit and NeMo curator 
+
+```dockerfile
+RUN mamba install -c conda-forge nemo_toolkit[all]
+
+RUN pip install nemo-curator==0.3.0
+```
+
+---
+
+## **2. Configuration**
+
+### **Step-1: Set Environment Variables**
+
+Set up environment variables to manage data paths and configuration files.
+
+```bash
+ENV NEMO_DATA_PATH=/data
+ENV CURATOR_CONFIG=/app/curator_config.yaml
+
+```
+### **Step 2: NeMo Curator Configuration**
+
+Create the configuration file for NeMo Curator (```curator_config.yaml```) and ensure it’s copied into the Docker container. Example configuration:
+
+```yaml
+model:
+  type: "asr"
+  pretrained_model: "QuartzNet15x5"
+  data:
+    path: "/data/audio_files"
+```
+---
+
+## **3. Implementation**
+
+### **Step 1: Running NeMo Curator**
+
+To run NeMo Curator, load the ASR model based on the configuration file inside the container:
+
+```bash
+python -m nemo.collections.asr.models.automatic_speech_recognition --config-file /app/curator_config.yaml
+
+```
+
+### **Step 2: Integrating NeMo Curator**
+
+You can integrate NeMo Curator into your Python applications like so:
+
+```python
+import nemo.collections.asr as nemo_asr
+
+# Load a pre-trained ASR model
+asr_model = nemo_asr.models.ASRModel.from_pretrained(model_name="QuartzNet15x5")
+
+# Transcribe an audio file
+transcription = asr_model.transcribe(paths2audio_files=['/data/audio_files/sample.wav'])
+print(transcription)
+
+```
+
+---
+
+## **4. Usage**
+
+### **Step-1: ASR Inference Example**
+
+After setting up NeMo Curator, you can transcribe audio files with the following Python code:
+
+```bash
+audio_file = '/data/audio_files/sample.wav'
+transcription = asr_model.transcribe(paths2audio_files=[audio_file])
+print(f"Transcription: {transcription[0]}")
+
+```
+### **Step-2: Expose Ports**
+
+Expose necessary ports:
+
+```dockerfile
+EXPOSE 5002
+```
+
+### **Step-3: Running the Application**
+
+Run with Python:
+
+```dockerfile
+CMD ["sh", "-c", "streamlit run app.py --server.port=5002 --server.address=0.0.0.0 --server.baseUrlPath=/team2", "tail -f /dev/null"]
+```
+
+---
+
+## **5. Troubleshooting**
+
+### **Step 1: Verifying Installation**
+Check whether NeMo is installed properly by opening an interactive terminal inside the container and running:
+
+```bash
+docker exec -it <container_name> /bin/bash
+python -c "import nemo; print(nemo.__version__)"
+
+```
+
+### **Step 2: File Paths and Permissions**
+
+Ensure that paths like NEMO_DATA_PATH and CURATOR_CONFIG are correctly set and accessible.
+
+```bash
+docker exec -it <container_name> ls /data/audio_files/
+
+```
+
+### **Step-3: Model Loading Issues**
+
+Check the container logs for any issues with model loading or transcription:
+
+```bash
+docker logs <container_name>
+
+```
+
+### **Step-4: Rebuild Docker Image**
+
+Delete the current docker image:
+```bash
+docker stop container_id
+```
+Rebuild Docker Image:
+```bash
+docker build -t team2-app .
+```
+
+Delete the current docker image and rebuild the latest image to avoid errors due to cache.
