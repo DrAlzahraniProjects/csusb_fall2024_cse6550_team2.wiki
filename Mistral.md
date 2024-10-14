@@ -1,5 +1,5 @@
 # Table of Content
-1. [Requirements Installation](#Requirements Installation)<br/>
+1. [Requirements Installation](#Requirements_Installation)<br/>
 2. [Configuration](#Configuration)<br/>
 3. [Implementation](#Implemantation)<br/>
 4. [Usage](#Usage)<br/>
@@ -11,54 +11,37 @@
   * FAISS
   * Mistral AI
 
-  Install the required packages
+  1. Install the required packages
   ```bash
      pip install langchain langchain-mistralai faiss-cpu python-dotenv
   ```
-  
-## 2. Environment setup
- Create an API key to authenticate requests to Mistral API using 
+ 2. Create an API key to authenticate requests to Mistral API using 
  following the cmd
  
  ```bash
     MISTRAL_API_KEY=<your-mistral-api-key>
  ```
- * Docker file
- ```bash
-    # Use Python base image
-    FROM python:3.9-slim
+## 2. Configuration
+   Setting up FAISS for document retrieval involves loading documents 
+   from a specified directory (e.g., ```data/textbook``` in this case) 
+   and creating a FAISS vector store to embed those documents for 
+   efficient retrieval
+   Lets see this with an example
 
-    # Set environment variables
-    ENV PYTHONDONTWRITEBYTECODE=1
-    ENV PYTHONUNBUFFERED=1
+   ```python
+      from document_loading import (
+      load_documents_from_directory,
+      load_or_create_faiss_vector_store,
+      get_hybrid_retriever
+      )
 
-    # Set the working directory
-    WORKDIR /app
+     # Specify the path where documents are stored
+     document_path = "data/textbook"
 
-    # Install system dependencies
-    RUN apt-get update && apt-get install -y \
-    build-essential \
-    && rm -rf /var/lib/apt/lists/*
+     # Load documents from the given directory
+     documents = load_documents_from_directory(document_path)
 
-    # Install Python dependencies
-    COPY requirements.txt /app/
-    RUN pip install --no-cache-dir -r requirements.txt
-
-    # Copy application files
-    COPY . /app/
-
-    # Expose the chatbot port
-    EXPOSE 5000
-
-    # Command to run your chatbot
-    CMD ["python", "app.py"]
- ```
- 2. You can add mistral to your requirements.txt to install it with the other Python packages
- * requirements.txt
- ```bash
-    streamlit
-    jupyter
-    mistral
- ```
-![img1](https://github.com/user-attachments/assets/85813b27-4f7a-4df3-9536-91297935303a)
- 
+     # Create or load an existing FAISS vector store for fast retrieval
+     faiss_store = load_or_create_faiss_vector_store(documents, 
+     "pdf_collection", "faiss_indexes")
+   ```
