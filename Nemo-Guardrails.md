@@ -68,12 +68,24 @@ COPY guardrails_config.yaml /app/guardrails_config.yaml
 
 ## **3. Implementation**
 
-### **Step 1: Running NeMo Curator**
+### **Step 1: Applying Guardrails in Your Application**
 
-To run NeMo Curator, load the ASR model based on the configuration file inside the container:
+Once NeMo Guardrails is installed and configured, use it in your Python application to enforce guardrails on conversations or model outputs:
 
 ```bash
-python -m nemo.collections.asr.models.automatic_speech_recognition --config-file /app/curator_config.yaml
+import nemo_guardrails as ng
+
+# Load guardrails from the configuration file
+guardrails = ng.Guardrails.from_config("/app/guardrails_config.yaml")
+
+# Define a sample user query
+user_input = "Can you discuss politics?"
+
+# Apply guardrails to the query
+response = guardrails.apply(user_input)
+
+# Output the response (blocked or modified based on guardrails)
+print(response)
 
 ```
 
@@ -97,14 +109,19 @@ print(transcription)
 
 ## **4. Usage**
 
-### **Step-1: ASR Inference Example**
+### **Setting Up Guardrails**
 
 After setting up NeMo Curator, you can transcribe audio files with the following Python code:
 
-```bash
-audio_file = '/data/audio_files/sample.wav'
-transcription = asr_model.transcribe(paths2audio_files=[audio_file])
-print(f"Transcription: {transcription[0]}")
+```python
+import nemo_guardrails as ng
+
+# Load Guardrails from configuration
+guardrails = ng.Guardrails.from_config("/app/guardrails_config.yaml")
+
+# Apply Guardrails to the conversation
+response = guardrails.apply("Hello, can you discuss politics?")
+print(response)  # Should block or modify based on guardrails
 
 ```
 ### **Step-2: Expose Ports**
