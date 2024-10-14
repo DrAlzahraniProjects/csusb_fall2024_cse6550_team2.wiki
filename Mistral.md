@@ -59,4 +59,30 @@
             max_tokens=256,
             top_p=0.4
       )
- ⁠   
+ ```
+## 3. Implementation⁠ 
+  The system combines document retrieval (using FAISS) with Mistral AI for generating answers. The retriever fetches relevant documents based on the input query.
+  Here is an example
+  ```bash
+     retriever = get_hybrid_retriever(
+     documents=documents,
+     vector_store=faiss_store, 
+     k=15  # Number of documents to retrieve
+     )
+  ```
+## 4. Usage
+  Once the RAG system is set up, you can easily query the model using the ⁠ chat_completion ⁠ function
+ ```bash
+    question = "What are the key principles of quantum mechanics?"
+    response = chat_completion(question)
+    print(response)
+ ```
+## 5. Troubleshooting
+ Issues:
+ * Missing API Key: Ensure your ⁠ .env ⁠ file contains a valid ⁠ MISTRAL_API_KEY ⁠. If not found, the system will raise an error
+ ```bash   
+⁠    ValueError: "MISTRAL_API_KEY not found in .env"
+ ```
+ * Document Retrieval Fails: If the FAISS index is not created properly or documents aren't loaded
+ * API Key Authentication Fails: Double-check your Mistral API key validity by logging into the Mistral platform and verifying token usage
+     ⁠
