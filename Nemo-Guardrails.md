@@ -165,4 +165,4 @@ Rebuild Docker Image:
 docker build -t team2-app .
 ```
 
-Delete the current docker image and rebuild the latest image to avoid errors due to cache.
+Delete the current docker image and rebuild the latest image to avoid errors due to cache during changes in the code.
