@@ -50,10 +50,12 @@ RUN pip install --no-cache-dir nemo_toolkit[all] nemo-guardrails
 
 Set up environment variables to manage data paths and configuration files.
 
-```bash
+```Dockerfile
 ENV GUARDRAILS_CONFIG=/app/guardrails_config.yaml
 
 ```
+<img width="482" alt="Screenshot 2024-10-13 at 11 17 51 PM" src="https://github.com/user-attachments/assets/b2648339-e5e8-4195-9532-a2f80eed888b">
+
 ### **Step 2: NeMo Guardrails Configuration**
 
 Create the configuration file for NeMo Curator (```guardrails_config.yaml```) and ensure it’s copied into the Docker container. Example configuration:
@@ -70,6 +72,8 @@ Copy the configuration file into the Docker container:
 ```dockerfile
 COPY guardrails_config.yaml /app/guardrails_config.yaml
 ```
+<img width="450" alt="Screenshot 2024-10-13 at 11 19 31 PM" src="https://github.com/user-attachments/assets/28e58953-1311-4c18-8f11-95235e6400be">
+
 ---
 
 ## **3. Implementation**
