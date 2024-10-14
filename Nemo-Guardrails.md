@@ -127,23 +127,15 @@ CMD ["sh", "-c", "streamlit run app.py --server.port=5002 --server.address=0.0.0
 
 ## **5. Troubleshooting**
 
-### **Step 1: Verifying Installation**
-Check whether NeMo is installed properly by opening an interactive terminal inside the container and running:
+### **Step 1: Debugging Guardrails**
+If guardrails are not being applied as expected, check for errors in the configuration file or the rules specified.
 
 ```bash
-docker exec -it <container_name> /bin/bash
-python -c "import nemo; print(nemo.__version__)"
-
+docker logs <container_name>
 ```
 
-### **Step 2: File Paths and Permissions**
-
-Ensure that paths like NEMO_DATA_PATH and CURATOR_CONFIG are correctly set and accessible.
-
-```bash
-docker exec -it <container_name> ls /data/audio_files/
-
-```
+### **Step 3: File Access Issues**
+Ensure that the guardrails configuration file is properly loaded into the container and accessible via the environment variable ```GUARDRAILS_CONFIG```.
 
 ### **Step-3: Model Loading Issues**
 
