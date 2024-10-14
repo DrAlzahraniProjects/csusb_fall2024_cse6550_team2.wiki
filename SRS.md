@@ -21,7 +21,9 @@ Course: **CSE 6550: Software Engineering Concepts - Fall 2024**
   - 2.1 Product Perspective  
   - 2.2 Product Functions  
   - 2.3 User Classes and Characteristics  
-  - 2.4 Assumptions and Dependencies  
+  - 2.4 Assumptions and Dependencies
+  - 2.5 Design and Implementation Constraints
+  - 2.6 Required Tools and Technologies  
 - [3. External Interface Requirements](#3-external-interface-requirements)  
   - 3.1 User Interfaces  
   - 3.2 Software Interfaces  
@@ -87,7 +89,7 @@ The system design and implementation face several constraints that must be adher
 
 ---
 
-#### **2.6 Required Tools and Technologies**  
+#### 2.6 Required Tools and Technologies  
 The development of the Academic Chatbot Advisor requires the use of several essential tools and technologies. Each of these is critical to the successful completion of the project, as outlined in the syllabus:
 
 1. **Visual Studio Code (IDE)**:  
