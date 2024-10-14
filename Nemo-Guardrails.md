@@ -124,6 +124,8 @@ Expose necessary ports:
 ```dockerfile
 EXPOSE 5002
 ```
+<img width="482" alt="Screenshot 2024-10-13 at 11 11 31 PM" src="https://github.com/user-attachments/assets/1944c73c-0fa2-4aca-a717-c2fa8db0756a">
+
 
 ### **Step-3: Running the Application**
 
@@ -132,6 +134,7 @@ Run with Python:
 ```dockerfile
 CMD ["sh", "-c", "streamlit run app.py --server.port=5002 --server.address=0.0.0.0 --server.baseUrlPath=/team2", "tail -f /dev/null"]
 ```
+<img width="884" alt="Screenshot 2024-10-13 at 11 12 26 PM" src="https://github.com/user-attachments/assets/57370055-f339-4643-b996-5948c8402aea">
 
 ---
 
