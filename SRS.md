@@ -31,17 +31,8 @@ Course: **CSE 6550: Software Engineering Concepts - Fall 2024**
   - 3.4 Communications Interfaces  
 - [4. System Features](#4-system-features)  
   - 4.1 Query Processing  
-    - Description and Priority  
-    - Stimulus/Response Sequences  
-    - Functional Requirements  
-  - 4.2 Feedback Mechanism  
-    - Description and Priority  
-    - Stimulus/Response Sequences  
-    - Functional Requirements  
+  - 4.2 Feedback Mechanism   
   - 4.3 Usage Statistics and Analytics  
-    - Description and Priority  
-    - Stimulus/Response Sequences  
-    - Functional Requirements  
 - [5. Non-functional Requirements](#5-non-functional-requirements)  
   - 5.1 Performance Requirements  
   - 5.2 Security Requirements  
