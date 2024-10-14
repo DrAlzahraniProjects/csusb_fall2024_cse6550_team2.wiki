@@ -16,7 +16,9 @@ Course: **CSE 6550: Software Engineering Concepts - Fall 2024**
 ---
 
 ### **Contents**  
-- [1. Introduction](#1-introduction)  
+- [1. Introduction](#1-introduction)
+  - 1.1 Document Purpose
+  - 1.2 Document Overview  
 - [2. Overall Description](#2-overall-description)  
   - 2.1 Product Perspective  
   - 2.2 Product Functions  
