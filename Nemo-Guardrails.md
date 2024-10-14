@@ -92,7 +92,7 @@ print(response)
 
 ## **4. Usage**
 
-### **Setting Up Guardrails**
+### **Step-1: etting Up Guardrails**
 
 We can define multiple types of guardrails in the configuration file, such as blocking specific intents or redirecting conversations:
 
@@ -107,15 +107,11 @@ guardrails:
     redirect_to: "polite_response"
 ```
 
-# Load Guardrails from configuration
-guardrails = ng.Guardrails.from_config("/app/guardrails_config.yaml")
+### **Step 2: Customizing Guardrails**
+You can extend guardrails to apply to a range of behaviors, such as:
 
-# Apply Guardrails to the conversation
-response = guardrails.apply("Hello, can you discuss politics?")
-print(response)  # Should block or modify based on guardrails
 
-```
-### **Step-2: Expose Ports**
+### **Step-3: Expose Ports**
 
 Expose necessary ports:
 
@@ -123,7 +119,7 @@ Expose necessary ports:
 EXPOSE 5002
 ```
 
-### **Step-3: Running the Application**
+### **Step-4: Running the Application**
 
 Run with Python:
 
