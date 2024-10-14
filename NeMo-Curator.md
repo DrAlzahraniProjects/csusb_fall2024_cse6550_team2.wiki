@@ -18,6 +18,8 @@ We start with the Python 3.9 slim image as the base for efficiency in both size 
 ```dockerfile
 FROM python:3.9-slim
 ```
+<img width="496" alt="Screenshot 2024-10-13 at 10 51 25 PM" src="https://github.com/user-attachments/assets/b4a8ea70-3840-46a1-b639-a191f919f4a3">
+
 
 ### **Step-2: Install System Dependencies**
 
@@ -26,6 +28,7 @@ Install the essential system dependencies required for the NeMo setup, such as `
 ```dockerfile
 RUN apt-get update && apt-get install -y wget
 ```
+<img width="528" alt="Screenshot 2024-10-13 at 10 54 31 PM" src="https://github.com/user-attachments/assets/f476d853-174e-4799-8dc0-1ba3dd160e96">
 
 ### **Step-3: Install Mamba and Python packages**
 
@@ -37,6 +40,8 @@ RUN /root/miniconda3/bin/conda install mamba -c conda-forge -y \
     && /root/miniconda3/bin/mamba create -n team2_env python=3.11 -y \
     && /root/miniconda3/bin/mamba clean --all -f -y
 ```
+<img width="707" alt="Screenshot 2024-10-13 at 10 55 39 PM" src="https://github.com/user-attachments/assets/2d20ab41-47ef-4bd8-b71b-2d9ef9da68f7">
+
 
 ### **Step-4: Install NeMo Toolkit and Nemo Curator**
 
@@ -47,6 +52,8 @@ RUN mamba install -c conda-forge nemo_toolkit[all]
 
 RUN pip install nemo-curator==0.3.0
 ```
+<img width="658" alt="Screenshot 2024-10-13 at 10 57 29 PM" src="https://github.com/user-attachments/assets/4bf0251f-b157-44b5-81a1-b0bd63567996">
+
 
 ---
 
