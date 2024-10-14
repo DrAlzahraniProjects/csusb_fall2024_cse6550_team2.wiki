@@ -107,11 +107,7 @@ guardrails:
     redirect_to: "polite_response"
 ```
 
-### **Step 2: Customizing Guardrails**
-You can extend guardrails to apply to a range of behaviors, such as:
-
-
-### **Step-3: Expose Ports**
+### **Step-2: Expose Ports**
 
 Expose necessary ports:
 
@@ -119,7 +115,7 @@ Expose necessary ports:
 EXPOSE 5002
 ```
 
-### **Step-4: Running the Application**
+### **Step-3: Running the Application**
 
 Run with Python:
 
