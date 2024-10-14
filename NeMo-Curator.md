@@ -174,7 +174,7 @@ docker exec -it <container_name> ls /data/audio_files/
 Check the container logs for any issues with model loading or transcription:
 
 ```bash
-docker logs <container_name>
+docker logs <8ba42b6ac65a893856c37939f4bee62cf64ae2f6372e53989c22272a8854aae5>
 
 ```
 
@@ -182,11 +182,13 @@ docker logs <container_name>
 
 Delete the current docker image:
 ```bash
-docker stop container_id
+docker stop 8ba42b6ac65a893856c37939f4bee62cf64ae2f6372e53989c22272a8854aae5
 ```
+<img width="885" alt="Screenshot 2024-10-13 at 11 31 51 PM" src="https://github.com/user-attachments/assets/52259a3d-6139-4872-9668-96cbac9b0e47">
 Rebuild Docker Image:
 ```bash
 docker build -t team2-app .
 ```
+<img width="1098" alt="Screenshot 2024-10-13 at 11 25 59 PM" src="https://github.com/user-attachments/assets/1ac2f2ae-e983-4730-b554-55a1bca6ab4a">
 
 Delete the current docker image and rebuild the latest image to avoid errors due to cache.
