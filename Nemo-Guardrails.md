@@ -68,11 +68,11 @@ COPY guardrails_config.yaml /app/guardrails_config.yaml
 
 ## **3. Implementation**
 
-### **Step 1: Applying Guardrails in Your Application**
+### **Step 1: Applying Guardrails in Our Application**
 
 Once NeMo Guardrails is installed and configured, use it in your Python application to enforce guardrails on conversations or model outputs:
 
-```bash
+```python
 import nemo_guardrails as ng
 
 # Load guardrails from the configuration file
@@ -88,33 +88,24 @@ response = guardrails.apply(user_input)
 print(response)
 
 ```
-
-### **Step 2: Integrating NeMo Curator**
-
-You can integrate NeMo Curator into your Python applications like so:
-
-```python
-import nemo.collections.asr as nemo_asr
-
-# Load a pre-trained ASR model
-asr_model = nemo_asr.models.ASRModel.from_pretrained(model_name="QuartzNet15x5")
-
-# Transcribe an audio file
-transcription = asr_model.transcribe(paths2audio_files=['/data/audio_files/sample.wav'])
-print(transcription)
-
-```
-
 ---
 
 ## **4. Usage**
 
 ### **Setting Up Guardrails**
 
-After setting up NeMo Curator, you can transcribe audio files with the following Python code:
+We can define multiple types of guardrails in the configuration file, such as blocking specific intents or redirecting conversations:
 
-```python
-import nemo_guardrails as ng
+```yaml
+guardrails:
+  - type: "block"
+    condition: "intent == 'sensitive_topic'"
+    message: "This topic is not allowed."
+
+  - type: "redirect"
+    condition: "intent == 'offensive_language'"
+    redirect_to: "polite_response"
+```
 
 # Load Guardrails from configuration
 guardrails = ng.Guardrails.from_config("/app/guardrails_config.yaml")
