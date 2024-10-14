@@ -27,21 +27,25 @@ After installation, you need to configure Burp Suite to effectively use its feat
 Proxy Configuration
 
 * Launch Burp Suite.
-![burp1](https://github.com/user-attachments/assets/559b7f4c-84e2-4754-b239-57cf3024d8f6)
+
+![burp1](https://github.com/user-attachments/assets/b09af167-db1a-4de5-9f3e-176aa0a4b3da)
+
 
 * Select "Use Burp Defaults" and click "Start Burp" to access the main dashboard with tabs
-![burp2](https://github.com/user-attachments/assets/bd2e399e-a416-4f43-8461-527c346e97a2)
+
+![burp2](https://github.com/user-attachments/assets/5e21f410-2e29-4e0f-b978-225607d78710)
+
 
 * Go to the "Proxy" tab
-![burp3](https://github.com/user-attachments/assets/91f7fcca-432b-4f0c-b9e8-7a4c51b2df98)
+
+![burp3](https://github.com/user-attachments/assets/25df9202-07de-4d88-9162-88c6f243d246)
 
 * Ensure the proxy listener is enabled on the default port (usually 8080) in "Proxy settings"
-![burp4](https://github.com/user-attachments/assets/6bb87345-82f1-431d-bb95-7c1ef983c85a)
 
-* Intercept on 
-![burp5](https://github.com/user-attachments/assets/ccb95ab3-c1b7-4b96-9caa-5c33d1617a17)
+![burp4](https://github.com/user-attachments/assets/00a104e7-3b44-449e-8642-9bfc4e479b6e)
 
 * Configure your browser to use Burp as a proxy: For firefox, go to browser's network settings, bash set the HTTP proxy to 127.0.0.1 and port 8080.
+
 ![burp6](https://github.com/user-attachments/assets/991d712d-f811-4244-b114-25e0d2a15e80)
 
 ### SSL Certificate Installation
@@ -49,7 +53,22 @@ Proxy Configuration
 To intercept HTTPS traffic, you need to install the Burp SSL certificate: bash
 
 * Open your browser and navigate to http://burpsuite/.
+
+![Screenshot 2024-10-14 at 00-45-21 Burp Suite Community Edition](https://github.com/user-attachments/assets/ad2663df-cbf1-4027-b920-c79ac2a3f415)
+
 * Follow the prompts to download and install the Burp CA certificate.
+
+![burp7](https://github.com/user-attachments/assets/9f219ec7-1d51-4d83-914b-17f2a83ae5dc)
+
+* Search for certificate in the search tab
+
+![burp8](https://github.com/user-attachments/assets/304ef1cf-ff0a-4d39-8ed2-0f951bbe7b41)
+
+* Move to the Authorities tab, click Import.
+
+![burp9](https://github.com/user-attachments/assets/f084b0cf-cc5a-4787-b526-cdd527a3f589)
+
+
 
 ## 3. Usage
 
@@ -57,9 +76,23 @@ Burp Suite provides various features for web application testing. Here are some 
 
 ### Intercepting Requests
 
-* Ensure the Proxy is active and your browser is configured.
+* Ensure the Proxy is active and your browser is configured and intercept on.
+
+![burp5](https://github.com/user-attachments/assets/d27637e1-a5e9-4b0a-9fa0-2bbfe386763d)
+
 * Use the browser to navigate to a web application.
+
+![burp10](https://github.com/user-attachments/assets/6173f13c-2288-4ddc-9041-cc6d6f2fd89e)
+
 * Burp will intercept the requests, allowing you to analyze and modify them before they reach the server.
+
+![burp11](https://github.com/user-attachments/assets/c800c546-fbd6-46ec-84cf-5b3995e76e40)
+
+* Click Forward to allow the requests to pass through while monitoring the traffic and select http history option.
+
+![burp12](https://github.com/user-attachments/assets/50d3badc-5c43-471c-90f0-cc5e85ce9669)
+
+ 
 
 ### Spidering a Website
 
