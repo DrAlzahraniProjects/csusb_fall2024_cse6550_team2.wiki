@@ -144,7 +144,7 @@ CMD ["sh", "-c", "streamlit run app.py --server.port=5002 --server.address=0.0.0
 If guardrails are not being applied as expected, check for errors in the configuration file or the rules specified.
 
 ```bash
-docker logs <container_name>
+docker logs <8ba42b6ac65a893856c37939f4bee62cf64ae2f6372e53989c22272a8854aae5>
 ```
 
 ### **Step 3: File Access Issues**
@@ -154,11 +154,15 @@ Ensure that the guardrails configuration file is properly loaded into the contai
 
 Delete the current docker image:
 ```bash
-docker stop container_id
+docker stop 8ba42b6ac65a893856c37939f4bee62cf64ae2f6372e53989c22272a8854aae5
 ```
+<img width="885" alt="Screenshot 2024-10-13 at 11 31 51 PM" src="https://github.com/user-attachments/assets/52259a3d-6139-4872-9668-96cbac9b0e47">
+
 Rebuild Docker Image:
 ```bash
 docker build -t team2-app .
 ```
+<img width="1098" alt="Screenshot 2024-10-13 at 11 25 59 PM" src="https://github.com/user-attachments/assets/1ac2f2ae-e983-4730-b554-55a1bca6ab4a">
+
 
 Delete the current docker image and rebuild the latest image to avoid errors due to cache during changes in the code.
