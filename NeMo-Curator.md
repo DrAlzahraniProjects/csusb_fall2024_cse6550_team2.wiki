@@ -155,7 +155,7 @@ CMD ["sh", "-c", "streamlit run app.py --server.port=5002 --server.address=0.0.0
 Check whether NeMo is installed properly by opening an interactive terminal inside the container and running:
 
 ```bash
-docker exec -it <container_name> /bin/bash
+docker exec -it <8ba42b6ac65a893856c37939f4bee62cf64ae2f6372e53989c22272a8854aae5> /bin/bash
 python -c "import nemo; print(nemo.__version__)"
 
 ```
@@ -165,7 +165,7 @@ python -c "import nemo; print(nemo.__version__)"
 Ensure that paths like NEMO_DATA_PATH and CURATOR_CONFIG are correctly set and accessible.
 
 ```bash
-docker exec -it <container_name> ls /data/audio_files/
+docker exec -it <8ba42b6ac65a893856c37939f4bee62cf64ae2f6372e53989c22272a8854aae5> ls /data/audio_files/
 
 ```
 
