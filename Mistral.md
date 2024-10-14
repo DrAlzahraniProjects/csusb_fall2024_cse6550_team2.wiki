@@ -11,3 +11,8 @@
      git clone https://opendev.org/openstack/mistral
      cd mistral
   ```
+  
+  Use Docker Compose to build and start the Mistral services
+  ```bash
+     docker-compose up
+  ```
