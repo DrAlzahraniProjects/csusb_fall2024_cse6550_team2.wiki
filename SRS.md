@@ -76,6 +76,56 @@ The primary users of this system include **students**, **academic advisors**, an
 #### 2.4 Assumptions and Dependencies  
 The system assumes that students will access it through modern web browsers or mobile devices with an internet connection. It depends on reliable integration with **CSUSB’s internal student databases** to provide accurate and up-to-date academic information. Furthermore, the system assumes that users will have a stable internet connection and that the university’s database systems will provide real-time data access. Successful operation of the chatbot is contingent upon the availability and responsiveness of these external systems.
 
+#### 2.5 Design and Implementation Constraints  
+The system design and implementation face several constraints that must be adhered to during development and deployment:
+
+1. **Compliance with FERPA**: The system must comply with the Family Educational Rights and Privacy Act (FERPA), which governs the privacy of student education records. All student data must be encrypted and securely handled.
+2. **Cross-Platform Compatibility**: The system should work seamlessly across both web and mobile platforms, ensuring users have a consistent experience regardless of the device they use.
+3. **Performance Requirements**: The chatbot must handle high user loads during peak academic periods, such as course registration or exam times. It must scale to handle up to 150 concurrent users.
+4. **Database Integration**: The system must integrate with the university’s internal databases to provide real-time data access. Any downtime in the university’s databases could disrupt the chatbot's ability to deliver accurate responses.
+5. **Technological Limitations**: The project is bound by the tools and technologies included in the syllabus, as described in the following section.
+
+---
+
+#### **2.6 Required Tools and Technologies**  
+The development of the Academic Chatbot Advisor requires the use of several essential tools and technologies. Each of these is critical to the successful completion of the project, as outlined in the syllabus:
+
+1. **Visual Studio Code (IDE)**:  
+   Visual Studio Code is the primary integrated development environment (IDE) used for writing, testing, and debugging code. It supports multiple programming languages and integrates well with version control systems like GitHub.
+
+2. **Docker**:  
+   Docker is used to containerize the development platform, ensuring consistent environments across different machines. The Docker image for the project includes essential files such as `app.py`, `Dockerfile`, `README.md`, and `requirements.txt`. These components allow the chatbot to run in an isolated environment, minimizing conflicts between dependencies.
+
+3. **Mamba**:  
+   Mamba is utilized to create and manage the virtual environment for the project. It allows the installation of the required Python packages while maintaining compatibility between libraries. Mamba is essential for managing dependencies efficiently in a lightweight environment.
+
+4. **Jupyter**:  
+   Jupyter is used for interactive development and testing, especially in the initial stages of chatbot creation. It helps in providing a manual for creating a chatbot, which is valuable for developers and new learners. Jupyter notebooks offer the ability to write code and text (such as markdown) in a structured format, which aids in documenting the development process.
+
+5. **GitHub**:  
+   GitHub is the version control system where all project elements are stored. It allows for collaboration, version management, and tracking changes across different team members. Each team has a dedicated repository for managing their chatbot code, as well as other project-related documentation.
+
+6. **Python**:  
+   Python is the primary programming language used for building the chatbot. It integrates easily with libraries such as Flask and Streamlit to create the backend and frontend of the chatbot. Python’s rich set of libraries for machine learning and NLP makes it ideal for this project.
+
+7. **Streamlit**:  
+   Streamlit is used to build the user interface of the chatbot. It provides an easy-to-use framework for creating interactive web applications and supports integration with Python libraries. Streamlit allows the chatbot to be deployed as a web application accessible to students.
+
+8. **LangChain**:  
+   LangChain is employed for the chatbot's language model processing. It enables the chatbot to understand and generate human-like text responses by leveraging pre-trained language models.
+
+9. **FAISS**:  
+   FAISS (Facebook AI Similarity Search) is used for efficient similarity search in large datasets. It helps in implementing the retrieval-augmented generation (RAG) architecture for the chatbot, ensuring fast and accurate query results.
+
+10. **NeMo Curator and NeMo Guardrails**:  
+    NeMo Curator is responsible for enhancing the chatbot's language processing capabilities, while NeMo Guardrails adds protective layers by preventing inappropriate responses and maintaining the chatbot's ethical boundaries.
+
+11. **Milvus**:  
+    Milvus is used as a vector database for managing and indexing large amounts of data generated by the chatbot. It enables fast and efficient data retrieval, optimizing the chatbot’s search functionality.
+
+12. **Security Tools (DoS Protection, ZAP, and Burp Suite)**:  
+    The project includes several security measures, including Denial of Service (DoS) protection. If a user asks more than 10 questions per minute, the chatbot will display an error message and restrict further interactions for 3 minutes. Vulnerability testing is performed using **Burp Suite Community Edition** and **Zed Attack Proxy (ZAP)** to detect and fix any security issues. **Docker Scout** is also employed to scan the Docker image for vulnerabilities and provide a report.
+
 ---
 
 ### **3. External Interface Requirements**  
