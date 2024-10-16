@@ -28,7 +28,7 @@ The GitHub Wiki feature is useful for maintaining detailed project-related docum
 
 **How to Set Up:**
 - Go to the **Wiki** tab in your repository.
-![wikki](https://github.com/user-attachments/assets/c4df3e97-29ac-449a-a2ec-b937dc60470a)
+![Group 8 (1)](https://github.com/user-attachments/assets/6df6fd13-849c-45d0-8a49-5d8067eb7032)
 - Create new pages and organize them with markdown formatting to document your project structure.
 ```
 https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team2/wiki
