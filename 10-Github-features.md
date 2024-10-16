@@ -69,6 +69,7 @@ GitHub Actions automates your software workflows directly within your repository
 
 **How to Set Up:**
 - Create a `.github/workflows` directory in your repository.
+![actions](https://github.com/user-attachments/assets/5c4f1d2f-79db-4afd-9d22-a8c9b7594dbd)
 - Define workflows using YAML files, specifying events like commits or pull requests as triggers.
 
 **Use It For:**
@@ -80,6 +81,7 @@ GitHub Projects offers a project management tool to help you track tasks and org
 
 **How to Set Up:**
 - Navigate to the **Projects** tab in your repository.
+![projets](https://github.com/user-attachments/assets/c62ec4da-808a-4175-bb55-54670b46e63f)
 - Create a new project board and define columns like **To Do**, **In Progress**, and **Done**.
 - Assign tasks to each column and track their progress.
 
