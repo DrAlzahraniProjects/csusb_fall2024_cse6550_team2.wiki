@@ -28,11 +28,17 @@ The GitHub Wiki feature is useful for maintaining detailed project-related docum
 
 **How to Set Up:**
 - Go to the **Wiki** tab in your repository.
+![wikki](https://github.com/user-attachments/assets/c4df3e97-29ac-449a-a2ec-b937dc60470a)
 - Create new pages and organize them with markdown formatting to document your project structure.
+```
+https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team2/wiki
+```
+
 
 **Common Use Cases:**
 - Documenting Software Requirement Specifications (SRS), design frameworks, and architecture diagrams.
 - Keeping your documentation updated and easily navigable for your team.
+
 
 ## 3. Copilot Chat
 Copilot Chat is an interactive AI-powered tool within Visual Studio Code that helps you write, debug, and generate code through a simple chat interface.
@@ -86,7 +92,11 @@ GitHub Discussions provides a forum-like space within your repository for team c
 
 **How to Enable:**
 - Go to the **Discussions** tab in your repository.
+![discussions](https://github.com/user-attachments/assets/80f229bb-725f-4209-962a-90bcd3554435)
 - Enable Discussions and set up categories like **Q&A**, **Announcements**, or **Ideas**.
+```
+https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team2/discussions
+```
 
 **When to Use It:**
 - Brainstorming ideas or engaging with the community.
@@ -97,20 +107,29 @@ GitHub Issues is a tool for tracking bugs, feature requests, or tasks related to
 
 **How to Create Issues:**
 - Navigate to the **Issues** tab.
+![isssues](https://github.com/user-attachments/assets/6c29c698-a5b7-45c6-8571-4693422a0422)
 - Click on **New Issue** to create a task or report a bug.
 - Use labels, milestones, and assignees to manage and track the issue’s progress.
+```
+https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team2/issues
+```
 
 **Best For:**
 - Managing project tasks, bug tracking, and feature requests.
 - Integrating with GitHub Projects and Pull Requests for enhanced workflow tracking.
 
 ## 9. Pull Requests
+
 Pull Requests (PRs) enable teams to collaborate on code changes by facilitating peer review and code discussions. PRs provide a mechanism for developers to review and approve code before it gets merged into the main branch.
 
 **How to Create a PR:**
 - Go to the **Pull Requests** tab in your repository.
+![pull request](https://github.com/user-attachments/assets/a798afd8-14c7-404a-ad3f-b7ded93a31e3)
 - Select **New Pull Request** and choose the branch to merge changes from.
 - Review and request feedback from peers before merging.
+```
+https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team2/pulls
+```
 
 **Usage:**
 - Helps ensure code quality by enabling peer review.
