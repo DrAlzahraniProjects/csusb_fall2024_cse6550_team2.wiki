@@ -27,6 +27,8 @@
   * As Hugging face models are used, in the ```requirements.txt``` file make sure to check ```transformers>=4.0``` command
 Need to add GPU settings
 
+![mistral5](https://github.com/user-attachments/assets/f487bccf-cae0-4d43-83f3-4dae2593a415)
+
 
 ## Configuration
  * Need to install Mistral dependencies like ```langchain-mistralai```
