@@ -35,10 +35,16 @@ Need to add GPU settings
      load_dotenv()
      MISTRAL_API_KEY = "your_mistral_api_key"
   ```
+
+![Uploading mistralimg3.png…]()
+
  2. Model Initialization:
+
  * Helps to generate responses for user queries
  ```bash
     from langchain_mistralai.chat_models import ChatMistralAI
     model = ChatMistralAI(model='open-mistral-7b')
   ```
+
+![mistralimg2](https://github.com/user-attachments/assets/c536a0f1-c300-4b37-b140-035b7ca58607)
 
