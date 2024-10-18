@@ -87,7 +87,7 @@
  * API Key Authentication Fails: Double-check your Mistral API key validity by logging into the Mistral platform and verifying token usage
   -----------------------------------------------------------------------------------------------------------------------------------------
 ## Installation
-* Installing Mistral AI in mamba environment by adding the line below command in the docker file
-  ```bash
-     RUN /bin/bash -c "source ~/.bashrc && mamba install mistral -c conda-forge"
-  ```
+* Adding this new command to the present docker file for Mistral AI installation
+ ```bash
+    RUN /bin/bash -c "source ~/.bashrc && mamba install mistral -c conda-forge"
+ ```
