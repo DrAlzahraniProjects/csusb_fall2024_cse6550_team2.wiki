@@ -26,11 +26,14 @@
     
   * As Hugging face models are used, in the ```requirements.txt``` file make sure to check ```transformers>=4.0``` command
 Need to add GPU settings
+
+
 ## Configuration
  * Need to install Mistral dependencies like ```langchain-mistralai```
  * API key configuration and model initialization helps to access and initialize Mistral
  1. API key configuration:
  * Loads Mistral API key from an environment file (```bash .env```) for secure API access
+
   ```bash
      load_dotenv()
      MISTRAL_API_KEY = "your_mistral_api_key"
