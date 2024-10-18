@@ -55,20 +55,49 @@ Need to add GPU settings
 ![mistralimg2](https://github.com/user-attachments/assets/c536a0f1-c300-4b37-b140-035b7ca58607)
 
 ## Implementation
- 1. Load Mistral Model:
  *  In ```query_rag``` function, initialize the Mistral AI model to handle chatbot's responses
+ 1. Use Mistral for query generation based on the prompt template and retrieved documents.
  ```python
-    # Load environment variables
-    load_dotenv()
-    MISTRAL_API_KEY = os.getenv("MISTRAL_API_KEY")
-
     def query_rag(query):
-    # Define and load the Mistral model
+    # Load Mistral AI model
     model = ChatMistralAI(model='open-mistral-7b')
     print("Mistral Model Loaded")
 
+    # Load the vector store and retriever
+    vector_store = load_exisiting_db(uri=MILVUS_URI)
+    retriever = vector_store.as_retriever()
+
+    # Create the prompt and document chain
+    prompt = create_prompt()
+    document_chain = create_stuff_documents_chain(model, prompt)
+    retrieval_chain = create_retrieval_chain(retriever, document_chain)
+
+    # Generate the response using the Mistral model
+    response = retrieval_chain.invoke({"input": f"{query}"})
+    return response["answer"], response["context"][0].metadata["source"]
+
     # ... (rest of the retrieval and document handling code)
  ```
+ 2. Prompt setup creates a template for how the chatbot uses the retrieved documents to formulate a response using the function ```create_prompt()```
+ ```python
+    def create_prompt():
+    PROMPT_TEMPLATE = """
+    Human: You are an AI assistant, and provide answers to questions using fact-based and statistical information when possible.
+    Use the following information to provide a concise answer to the question enclosed in <question> tags.
+    Only use the information provided in the <context> tags.
+    If you don't know the answer, just say that you don't know.
+    <context>
+    {context}
+    </context>
+
+    <question>
+    {input}
+    </question>
+
+    Assistant:"""
+
+    return PromptTemplate(template=PROMPT_TEMPLATE, input_variables=["context", "question"])
+  ```
 
  
 
