@@ -97,4 +97,5 @@
     RUN /bin/bash -c "source ~/.bashrc && mamba install mistral -c conda-forge"
  ```
 * As Hugging face models are used, in the ```requirements.txt``` file make sure to check ```transformers>=4.0``` command
- 
+Need to add GPU settings
+
