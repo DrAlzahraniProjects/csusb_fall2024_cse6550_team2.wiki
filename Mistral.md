@@ -60,6 +60,8 @@ Need to add GPU settings
   ```
 
 ![mistralimg2](https://github.com/user-attachments/assets/c536a0f1-c300-4b37-b140-035b7ca58607)
+
+
 ----
 ## Implementation
  *  In ```query_rag``` function, initialize the Mistral AI model to handle chatbot's responses
@@ -115,6 +117,8 @@ Need to add GPU settings
 
 
 ![mistralimg7](https://github.com/user-attachments/assets/b45f31eb-7ceb-491f-b7b0-9525bc5d6b99)
+
+
 -----
 ## Troubleshoot
  * It has several issues like
