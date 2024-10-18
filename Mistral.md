@@ -81,6 +81,9 @@ Need to add GPU settings
  * Below image shows the way of querying generation
 
 
+![mistralimg6](https://github.com/user-attachments/assets/d8789a2c-72ab-46d8-8ffd-8ecd5c90e98d)
+
+
  2. Prompt setup creates a template for how the chatbot uses the retrieved documents to formulate a response using the function ```create_prompt()```
  ```python
     def create_prompt():
@@ -101,6 +104,12 @@ Need to add GPU settings
 
     return PromptTemplate(template=PROMPT_TEMPLATE, input_variables=["context", "question"])
   ```
+ * Below image shows the responses for these queries
+
+
+![mistralimg7](https://github.com/user-attachments/assets/b45f31eb-7ceb-491f-b7b0-9525bc5d6b99)
+
+
 
  
 
