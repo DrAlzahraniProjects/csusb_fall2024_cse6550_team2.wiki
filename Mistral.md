@@ -86,4 +86,8 @@
  * Document Retrieval Fails: If the FAISS index is not created properly or documents aren't loaded
  * API Key Authentication Fails: Double-check your Mistral API key validity by logging into the Mistral platform and verifying token usage
   -----------------------------------------------------------------------------------------------------------------------------------------
-# T   ⁠
+## Installation
+* Installing Mistral AI in mamba environment by adding the line below command in the docker file
+  ```bash
+     RUN /bin/bash -c "source ~/.bashrc && mamba install mistral -c conda-forge"
+  ```
