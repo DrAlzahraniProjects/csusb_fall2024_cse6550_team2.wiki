@@ -1,9 +1,12 @@
 ## Requirements
-### Checklist- 
+### Checklist for windows-
   * Docker file already installs the necessary tools like ```wget``` and Miniconda as these are used to manage python packages
   * Mamba is installed via Conda 
   * Miniconda Installation
   * Ensure Windows Subsytem for Linux (WSL) is set up for linux environment
+### Checklist for macOS-
+  * Install Miniconda or Anaconda
+  * Ensure Homebrew is Installed
 ## Installation
   * Run the following command to create mamba environment for Mistral AI
    ```bash
