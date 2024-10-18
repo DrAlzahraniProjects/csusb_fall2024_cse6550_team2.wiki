@@ -1,3 +1,9 @@
+* [Requirements](#Requirements)
+* [Installation](#Installation)
+* [Configuration](#Configuration)
+* [Implementation](#Implementation)
+* [Troubleshooting](#Troubleshooting)
+----
 ## Requirements
 ### Checklist for windows-
   * Docker file already installs the necessary tools like ```wget``` and Miniconda as these are used to manage python packages
@@ -7,6 +13,7 @@
 ### Checklist for macOS-
   * Install Miniconda or Anaconda
   * Ensure Homebrew is Installed
+----
 ## Installation
   * Run the following command to create mamba environment for Mistral AI
    ```bash
@@ -29,7 +36,7 @@ Need to add GPU settings
 
 ![mistral5](https://github.com/user-attachments/assets/f487bccf-cae0-4d43-83f3-4dae2593a415)
 
-
+----
 ## Configuration
  * Need to install Mistral dependencies like ```langchain-mistralai```
  * API key configuration and model initialization helps to access and initialize Mistral
@@ -53,7 +60,7 @@ Need to add GPU settings
   ```
 
 ![mistralimg2](https://github.com/user-attachments/assets/c536a0f1-c300-4b37-b140-035b7ca58607)
-
+----
 ## Implementation
  *  In ```query_rag``` function, initialize the Mistral AI model to handle chatbot's responses
  1. Use Mistral for query generation based on the prompt template and retrieved documents.
@@ -108,7 +115,7 @@ Need to add GPU settings
 
 
 ![mistralimg7](https://github.com/user-attachments/assets/b45f31eb-7ceb-491f-b7b0-9525bc5d6b99)
-
+-----
 ## Troubleshoot
  * It has several issues like
  1. Environment and installation issues
