@@ -78,6 +78,9 @@ Need to add GPU settings
 
     # ... (rest of the retrieval and document handling code)
  ```
+ * Below image shows the way of querying generation
+
+
  2. Prompt setup creates a template for how the chatbot uses the retrieved documents to formulate a response using the function ```create_prompt()```
  ```python
     def create_prompt():
