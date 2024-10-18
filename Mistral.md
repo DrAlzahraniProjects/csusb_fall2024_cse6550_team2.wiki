@@ -38,6 +38,6 @@ Need to add GPU settings
  * Helps to generate responses for user queries
  ```bash
     from langchain_mistralai.chat_models import ChatMistralAI
-     model = ChatMistralAI(model='open-mistral-7b')
+    model = ChatMistralAI(model='open-mistral-7b')
   ```
 
