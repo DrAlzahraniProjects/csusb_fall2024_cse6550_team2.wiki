@@ -36,7 +36,8 @@ Need to add GPU settings
      MISTRAL_API_KEY = "your_mistral_api_key"
   ```
 
-![Uploading mistralimg3.png…]()
+![mistralimg3](https://github.com/user-attachments/assets/13b87a2e-54ad-42ee-a3ae-9e6c3d2a953f)
+
 
  2. Model Initialization:
 
