@@ -20,10 +20,7 @@
    ```bash
       RUN /bin/bash -c "source ~/.bashrc && mamba install mistral -c conda-forge"
    ```
-  * Install Mistral from its official source
-   ```bash
-      pip install mistral-ai
-   ```
-* As Hugging face models are used, in the ```requirements.txt``` file make sure to check ```transformers>=4.0``` command
+    ![mistralimg1](https://github.com/user-attachments/assets/9ffa7b8e-dc64-488b-b946-e6fcee00bce0)
+  * As Hugging face models are used, in the ```requirements.txt``` file make sure to check ```transformers>=4.0``` command
 Need to add GPU settings
 
