@@ -31,13 +31,13 @@ Need to add GPU settings
  1. API key configuration:
  * Loads Mistral API key from an environment file (```bash .env```) for secure API access
   ```bash
-       load_dotenv()
-       MISTRAL_API_KEY = "your_mistral_api_key"
+     load_dotenv()
+     MISTRAL_API_KEY = "your_mistral_api_key"
   ```
  2. Model Initialization:
  * Helps to generate responses for user queries
  ```bash
-       from langchain_mistralai.chat_models import ChatMistralAI
-       model = ChatMistralAI(model='open-mistral-7b')
+    from langchain_mistralai.chat_models import ChatMistralAI
+     model = ChatMistralAI(model='open-mistral-7b')
   ```
 
