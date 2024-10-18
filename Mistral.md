@@ -86,8 +86,15 @@
  * Document Retrieval Fails: If the FAISS index is not created properly or documents aren't loaded
  * API Key Authentication Fails: Double-check your Mistral API key validity by logging into the Mistral platform and verifying token usage
   -----------------------------------------------------------------------------------------------------------------------------------------
+## Requirements
+### Checklist- 
+  * Docker file already installs the necessary tools like ```wget``` and Miniconda as these are used to manage python packages
+  * Mamba is installed via Conda 
+  * Miniconda Installation 
 ## Installation
-* Adding this new command to the present docker file for Mistral AI installation
+* Add this below command to the present docker file for Mistral AI installation via Mamba environment 
  ```bash
     RUN /bin/bash -c "source ~/.bashrc && mamba install mistral -c conda-forge"
  ```
+* As Hugging face models are used, in the ```requirements.txt``` file make sure to check ```transformers>=4.0``` command
+ 
