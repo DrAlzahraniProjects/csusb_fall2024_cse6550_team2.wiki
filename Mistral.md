@@ -109,6 +109,26 @@ Need to add GPU settings
 
 ![mistralimg7](https://github.com/user-attachments/assets/b45f31eb-7ceb-491f-b7b0-9525bc5d6b99)
 
+## Troubleshoot
+ * It has several issues like
+ 1. Environment and installation issues
+   1. Environment and installation issues 
+   * Docker fails to build, missing dependencies or runtime errors like "ModuleNotFoundError"
+   * Run the following command within your Docker container to verify
+   ```bash
+      docker exec -it <container_name> bash
+      pip list  # To verify installed packages
+   ```
+   2. Missing API keys or environment variables
+   *  Ensure your MISTRAL_API_KEY is stored correctly in your ```.env``` file and is loaded properly using ```dotenv```
+   * Run the following command within your Docker container to verify
+   ```bash
+      docker exec -it <container_name> bash
+      pip list  # To verify installed packages
+   ```
+
+
+
 
 
  
