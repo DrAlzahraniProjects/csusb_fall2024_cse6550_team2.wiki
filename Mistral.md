@@ -85,4 +85,5 @@
  ```
  * Document Retrieval Fails: If the FAISS index is not created properly or documents aren't loaded
  * API Key Authentication Fails: Double-check your Mistral API key validity by logging into the Mistral platform and verifying token usage
-     ⁠
+  -----------------------------------------------------------------------------------------------------------------------------------------
+# T   ⁠
