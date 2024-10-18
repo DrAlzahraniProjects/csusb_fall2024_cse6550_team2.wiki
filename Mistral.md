@@ -27,14 +27,14 @@
   * As Hugging face models are used, in the ```requirements.txt``` file make sure to check ```transformers>=4.0``` command
 Need to add GPU settings
 ## Configuration
- * API key and model are configured to access and initialize Mistral
+ * API key configuration and model initialization helps to access and initialize Mistral
  1. API key configuration:
     * Loads Mistral API key from an environment file (```bash .env```) for secure API access
     ```bash
        load_dotenv()
        MISTRAL_API_KEY = "your_mistral_api_key"
     ```
- 2. Model Intiialization:
+ 2. Model Initialization:
     * Helps to generate responses for user queries
     ```bash
        from langchain_mistralai.chat_models import ChatMistralAI
