@@ -90,7 +90,7 @@
 ### Checklist- 
   * Docker file already installs the necessary tools like ```wget``` and Miniconda as these are used to manage python packages
   * Mamba is installed via Conda 
-  * Miniconda Installation 
+  * Miniconda Installation
 ## Installation
 * Add this below command to the present docker file for Mistral AI installation via Mamba environment 
  ```bash
