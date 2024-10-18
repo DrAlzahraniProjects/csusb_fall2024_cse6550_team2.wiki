@@ -54,3 +54,21 @@ Need to add GPU settings
 
 ![mistralimg2](https://github.com/user-attachments/assets/c536a0f1-c300-4b37-b140-035b7ca58607)
 
+## Implementation
+ 1. Load Mistral Model:
+ *  In ```query_rag``` function, initialize the Mistral AI model to handle chatbot's responses
+ ```python
+    # Load environment variables
+    load_dotenv()
+    MISTRAL_API_KEY = os.getenv("MISTRAL_API_KEY")
+
+    def query_rag(query):
+    # Define and load the Mistral model
+    model = ChatMistralAI(model='open-mistral-7b')
+    print("Mistral Model Loaded")
+
+    # ... (rest of the retrieval and document handling code)
+ ```
+
+ 
+
