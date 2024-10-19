@@ -12,7 +12,8 @@
 Architecture diagrams describe the structure and organization of a system and its components at a high level. They show how different parts of a system (modules, components, subsystems) are related and how they communicate with one another.
 
 ## Architecture Diagram:
-<img width="844" alt="image" src="https://github.com/user-attachments/assets/1940602f-1f88-4077-b1cc-66f3a8f18f98">
+<img width="802" alt="image" src="https://github.com/user-attachments/assets/20f76ce4-a945-419b-af98-fcef8feede12">
+
 
 
 ### Full System Architecture
