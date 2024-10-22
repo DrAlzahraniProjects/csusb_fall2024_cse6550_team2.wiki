@@ -61,12 +61,14 @@
    ENTRYPOINT ["python"]
    CMD ["app.py"]
    ```
+<img width="1430" alt="Screenshot 2024-10-21 at 4 42 46 PM" src="https://github.com/user-attachments/assets/063fa3e7-c25d-458e-a52d-42d995be502e">
 
 2. **Build Docker Image**  
    Use the following command to build the Docker image for the app:
    ```
    docker build -t team2-app .
    ```
+<img width="1407" alt="Screenshot 2024-10-21 at 2 27 37 PM" src="https://github.com/user-attachments/assets/55f8acd4-281f-4a66-a681-70933be32df5">
 
 3. **Run Docker Container**  
    To run the container:
@@ -74,9 +76,17 @@
    docker run -d -p 5000:5000 team2-app
    ```
    This exposes the app on port 5000.
+<img width="1427" alt="Screenshot 2024-10-21 at 2 27 54 PM" src="https://github.com/user-attachments/assets/ff70ee8a-22ab-4dcf-b862-e9971207a6ab">
 
+4. **Container is running in the docker app**
+
+<img width="1261" alt="Screenshot 2024-10-21 at 2 28 32 PM" src="https://github.com/user-attachments/assets/9702f721-ed9a-4cde-a142-668ae892e03e">
+<img width="1255" alt="Screenshot 2024-10-21 at 2 28 18 PM" src="https://github.com/user-attachments/assets/5f95d33b-839d-4300-9160-7feacf5f3442">
+
+5. **Application is running on http://localhost:5002/team2/**
+
+<img width="1438" alt="Screenshot 2024-10-21 at 9 41 21 PM" src="https://github.com/user-attachments/assets/36d4dd53-7ed2-4e3a-b8b6-93c2f20a6ef6">
 ---
-
 ## **4. Usage**
 
 ### **Common Docker Commands in Project**
