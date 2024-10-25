@@ -64,6 +64,7 @@ Copilot X is an advanced version of Copilot that offers even more contextual and
 - Enable **Copilot X** in your GitHub settings.
 - Install the extension in your code editor.
 - Copilot X will automatically provide inline suggestions while you code.
+![Group 25](https://github.com/user-attachments/assets/27dc1b9c-17a9-4006-a8c9-8b8b7f026655)
 
 **Why It’s Helpful:**
 - Reduces time spent writing boilerplate code.
