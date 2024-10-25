@@ -73,7 +73,7 @@ GitHub Actions automates your software workflows directly within your repository
 
 **How to Set Up:**
 - Create a `.github/workflows` directory in your repository.
-![actions](https://github.com/user-attachments/assets/0c377e98-fadb-4cc1-b63e-5a32db191759)
+![Group 18](https://github.com/user-attachments/assets/203728bb-7613-4ac6-a060-c8fc28f92fa9)
 - Define workflows using YAML files, specifying events like commits or pull requests as triggers.
 
 **Use It For:**
@@ -87,6 +87,7 @@ GitHub Projects offers a project management tool to help you track tasks and org
 - Navigate to the **Projects** tab in your repository.
 ![projects](https://github.com/user-attachments/assets/78a89877-df24-4bf3-9f05-849ff8e30f61)
 - Create a new project board and define columns like **To Do**, **In Progress**, and **Done**.
+![Group 17](https://github.com/user-attachments/assets/d0c45274-e447-4795-a84f-a78ae870776b)
 - Assign tasks to each column and track their progress.
 
 **Why Use It:**
@@ -98,8 +99,9 @@ GitHub Discussions provides a forum-like space within your repository for team c
 
 **How to Enable:**
 - Go to the **Discussions** tab in your repository.
-![discussions](https://github.com/user-attachments/assets/80f229bb-725f-4209-962a-90bcd3554435)
+![Group 16 (2)](https://github.com/user-attachments/assets/1122e24b-f3da-47db-9fb1-d2aa78a4a4f4)
 - Enable Discussions and set up categories like **Q&A**, **Announcements**, or **Ideas**.
+![Group 16 (3)](https://github.com/user-attachments/assets/7d20daec-f8e0-4795-bcfe-89ec2fdc4460)
 ```
 https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team2/discussions
 ```
@@ -113,8 +115,9 @@ GitHub Issues is a tool for tracking bugs, feature requests, or tasks related to
 
 **How to Create Issues:**
 - Navigate to the **Issues** tab.
-![isssues](https://github.com/user-attachments/assets/6c29c698-a5b7-45c6-8571-4693422a0422)
+![Group 16](https://github.com/user-attachments/assets/0dd6c5a9-d747-4fb9-93c0-92629cf32a74)
 - Click on **New Issue** to create a task or report a bug.
+![Group 16 (1)](https://github.com/user-attachments/assets/276e4b60-bc9f-4570-9738-4dd17ab5c44a)
 - Use labels, milestones, and assignees to manage and track the issue’s progress.
 ```
 https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team2/issues
@@ -130,8 +133,9 @@ Pull Requests (PRs) enable teams to collaborate on code changes by facilitating 
 
 **How to Create a PR:**
 - Go to the **Pull Requests** tab in your repository.
-![pull request](https://github.com/user-attachments/assets/a798afd8-14c7-404a-ad3f-b7ded93a31e3)
+![Group 15](https://github.com/user-attachments/assets/7722da30-71e0-42cb-ad00-3c481d3cb390)
 - Select **New Pull Request** and choose the branch to merge changes from.
+![Group 15 (1)](https://github.com/user-attachments/assets/70a7daee-862f-4113-948c-6b7ecc820533)
 - Review and request feedback from peers before merging.
 ```
 https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team2/pulls
