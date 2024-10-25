@@ -26,7 +26,7 @@ GitHub Pages is a service that lets you host static websites directly from your 
 ## 2. Wiki
 The GitHub Wiki feature is useful for maintaining detailed project-related documentation, such as technical specifications, system architecture, or design prototypes.
 
-**How to Set Up:**
+**Steps for Setup:**
 - Go to the **Wiki** tab in your repository.
 ![Group 21](https://github.com/user-attachments/assets/e3086805-a98d-480e-a34e-98d26769bd17)
 - Create new pages and organize them with markdown formatting to document your project structure.
@@ -72,7 +72,7 @@ Copilot X is an advanced version of Copilot that offers even more contextual and
 ## 5. GitHub Actions
 GitHub Actions automates your software workflows directly within your repository. You can use it to build, test, and deploy code based on events like pushes or pull requests.
 
-**How to Set Up:**
+**Steps for Setup:**
 - Create a `.github/workflows` directory in your repository.
 ![Group 18](https://github.com/user-attachments/assets/203728bb-7613-4ac6-a060-c8fc28f92fa9)
 - Define workflows using YAML files, specifying events like commits or pull requests as triggers.
@@ -84,7 +84,7 @@ GitHub Actions automates your software workflows directly within your repository
 ## 6. GitHub Projects
 GitHub Projects offers a project management tool to help you track tasks and organize workflows. It uses a kanban board to manage Issues, Pull Requests, and milestones.
 
-**How to Set Up:**
+**Steps for Setup:**
 - Navigate to the **Projects** tab in your repository.
 ![Group 23](https://github.com/user-attachments/assets/b54d5056-5ce5-4cc2-9893-22b8479b21e8)
 - Create a new project board and define columns like **To Do**, **In Progress**, and **Done**.
@@ -98,7 +98,7 @@ GitHub Projects offers a project management tool to help you track tasks and org
 ## 7. Discussions
 GitHub Discussions provides a forum-like space within your repository for team collaboration, idea sharing, or community interaction. It allows for categorized, structured conversations outside of Issues or Pull Requests.
 
-**How to Enable:**
+**Steps for Setup:**
 - Go to the **Discussions** tab in your repository.
 ![Group 16 (2)](https://github.com/user-attachments/assets/1122e24b-f3da-47db-9fb1-d2aa78a4a4f4)
 - Enable Discussions and set up categories like **Q&A**, **Announcements**, or **Ideas**.
@@ -114,7 +114,7 @@ https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team2/discussions
 ## 8. Issues
 GitHub Issues is a tool for tracking bugs, feature requests, or tasks related to a project. It’s a key feature for project management and task prioritization.
 
-**How to Create Issues:**
+**Steps for Setup:**
 - Navigate to the **Issues** tab.
 ![Group 16](https://github.com/user-attachments/assets/0dd6c5a9-d747-4fb9-93c0-92629cf32a74)
 - Click on **New Issue** to create a task or report a bug.
@@ -132,7 +132,7 @@ https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team2/issues
 
 Pull Requests (PRs) enable teams to collaborate on code changes by facilitating peer review and code discussions. PRs provide a mechanism for developers to review and approve code before it gets merged into the main branch.
 
-**How to Create a PR:**
+**Steps for Setup:**
 - Go to the **Pull Requests** tab in your repository.
 ![Group 15](https://github.com/user-attachments/assets/7722da30-71e0-42cb-ad00-3c481d3cb390)
 - Select **New Pull Request** and choose the branch to merge changes from.
