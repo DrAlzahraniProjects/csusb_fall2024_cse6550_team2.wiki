@@ -46,9 +46,9 @@ Copilot Chat is an interactive AI-powered tool within Visual Studio Code that he
 
 **Steps to Activate:**
 - Install the **GitHub Copilot** extension in Visual Studio Code.
-![copilot 2 1](https://github.com/user-attachments/assets/3233ab36-aae6-4691-a375-294e372e35a8)
+![Group 24](https://github.com/user-attachments/assets/abf0854b-a154-4772-99bb-6c32751d85d4)
 - Enable **Copilot Chat** from the extension’s settings.
-![Group 18](https://github.com/user-attachments/assets/fad650f3-32e5-4292-b1fb-9dd721017257)
+![Group 19 (1)](https://github.com/user-attachments/assets/9e230cfb-5160-499c-9360-b633a53a7f51)
 - Use the chat window to ask coding-related questions, get suggestions, or/ debug your code.
 ![Group 20](https://github.com/user-attachments/assets/2b7a4685-1c0e-4c05-a533-dfaba87c1483)
 
@@ -86,7 +86,7 @@ GitHub Projects offers a project management tool to help you track tasks and org
 
 **How to Set Up:**
 - Navigate to the **Projects** tab in your repository.
-![projects](https://github.com/user-attachments/assets/78a89877-df24-4bf3-9f05-849ff8e30f61)
+![Group 23](https://github.com/user-attachments/assets/b54d5056-5ce5-4cc2-9893-22b8479b21e8)
 - Create a new project board and define columns like **To Do**, **In Progress**, and **Done**.
 ![Group 17](https://github.com/user-attachments/assets/d0c45274-e447-4795-a84f-a78ae870776b)
 - Assign tasks to each column and track their progress.
