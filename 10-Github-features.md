@@ -28,8 +28,9 @@ The GitHub Wiki feature is useful for maintaining detailed project-related docum
 
 **How to Set Up:**
 - Go to the **Wiki** tab in your repository.
-![Group 8 (1)](https://github.com/user-attachments/assets/6df6fd13-849c-45d0-8a49-5d8067eb7032)
+![Group 12](https://github.com/user-attachments/assets/b02aaeb5-1b8e-4d1b-bff4-bf330434eb93)
 - Create new pages and organize them with markdown formatting to document your project structure.
+![Group 12 (1)](https://github.com/user-attachments/assets/d0a50dca-7408-4e1d-83ad-2c946d18dd34)
 ```
 https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team2/wiki
 ```
@@ -45,8 +46,11 @@ Copilot Chat is an interactive AI-powered tool within Visual Studio Code that he
 
 **Steps to Activate:**
 - Install the **GitHub Copilot** extension in Visual Studio Code.
+![Group 13](https://github.com/user-attachments/assets/b00cf61c-f308-42c0-b361-80ed08f4211f)
 - Enable **Copilot Chat** from the extension’s settings.
-- Use the chat window to ask coding-related questions, get suggestions, or debug your code.
+![Group 14](https://github.com/user-attachments/assets/30dc9154-bacc-4f82-b59b-e84ab5027a4a)
+- Use the chat window to ask coding-related questions, get suggestions, or/ debug your code.
+![copilot](https://github.com/user-attachments/assets/3b3036c4-cbff-4b58-b003-ce5a0db82ea9)
 
 **Best For:**
 - Real-time assistance with code generation or debugging.
