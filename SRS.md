@@ -1,3 +1,7 @@
+Here’s the complete **SRS** document structured for a clean copy-paste into your Wiki. It includes detailed descriptions and follows the IEEE format with no bullet points, aligned as you requested.
+
+---
+
 # **Software Requirements Specification (SRS)**  
 for **CSE Academic Advisor Chatbot**
 
@@ -80,46 +84,44 @@ The system design and implementation face several constraints that must be adher
 4. **Database Integration**: The system must integrate with the university’s internal databases to provide real-time data access. Any downtime in the university’s databases could disrupt the chatbot's ability to deliver accurate responses.
 5. **Technological Limitations**: The project is bound by the tools and technologies included in the syllabus, as described in the following section.
 
----
+#### 2.6 Required Tools and Technologies
+The development of the **Academic Chatbot Advisor** necessitates a range of essential tools and technologies, each critical to achieving the project objectives. These tools, as outlined in the syllabus, support various stages of the project from development to deployment, security, and performance optimization.
 
-#### 2.6 Required Tools and Technologies  
-The development of the Academic Chatbot Advisor requires the use of several essential tools and technologies. Each of these is critical to the successful completion of the project, as outlined in the syllabus:
+**1. Visual Studio Code (IDE)**  
+Visual Studio Code is the integrated development environment (IDE) used for writing, testing, and debugging code. It provides support for various programming languages and integrates seamlessly with GitHub, facilitating collaborative development.
 
-1. **Visual Studio Code (IDE)**:  
-   Visual Studio Code is the primary integrated development environment (IDE) used for writing, testing, and debugging code. It supports multiple programming languages and integrates well with version control systems like GitHub.
+**2. Docker**  
+Docker is used to containerize the development environment, ensuring consistency across different systems. The Docker image for the project includes key files, such as `app.py`, `Dockerfile`, `README.md`, and `requirements.txt`. This setup enables the chatbot to run reliably in isolated environments, mitigating compatibility issues.
 
-2. **Docker**:  
-   Docker is used to containerize the development platform, ensuring consistent environments across different machines. The Docker image for the project includes essential files such as `app.py`, `Dockerfile`, `README.md`, and `requirements.txt`. These components allow the chatbot to run in an isolated environment, minimizing conflicts between dependencies.
+**3. Mamba**  
+Mamba, a package management tool, is used to create and manage the virtual environment, ensuring efficient installation of Python libraries and dependencies required by the chatbot, all while maintaining compatibility across the project’s software dependencies.
 
-3. **Mamba**:  
-   Mamba is utilized to create and manage the virtual environment for the project. It allows the installation of the required Python packages while maintaining compatibility between libraries. Mamba is essential for managing dependencies efficiently in a lightweight environment.
+**4. Jupyter**  
+Jupyter is employed for interactive development, making it especially useful for prototyping and testing. Its notebook environment allows developers to run code and document progress side-by-side, aiding in clarity for those contributing to the project’s early stages.
 
-4. **Jupyter**:  
-   Jupyter is used for interactive development and testing, especially in the initial stages of chatbot creation. It helps in providing a manual for creating a chatbot, which is valuable for developers and new learners. Jupyter notebooks offer the ability to write code and text (such as markdown) in a structured format, which aids in documenting the development process.
+**5. GitHub**  
+GitHub serves as the version control system and central repository for all project elements. Team members use it to store code, manage versions, and collaborate effectively through repositories dedicated to each team.
 
-5. **GitHub**:  
-   GitHub is the version control system where all project elements are stored. It allows for collaboration, version management, and tracking changes across different team members. Each team has a dedicated repository for managing their chatbot code, as well as other project-related documentation.
+**6. Python**  
+Python is the primary programming language used, chosen for its extensive library support in machine learning and NLP. It powers both backend and frontend development through libraries such as Flask and Streamlit.
 
-6. **Python**:  
-   Python is the primary programming language used for building the chatbot. It integrates easily with libraries such as Flask and Streamlit to create the backend and frontend of the chatbot. Python’s rich set of libraries for machine learning and NLP makes it ideal for this project.
+**7. Streamlit**  
+Streamlit is used to develop the chatbot’s web-based user interface. Its framework allows for rapid creation of interactive applications, making it ideal for building the chatbot’s front end and enhancing the user experience.
 
-7. **Streamlit**:  
-   Streamlit is used to build the user interface of the chatbot. It provides an easy-to-use framework for creating interactive web applications and supports integration with Python libraries. Streamlit allows the chatbot to be deployed as a web application accessible to students.
+**8. LangChain**  
+LangChain enables the chatbot’s language model processing, allowing the chatbot to comprehend and generate human-like responses through pre-trained language models.
 
-8. **LangChain**:  
-   LangChain is employed for the chatbot's language model processing. It enables the chatbot to understand and generate human-like text responses by leveraging pre-trained language models.
+**9. FAISS**  
+FAISS (Facebook AI Similarity Search) supports efficient similarity search, crucial for retrieval-augmented generation (RAG) architectures, ensuring that the chatbot delivers accurate responses quickly by indexing and searching large datasets.
 
-9. **FAISS**:  
-   FAISS (Facebook AI Similarity Search) is used for efficient similarity search in large datasets. It helps in implementing the retrieval-augmented generation (RAG) architecture for the chatbot, ensuring fast and accurate query results.
+**10. NeMo Curator and NeMo Guardrails**  
+NeMo Curator enriches the chatbot’s language processing, while NeMo Guardrails provides an additional safety layer by filtering inappropriate responses, ensuring ethical and controlled interactions.
 
-10. **NeMo Curator and NeMo Guardrails**:  
-    NeMo Curator is responsible for enhancing the chatbot's language processing capabilities, while NeMo Guardrails adds protective layers by preventing inappropriate responses and maintaining the chatbot's ethical boundaries.
+**11. Milvus**  
+Milvus is used as a vector database to manage and index large amounts of vector data generated by the chatbot, which enhances the speed and efficiency of query responses.
 
-11. **Milvus**:  
-    Milvus is used as a vector database for managing and indexing large amounts of data generated by the chatbot. It enables fast and efficient data retrieval, optimizing the chatbot’s search functionality.
-
-12. **Security Tools (DoS Protection, ZAP, and Burp Suite)**:  
-    The project includes several security measures, including Denial of Service (DoS) protection. If a user asks more than 10 questions per minute, the chatbot will display an error message and restrict further interactions for 3 minutes. Vulnerability testing is performed using **Burp Suite Community Edition** and **Zed Attack Proxy (ZAP)** to detect and fix any security issues. **Docker Scout** is also employed to scan the Docker image for vulnerabilities and provide a report.
+**12. Security Tools (DoS Protection, ZAP, and Burp Suite)**  
+The project incorporates several security measures, including Denial of Service (DoS) protection. When a user exceeds 10 questions per minute, the chatbot restricts further requests for a few minutes to preserve resources. Security tools like Burp Suite Community Edition and Zed Attack Proxy (ZAP) are used to detect and fix vulnerabilities. Docker Scout is also employed to scan the Docker image, identifying potential security issues and ensuring robust protection for student data.
 
 ---
 
@@ -141,51 +143,40 @@ All communication between the chatbot and the backend servers will occur over se
 ---
 
 ### **4. System Features**  
-The system includes several essential features that enable it to deliver accurate and personalized academic guidance. These features include **Query Processing**, **Feedback Mechanism**, and **Usage Statistics and Analytics**.
+The system includes several essential features that enable it to deliver accurate and personalized academic guidance. These features include Query Processing, Feedback Mechanism, and Usage Statistics and Analytics.
 
 #### 4.1 Query Processing  
 
 **Description and Priority**  
-The **Query Processing** feature is a crucial component of the chatbot, allowing students to submit academic inquiries through a chat interface. This feature employs Natural Language Processing (NLP) techniques to interpret the user's intent and context. Its high priority is due to its central role in facilitating effective communication between students and the system.
+The Query Processing feature is a crucial component of the chatbot, allowing students to submit academic inquiries through a chat interface. This feature employs Natural Language Processing (NLP) techniques to interpret the user's intent and context. Its high priority is due to its central role in facilitating effective communication between students and the system.
 
 **Stimulus/Response Sequences**  
-1. The student submits a question in the chat box.
-2. The chatbot processes the input using NLP algorithms.
-3. The system retrieves relevant information from the database.
-4. The chatbot provides an appropriate response in the chat window.
+The student submits a question in the chat box, the chatbot processes the input using NLP algorithms, the system retrieves relevant information from the database, and the chatbot provides an appropriate response in the chat window.
 
 **Functional Requirements**  
-- The system shall accept text input from users.
-- The system shall analyze queries and return responses within **2-3 seconds**.
-- The system shall support multiple simultaneous queries from different users.
+The system shall accept text input from users, analyze queries and return responses within two to three seconds, and support multiple simultaneous queries from different users.
 
-#### 4.2 Feedback Mechanism  
+#### 4.2 Feedback Mechanism
 
 **Description and Priority**  
-The **Feedback Mechanism** allows students to rate the chatbot's responses using a thumbs-up/thumbs-down feature. This mechanism is essential for maintaining the quality of interactions and driving continuous improvement based on user feedback.
+The Feedback Mechanism allows students to rate the chatbot's responses using a thumbs-up/thumbs-down feature. This mechanism is essential for maintaining the quality of interactions and driving continuous improvement based on user feedback.
 
 **Stimulus/Response Sequences**  
-1. After receiving a response, the student can select a thumbs-up or thumbs-down.
-2. The feedback is logged in the system for analysis and future enhancements.
+After receiving a response, the student can select a thumbs-up or thumbs-down. The feedback is logged in the system for analysis and future enhancements.
 
 **Functional Requirements**  
-- The system shall provide options for users to give feedback on chatbot responses.
-- The system shall store feedback for analysis and performance tracking.
-- The system shall utilize feedback to refine response accuracy and relevance.
+The system shall provide options for users to give feedback on chatbot responses, store feedback for analysis and performance tracking, and utilize feedback to refine response accuracy and relevance.
 
 #### 4.3 Usage Statistics and Analytics  
 
 **Description and Priority**  
-The **Usage Statistics and Analytics** feature is designed to track various performance metrics of the chatbot. It captures data on user interactions, query volumes, and response times, which are critical for assessing the chatbot's effectiveness and identifying areas for improvement.
+The Usage Statistics and Analytics feature is designed to track various performance metrics of the chatbot. It captures data on user interactions, query volumes, and response times, which are critical for assessing the chatbot's effectiveness and identifying areas for improvement.
 
 **Stimulus/Response Sequences**  
-1. The system records each user interaction in a log.
-2. The system aggregates this data for reporting and analysis.
+The system records each user interaction in a log and aggregates this data for reporting and analysis.
 
 **Functional Requirements**  
-- The system shall log user interactions, including timestamps and query types.
-- The system shall generate reports on user engagement and response times.
-- The system shall analyze usage patterns to inform future development.
+The system shall log user interactions, including timestamps and query types, generate reports on user engagement and response times, and analyze usage patterns to inform future development.
 
 ---
 
@@ -207,17 +198,17 @@ The system must maintain an availability rate of **99.9%**, particularly during 
 ---
 
 ## **Appendix A – Definitions and Acronyms**  
-- **AI**: Artificial Intelligence  
-- **API**: Application Programming Interface  
-- **FR**: Functional Requirement  
-- **NFR**: Non-functional Requirement  
-- **NLP**: Natural Language Processing  
-- **SRS**: Software Requirements Specification  
-- **FERPA**: Family Educational Rights and Privacy Act  
+AI: Artificial Intelligence  
+API: Application Programming Interface  
+FR: Functional Requirement  
+NFR: Non-functional Requirement  
+NLP: Natural Language Processing  
+SRS: Software Requirements Specification  
+FERPA: Family Educational Rights and Privacy Act  
 
 ---
 
 ## **Appendix B – References**  
-- CSUSB [Website](https://www.csusb.edu)  
-- IEEE SRS Standards [Link](https://ieeexplore.ieee.org/document/748830)  
-- Relevant Academic Literature and Articles on NLP and Chatbots
+CSUSB [Website](https://www.csusb.edu)  
+IEEE SRS Standards [Link](https://ieeexplore.ieee.org/document/748830)  
+Relevant Academic Literature and Articles on NLP and Chatbots
