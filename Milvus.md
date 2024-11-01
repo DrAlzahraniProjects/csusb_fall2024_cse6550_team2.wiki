@@ -9,11 +9,11 @@
 
 ## 2. Steps to Use Milvus Lite
  
-## 2.1 Setup Milvus Lite 
-## 2.2 Connect using PyMilvus
-## 2.3 Create Collection
-## 2.4 Create Index
-## 2.5 Insert Vectors into Collection
-## 2.6 Load Collection
-## 2.7 Search using Milvus Hybrid Search
+### 2.1 Setup Milvus Lite 
+### 2.2 Connect using PyMilvus
+### 2.3 Create Collection
+### 2.4 Create Index
+### 2.5 Insert Vectors into Collection
+### 2.6 Load Collection
+### 2.7 Search using Milvus Hybrid Search
 
