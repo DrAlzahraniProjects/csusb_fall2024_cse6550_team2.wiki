@@ -1,6 +1,6 @@
 ## Contents
 1. [Prerequisites](#Prerequisites)<br/>
-2. [Steps to Use Milvus Lite](#Steps to Use Milvus Lite)<br/>
+2. [Steps to Use Milvus Lite](#StepstoUseMilvusLite)<br/>
 3. Troubleshooting(#Troubleshooting)<br/>
 4. Related Resources(#Related Resources)
 
