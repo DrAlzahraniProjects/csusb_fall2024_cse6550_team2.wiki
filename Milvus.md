@@ -38,15 +38,11 @@
 
 ### 2.4 Create Index
 
-
-
-### 2.5 Insert Vectors into Collection
-
-
-
 <img width="646" alt="3 6" src="https://github.com/user-attachments/assets/8ec04af9-d842-4105-a57e-e37a687defc2">
 
 <img width="677" alt="3 7" src="https://github.com/user-attachments/assets/ef7ddf49-5f1d-41b4-b148-77aedbdf1b2d">
+
+### 2.5 Insert Vectors into Collection
 
 <img width="624" alt="3 8" src="https://github.com/user-attachments/assets/d1d35f25-a791-43b5-b9ee-0f4f195f534b">
 
