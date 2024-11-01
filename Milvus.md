@@ -7,7 +7,7 @@
 * Milvus Lite is the lightweight version of [Milvus](https://github.com/milvus-io/milvus), an open-source vector database that powers AI applications with vector embeddings and similarity search.
 * Ensure you have Python installed. You might need to set up a virtual environment for your project.
 
-## 2 Steps to Use Milvus Lite
+## 2. Steps to Use Milvus Lite
  
 ## 2.1 Setup Milvus Lite 
 ## 2.2 Connect using PyMilvus
