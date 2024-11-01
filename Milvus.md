@@ -66,10 +66,19 @@ The code snippet first creates a schema and collection named Academic_Webpages w
 
 
 ### 2.5 Insert Vectors into Collection
+<div align="justify">
+This code snippet inserts vectors into a Milvus collection by first initializing an empty list called entities. For each text in text_contents, it generates dense and sparse vectors using embedding functions and appends them to the entities list. Before inserting, it checks if the collection already contains data by evaluating collection.num_entities; if the collection is empty, it inserts the new entities. If the collection already has data, it skips the insertion and prints a message indicating no insertion was necessary.
+</div><br>
+
+**Screenshots**
 
 <img width="624" alt="3 8" src="https://github.com/user-attachments/assets/d1d35f25-a791-43b5-b9ee-0f4f195f534b">
 
 ### 2.6 Load Collection
+
+<div align="justify">
+The collection.load() function loads the specified collection into memory in Milvus, making it ready for efficient query execution. This step is essential for optimizing search performance, as it ensures that the data is readily accessible in memory for fast retrieval.
+</div><br>
 
 **collection.load()**
 
