@@ -9,11 +9,29 @@
 
 ## 2. Steps to Use Milvus Lite
  
+
+
 ### 2.1 Setup Milvus Lite 
+
+
+<img width="622" alt="1" src="https://github.com/user-attachments/assets/631c6c9c-62b4-442f-82f2-9abe692580db">
+
+
+
+
 ### 2.2 Connect using PyMilvus
+<img width="340" alt="2" src="https://github.com/user-attachments/assets/29ea042c-5655-410e-8372-0add6d49d16e">
 ### 2.3 Create Collection
+<img width="239" alt="3 1" src="https://github.com/user-attachments/assets/fa90b58a-9216-4f2f-9e20-9b806b195ef3">
+<img width="418" alt="3 2" src="https://github.com/user-attachments/assets/e00c2ae8-80f3-4f4d-905c-fc902f3fdc88">
 ### 2.4 Create Index
+<img width="451" alt="3 4" src="https://github.com/user-attachments/assets/f45b6407-1017-4eba-93a5-d7e1f765534f">
 ### 2.5 Insert Vectors into Collection
+<img width="694" alt="3 5" src="https://github.com/user-attachments/assets/feb8a723-62d7-4fbe-b963-650dbe00d4eb">
+<img width="646" alt="3 6" src="https://github.com/user-attachments/assets/8ec04af9-d842-4105-a57e-e37a687defc2">
+<img width="677" alt="3 7" src="https://github.com/user-attachments/assets/ef7ddf49-5f1d-41b4-b148-77aedbdf1b2d">
+<img width="624" alt="3 8" src="https://github.com/user-attachments/assets/d1d35f25-a791-43b5-b9ee-0f4f195f534b">
 ### 2.6 Load Collection
 ### 2.7 Search using Milvus Hybrid Search
+<img width="700" alt="3 9" src="https://github.com/user-attachments/assets/84d53bf2-c921-43f6-90c9-6ac880f18670">
 
