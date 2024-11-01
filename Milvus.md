@@ -89,10 +89,20 @@ collection.load()
 ```
 
 ### 2.7 Search using Milvus Hybrid Search
+<div align="justify">
+The retriever function defines a hybrid search using Milvus by combining dense and sparse embeddings for enhanced retrieval. It first preprocesses text_contents and initializes the dense and sparse embedding functions using Hugging Face and BM25 embeddings, respectively. After loading the Milvus collection, it configures search parameters for both dense (dense_vector) and sparse (sparse_vector) fields with the IP (Inner Product) metric type. The MilvusCollectionHybridSearchRetriever is instantiated with specified fields, embeddings, search parameters, and a weighted ranking scheme to combine the dense and sparse results, returning the configured hybrid retriever.
+</div><br>
+
+**Screenshot**
 
 <img width="700" alt="3 9" src="https://github.com/user-attachments/assets/84d53bf2-c921-43f6-90c9-6ac880f18670">
 
 ### 2.8 Close Connection
+<div align="justify">
+
+The code snippet demonstrates how to disconnect from a Milvus server using pymilvus. First, the connections module from pymilvus is imported, which manages connections to Milvus instances. The connections.disconnect("default") function call then disconnects the active connection labeled "default," effectively closing the session with the Milvus server to release resources and end communication safely.
+
+</div><br>
 
 ```
 from pymilvus import connections
