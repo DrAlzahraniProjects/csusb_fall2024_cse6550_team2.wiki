@@ -83,7 +83,7 @@ This code snippet inserts vectors into a Milvus collection by first initializing
 The collection.load() function loads the specified collection into memory in Milvus, making it ready for efficient query execution. This step is essential for optimizing search performance, as it ensures that the data is readily accessible in memory for fast retrieval.
 </div><br>
 
-**collection.load()**
+#### `collection.load()` Usage
 
 The collection.load() function is used to load a collection into memory for efficient querying in Milvus
 
