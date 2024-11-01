@@ -1,8 +1,8 @@
 ## Contents
-1. [Prerequisites](#MilvusClient)<br/>
-2. [Steps to Use Milvus Lite](#Implementation)<br/>
-3. Troubleshooting
-4. Related Resources
+1. [Prerequisites](#Prerequisites)<br/>
+2. [Steps to Use Milvus Lite](#Steps to Use Milvus Lite)<br/>
+3. Troubleshooting(#Troubleshooting)<br/>
+4. Related Resources(#Related Resources)
 
 ## 1. Prerequisites
 
