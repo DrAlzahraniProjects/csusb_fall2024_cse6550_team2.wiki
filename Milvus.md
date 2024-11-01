@@ -54,10 +54,16 @@ In this code, a collection named Academic_Webpages is either loaded if it alread
 <img width="694" alt="3 5" src="https://github.com/user-attachments/assets/feb8a723-62d7-4fbe-b963-650dbe00d4eb">
 
 ### 2.4 Create Index
+<div align="justify">
+The code snippet first creates a schema and collection named Academic_Webpages with a strong consistency level. It then defines and applies indexes for both dense and sparse vector fields, with dense_index configured as a FLAT index type and sparse_index as a SPARSE_INVERTED_INDEX, both using the IP (Inner Product) metric. After applying the indexes to their respective fields, a message confirms the index creation. Finally, the collection is flushed to persist the changes, ensuring all updates are saved.
+</div><br>
+
+**Screenshots**
 
 <img width="646" alt="3 6" src="https://github.com/user-attachments/assets/8ec04af9-d842-4105-a57e-e37a687defc2">
 
 <img width="677" alt="3 7" src="https://github.com/user-attachments/assets/ef7ddf49-5f1d-41b4-b148-77aedbdf1b2d">
+
 
 ### 2.5 Insert Vectors into Collection
 
