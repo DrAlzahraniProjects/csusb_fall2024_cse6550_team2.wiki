@@ -60,3 +60,14 @@ collection.load()
 
 <img width="700" alt="3 9" src="https://github.com/user-attachments/assets/84d53bf2-c921-43f6-90c9-6ac880f18670">
 
+### 2.8 Close Connection
+
+```
+from pymilvus import connections
+
+
+# Close the connection
+connections.disconnect("default")
+
+```
+
