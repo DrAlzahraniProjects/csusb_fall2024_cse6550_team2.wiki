@@ -25,10 +25,15 @@ This Dockerfile snippet shows the installation of Python libraries using Mamba a
 
 ### 2.2 Connect using PyMilvus
 
+In these images, the code is setting up a local Milvus Lite environment by creating a directory named milvus_lite and defining the MILVUS_URI to point to a local database file. The initialize_milvus function connects to Milvus using pymilvus's connections.connect method, with the URI specified by MILVUS_URI, enabling interaction with the vector database stored in this local file. This setup allows the user to run Milvus in a lightweight manner, suitable for development and testing, without needing a full server deployment.
+
+**Screenshots**
+
 <img width="340" alt="2" src="https://github.com/user-attachments/assets/29ea042c-5655-410e-8372-0add6d49d16e">
 
 
 <img width="418" alt="3 2" src="https://github.com/user-attachments/assets/e00c2ae8-80f3-4f4d-905c-fc902f3fdc88">
+
 
 ### 2.3 Create Collection
 
