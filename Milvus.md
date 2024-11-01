@@ -16,9 +16,11 @@
 
 ### 2.1 Setup Milvus Lite 
 
+This Dockerfile snippet shows the installation of Python libraries using Mamba and Pip. Specifically, it installs pymilvus, which is a Python SDK for connecting to and interacting with Milvus, a vector database often used for similarity searches. The installation line includes additional libraries, like langchain and streamlit, to support the user's application, which appears to use Milvus for vector storage and retrieval in a LangChain-based setup.
+
+**Screenshot**
 
 <img width="622" alt="1" src="https://github.com/user-attachments/assets/631c6c9c-62b4-442f-82f2-9abe692580db">
-
 
 
 ### 2.2 Connect using PyMilvus
