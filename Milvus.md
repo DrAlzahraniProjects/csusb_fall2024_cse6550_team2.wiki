@@ -17,7 +17,7 @@
 ### 2.1 Setup Milvus Lite 
 <div align="justify">
 This Dockerfile snippet shows the installation of Python libraries using Mamba and Pip. Specifically, it installs pymilvus, which is a Python SDK for connecting to and interacting with Milvus, a vector database often used for similarity searches. The installation line includes additional libraries, like langchain and streamlit, to support the user's application, which appears to use Milvus for vector storage and retrieval in a LangChain-based setup.
-</div>
+</div><br>
 
 
 **Screenshot**
@@ -28,7 +28,7 @@ This Dockerfile snippet shows the installation of Python libraries using Mamba a
 ### 2.2 Connect using PyMilvus
 <div align="justify">
 In these images, the code is setting up a local Milvus Lite environment by creating a directory named milvus_lite and defining the MILVUS_URI to point to a local database file. The initialize_milvus function connects to Milvus using pymilvus's connections.connect method, with the URI specified by MILVUS_URI, enabling interaction with the vector database stored in this local file. This setup allows the user to run Milvus in a lightweight manner, suitable for development and testing, without needing a full server deployment.
-</div>
+</div><br>
 
 
 **Screenshots**
@@ -40,6 +40,12 @@ In these images, the code is setting up a local Milvus Lite environment by creat
 
 
 ### 2.3 Create Collection
+
+<div align="justify">
+In this code, a collection named Academic_Webpages is either loaded if it already exists or created if it does not. The schema for this collection is defined with several fields, including a primary key (doc_id), dense and sparse vectors, and a text field. The CollectionSchema specifies each field's data type, length, and other properties, ensuring appropriate structure for storing academic webpage data. After setting up the schema, a new collection instance is created with a strong consistency level, and a confirmation message is printed.
+</div><br>
+
+**Screenshots**
 
 <img width="239" alt="3 1" src="https://github.com/user-attachments/assets/fa90b58a-9216-4f2f-9e20-9b806b195ef3">
 
