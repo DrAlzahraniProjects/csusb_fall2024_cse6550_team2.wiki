@@ -9,10 +9,10 @@
 
 ## 2. Steps to Use Milvus Lite
  
-**Start Milvus Lite**: Launch the Milvus Database and connect to it using Python.
-**Create Collection**: Define a schema for your wiki articles and create a collection.
-**Insert Search and Query Data**: Add documents to the collection and retrieve them based on criteria.
-**Close Connection**: Once finished, close the connection.
+* **Start Milvus Lite**: Launch the Milvus Database and connect to it using Python.
+* **Create Collection**: Define a schema for your wiki articles and create a collection.
+* **Insert Search and Query Data**: Add documents to the collection and retrieve them based on criteria.
+* **Close Connection**: Once finished, close the connection.
 
 ### 2.1 Setup Milvus Lite 
 
