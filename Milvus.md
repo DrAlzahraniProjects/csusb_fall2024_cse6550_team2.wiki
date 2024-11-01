@@ -25,20 +25,24 @@
 
 <img width="340" alt="2" src="https://github.com/user-attachments/assets/29ea042c-5655-410e-8372-0add6d49d16e">
 
-<img width="239" alt="3 1" src="https://github.com/user-attachments/assets/fa90b58a-9216-4f2f-9e20-9b806b195ef3">
-
-### 2.3 Create Collection
-
 
 <img width="418" alt="3 2" src="https://github.com/user-attachments/assets/e00c2ae8-80f3-4f4d-905c-fc902f3fdc88">
 
-### 2.4 Create Index
+### 2.3 Create Collection
+
+<img width="239" alt="3 1" src="https://github.com/user-attachments/assets/fa90b58a-9216-4f2f-9e20-9b806b195ef3">
 
 <img width="451" alt="3 4" src="https://github.com/user-attachments/assets/f45b6407-1017-4eba-93a5-d7e1f765534f">
 
+<img width="694" alt="3 5" src="https://github.com/user-attachments/assets/feb8a723-62d7-4fbe-b963-650dbe00d4eb">
+
+### 2.4 Create Index
+
+
+
 ### 2.5 Insert Vectors into Collection
 
-<img width="694" alt="3 5" src="https://github.com/user-attachments/assets/feb8a723-62d7-4fbe-b963-650dbe00d4eb">
+
 
 <img width="646" alt="3 6" src="https://github.com/user-attachments/assets/8ec04af9-d842-4105-a57e-e37a687defc2">
 
