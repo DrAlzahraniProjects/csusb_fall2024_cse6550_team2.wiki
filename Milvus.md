@@ -124,6 +124,8 @@ connections.disconnect("default")
 
 ![error](https://github.com/user-attachments/assets/f2653cc6-18a1-451a-8224-81910a51934a)
 
+Above error shows when there is a mismatch of vector types while inserting documents in the collection.
+
 * Embedding Errors: “If embeddings are not generated properly for inputs like ‘Hi,’ consider validating the query input or using a fallback response.”
 
 ### 4. Related Resources
