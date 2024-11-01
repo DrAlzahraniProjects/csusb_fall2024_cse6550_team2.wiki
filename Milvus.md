@@ -1,6 +1,8 @@
 ## Contents
 1. [Prerequisites](#MilvusClient)<br/>
 2. [Steps to Use Milvus Lite](#Implementation)<br/>
+3. Troubleshooting
+4. Related Resources
 
 ## 1. Prerequisites
 
@@ -115,4 +117,12 @@ from pymilvus import connections
 connections.disconnect("default")
 
 ```
+### 3. Troubleshooting
 
+* If you encounter ConnectionError, ensure your URI is correct and Milvus Lite is running
+* Vector Type Mismatch Error: “If you encounter an error like vector type must be the same, ensure that the vector type of your query matches the collection schema (e.g., both should be VECTOR_FLOAT or VECTOR_SPARSE_FLOAT).”
+* Embedding Errors: “If embeddings are not generated properly for inputs like ‘Hi,’ consider validating the query input or using a fallback response.”
+
+### 4. Related Resources
+* **MilvusLite**: https://milvus.io/docs/milvus_lite.md
+* **PyMilvus**: https://github.com/milvus-io/pymilvus
