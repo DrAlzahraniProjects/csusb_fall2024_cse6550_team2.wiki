@@ -121,6 +121,9 @@ connections.disconnect("default")
 
 * If you encounter ConnectionError, ensure your URI is correct and Milvus Lite is running
 * Vector Type Mismatch Error: “If you encounter an error like vector type must be the same, ensure that the vector type of your query matches the collection schema (e.g., both should be VECTOR_FLOAT or VECTOR_SPARSE_FLOAT).”
+
+![error](https://github.com/user-attachments/assets/f2653cc6-18a1-451a-8224-81910a51934a)
+
 * Embedding Errors: “If embeddings are not generated properly for inputs like ‘Hi,’ consider validating the query input or using a fallback response.”
 
 ### 4. Related Resources
