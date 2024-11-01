@@ -2,7 +2,7 @@
 1. [Prerequisites](#Prerequisites)<br/>
 2. [Steps to Use Milvus Lite](#StepstoUseMilvusLite)<br/>
 3. [Troubleshooting](#Troubleshooting)<br/>
-4. [Related Resources](#Related Resources)
+4. [Related Resources](#RelatedResources)
 
 ## 1. Prerequisites
 
