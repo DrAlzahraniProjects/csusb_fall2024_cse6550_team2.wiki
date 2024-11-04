@@ -34,7 +34,9 @@ Course: **CSE 6550: Software Engineering Concepts - Fall 2024**
   - 3.1 User Interfaces  
   - 3.2 Software Interfaces  
   - 3.3 Hardware Interfaces  
-  - 3.4 Communications Interfaces  
+  - 3.4 Communications Interfaces
+  - 3.5 Low Fidelity Diagram
+  - 3.6 Architecture Diagram
 - [4. System Features](#4-system-features)  
   - 4.1 Query Processing  
   - 4.2 Feedback Mechanism   
@@ -139,6 +141,14 @@ The system must operate on university-managed or cloud-based servers capable of 
 
 #### 3.4 Communications Interfaces  
 All communication between the chatbot and the backend servers will occur over secure **HTTP/HTTPS** protocols. The system will rely on **SSL encryption** to protect sensitive academic data in transit. Additionally, the chatbot must optimize request-response cycles to deliver timely responses to users. The efficient management of API calls between the chatbot and databases will be critical for maintaining real-time data accuracy.
+
+#### 3.5 Low Fidelity Diagram
+[Figma link](https://www.figma.com/proto/Edr2ZgMoHUkmgtcIxwpWo2/SRS-low-fidelity-wireframe?node-id=0-1&node-type=canvas&t=HJobOZqxwz4bz3bt-0&scaling=scale-down&content-scaling=fixed&page-id=0%3A1)
+
+![image](https://github.com/user-attachments/assets/6a5d6cd1-b19a-407e-84d7-f599c2c28667)
+
+#### 3.6 Architecture Diagram
+<img width="751" alt="image" src="https://github.com/user-attachments/assets/ea9930fe-f950-4370-abc1-78bafe674d44">
 
 ---
 
