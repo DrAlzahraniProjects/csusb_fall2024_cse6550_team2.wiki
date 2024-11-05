@@ -2,7 +2,7 @@
 [Answerable questions](#answerable-questions)<br/>
 [Unanswerable questions](#unanswerable-questions)<br/>
 
-## Unanswerable questions
+## Answerable questions:
 1. What programs are offered by the School of Computer Science and Engineering?
 1. Who is the current director of the School of Computer Science and Engineering?
 1. What is the accreditation status of the Bachelor of Science in Computer Science program?
