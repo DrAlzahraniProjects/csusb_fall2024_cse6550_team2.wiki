@@ -1,7 +1,3 @@
-Here’s the complete **SRS** document structured for a clean copy-paste into your Wiki. It includes detailed descriptions and follows the IEEE format with no bullet points, aligned as you requested.
-
----
-
 # **Software Requirements Specification (SRS)**  
 for **CSE Academic Advisor Chatbot**
 
