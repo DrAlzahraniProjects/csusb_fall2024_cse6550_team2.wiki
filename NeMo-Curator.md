@@ -86,7 +86,7 @@ model:
 
 The official NeMo GitHub repository contains code examples and additional configuration tips that can be helpful for setting up NeMo Curator in a project.
 
-#### https://github.com/NVIDIA/NeMo
+#### NeMo GitHub repository:- https://github.com/NVIDIA/NeMo
 ---
 
 ## **3. Implementation**
