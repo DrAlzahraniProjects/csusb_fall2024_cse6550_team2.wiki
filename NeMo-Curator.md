@@ -188,6 +188,17 @@ CMD ["sh", "-c", "streamlit run app.py --server.port=5002 --server.address=0.0.0
 <img width="884" alt="Screenshot 2024-10-13 at 11 12 26 PM" src="https://github.com/user-attachments/assets/d6933ba2-e78f-437d-ab16-dab41116f940">
 
 
+### **Step 4: Running the Application in Streamlit**
+
+Run the Streamlit interface, exposing it on the specified port and URL path, it allows you to interact with NeMo Curator's ASR capabilities through a web UI.
+
+```bash
+docker run --rm -p 5002:5002 nemo_curator_image sh -c "streamlit run app.py --server.port=5002 --server.address=0.0.0.0 --server.baseUrlPath=/team2"
+```
+This command runs app.py on Streamlit, exposing it on port 5002 for browser access. Use the --server.baseUrlPath=/team2 to specify a custom base URL path.
+
+#### Open a browser and navigate to http://localhost:5002/team2 to interact with the ASR functionality in a user-friendly interface.
+
 ---
 
 ## **5. Troubleshooting**
