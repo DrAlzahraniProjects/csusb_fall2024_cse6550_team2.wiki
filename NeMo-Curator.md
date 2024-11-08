@@ -159,7 +159,7 @@ print(transcription)
 
 ### **Step-1: ASR Inference Example**
 
-After setting up NeMo Curator, you can transcribe audio files with the following Python code:
+After configuring NeMo Curator, you can run Automatic Speech Recognition (ASR) to transcribe audio files. This example demonstrates how to use Python to perform ASR on a sample audio file stored within the Docker container.
 
 ```bash
 audio_file = '/data/audio_files/sample.wav'
@@ -169,14 +169,15 @@ print(f"Transcription: {transcription[0]}")
 ```
 ### **Step-2: Expose Ports**
 
-Expose necessary ports:
+Expose necessary ports: 
+The EXPOSE command in the Dockerfile specifies the port on which the container will listen. It’s a way of informing Docker about the network ports in use, and while EXPOSE doesn’t automatically map the ports, it is a critical setup for container networking.
 
 ```dockerfile
 EXPOSE 5002
 ```
 <img width="482" alt="Screenshot 2024-10-13 at 11 11 31 PM" src="https://github.com/user-attachments/assets/bfb7afb2-9173-4198-aeb1-74386a8056aa">
 
-
+After building the Docker image, you’ll run the container and map the host’s port to the container’s port with the -p option in the docker run command.
 
 ### **Step-3: Running the Application**
 
