@@ -5,7 +5,7 @@
 4. [Usage](#Usage)<br/>
 5. [Troubleshooting](#Troubleshooting)<br/>
 
-## 1. Installation
+## 1.Installation
 * LangChain can be installed on Windows, macOS, and Linux. Below are detailed instructions for each operating system.
 
 Prerequisites
