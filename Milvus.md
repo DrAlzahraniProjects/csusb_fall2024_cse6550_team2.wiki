@@ -110,9 +110,18 @@
 
 
 ### 2.5 Insert Vectors into Collection
-<div align="justify">
-This code snippet inserts vectors into a Milvus collection by first initializing an empty list called entities. For each text in text_contents, it generates dense and sparse vectors using embedding functions and appends them to the entities list. Before inserting, it checks if the collection already contains data by evaluating collection.num_entities; if the collection is empty, it inserts the new entities. If the collection already has data, it skips the insertion and prints a message indicating no insertion was necessary.
-</div><br>
+* **Initializing Entities List**:
+  - Starts with an empty list called `entities` to store vector data.
+
+* **Generating Vectors**:
+  - For each item in `text_contents`, **dense** and **sparse vectors** are generated using embedding functions.
+  - These vectors are **appended** to the `entities` list.
+
+* **Checking for Existing Data**:
+  - Evaluates `collection.num_entities` to determine if the collection already contains data.
+  - If the collection is **empty**, the new entities are **inserted**.
+  - If data already exists, insertion is **skipped** and a message is printed to indicate no insertion was necessary.
+
 
 **Screenshots**
 
@@ -120,9 +129,13 @@ This code snippet inserts vectors into a Milvus collection by first initializing
 
 ### 2.6 Load Collection
 
-<div align="justify">
-The collection.load() function loads the specified collection into memory in Milvus, making it ready for efficient query execution. This step is essential for optimizing search performance, as it ensures that the data is readily accessible in memory for fast retrieval.
-</div><br>
+* **Loading the Collection into Memory**:
+  - The `collection.load()` function **loads the specified collection** into memory in Milvus.
+  
+* **Purpose**:
+  - This step is essential for **optimizing search performance**.
+  - Ensures data is **readily accessible in memory** for fast and efficient query execution.
+
 
 #### `collection.load()` Usage
 
@@ -133,20 +146,39 @@ collection.load()
 ```
 
 ### 2.7 Search using Milvus Hybrid Search
-<div align="justify">
-The retriever function defines a hybrid search using Milvus by combining dense and sparse embeddings for enhanced retrieval. It first preprocesses text_contents and initializes the dense and sparse embedding functions using Hugging Face and BM25 embeddings, respectively. After loading the Milvus collection, it configures search parameters for both dense (dense_vector) and sparse (sparse_vector) fields with the IP (Inner Product) metric type. The MilvusCollectionHybridSearchRetriever is instantiated with specified fields, embeddings, search parameters, and a weighted ranking scheme to combine the dense and sparse results, returning the configured hybrid retriever.
-</div><br>
+* **Hybrid Search Definition**:
+  - The `retriever` function performs a **hybrid search** using Milvus, combining **dense** and **sparse embeddings** for improved retrieval accuracy.
+
+* **Preprocessing and Initialization**:
+  - **Preprocesses** `text_contents` and initializes embedding functions:
+    - **Dense Embeddings**: Generated with **Hugging Face** models.
+    - **Sparse Embeddings**: Generated with **BM25** embeddings.
+
+* **Configuring Search Parameters**:
+  - After loading the Milvus collection, configures search parameters:
+    - **Dense Vector Field**: `dense_vector` with **IP (Inner Product) metric**.
+    - **Sparse Vector Field**: `sparse_vector` with **IP (Inner Product) metric**.
+
+* **Instantiating the Hybrid Retriever**:
+  - The `MilvusCollectionHybridSearchRetriever` is instantiated with:
+    - Specified fields, embeddings, search parameters, and a **weighted ranking scheme**.
+  - Combines dense and sparse results to return the **configured hybrid retriever**.
+
 
 **Screenshot**
 
 <img width="700" alt="3 9" src="https://github.com/user-attachments/assets/84d53bf2-c921-43f6-90c9-6ac880f18670">
 
 ### 2.8 Close Connection
-<div align="justify">
+* **Disconnecting from Milvus Server**:
+  - This code snippet demonstrates how to **disconnect** from a Milvus server using `pymilvus`.
 
-The code snippet demonstrates how to disconnect from a Milvus server using pymilvus. First, the connections module from pymilvus is imported, which manages connections to Milvus instances. The connections.disconnect("default") function call then disconnects the active connection labeled "default," effectively closing the session with the Milvus server to release resources and end communication safely.
+* **Importing the Connections Module**:
+  - Imports the `connections` module from `pymilvus`, which manages connections to Milvus instances.
 
-</div><br>
+* **Disconnecting the Active Connection**:
+  - Uses `connections.disconnect("default")` to disconnect the active connection labeled **"default"**.
+  - This safely **closes the session** with the Milvus server, releasing resources and ending communication.
 
 ```
 from pymilvus import connections
@@ -158,14 +190,23 @@ connections.disconnect("default")
 ```
 ### 3. Troubleshooting
 
-* If you encounter ConnectionError, ensure your URI is correct and Milvus Lite is running
-* Vector Type Mismatch Error: “If you encounter an error like vector type must be the same, ensure that the vector type of your query matches the collection schema (e.g., both should be VECTOR_FLOAT or VECTOR_SPARSE_FLOAT).”
+* **Connection Error**:
+  - If you encounter a `ConnectionError`, ensure that:
+    - The **URI** is correct.
+    - **Milvus Lite** is running.
 
-![error](https://github.com/user-attachments/assets/f2653cc6-18a1-451a-8224-81910a51934a)
+* **Vector Type Mismatch Error**:
+  - This error occurs when vector types differ between the query and the collection schema.
+  - Solution: Ensure that the vector type in your query matches the collection schema (e.g., both should be `VECTOR_FLOAT` or `VECTOR_SPARSE_FLOAT`).
 
-Above error shows when there is a mismatch of vector types while inserting documents in the collection.
+  ![error](https://github.com/user-attachments/assets/f2653cc6-18a1-451a-8224-81910a51934a)
+  *The above error shows when there is a mismatch of vector types while inserting documents into the collection.*
 
-* Embedding Errors: “If embeddings are not generated properly for inputs like ‘Hi,’ consider validating the query input or using a fallback response.”
+* **Embedding Errors**:
+  - If embeddings are not generated correctly for inputs like "Hi," consider:
+    - **Validating** the query input.
+    - Using a **fallback response** for unsupported inputs.
+
 
 ### 4. Related Resources
 * **MilvusLite**: https://milvus.io/docs/milvus_lite.md
