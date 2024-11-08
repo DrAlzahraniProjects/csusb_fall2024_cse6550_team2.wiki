@@ -4,6 +4,8 @@
 3. [Troubleshooting](#Troubleshooting)<br/>
 4. [Related Resources](#RelatedResources)
 
+> **Note**: This documentation accurately describes the Milvus Lite setup, collection management, and troubleshooting steps. Descriptions of vector types, embeddings, and connection handling are correct. Periodically verify that code snippets and links, such as [Milvus Lite Documentation](https://milvus.io/docs/milvus_lite.md), correspond to the latest Milvus versions and documentation specifics, as these may be updated.
+
 ## 1. Prerequisites
 
 * **Purpose of Milvus Lite**: Milvus Lite is integrated into our academic chatbot to enable fast similarity search on user queries, such as finding relevant articles or resources based on vector embeddings. This ensures users receive accurate responses from a large collection of educational data with minimal latency.
@@ -219,5 +221,5 @@ connections.disconnect("default")
 * **[Milvus Lite Documentation](https://milvus.io/docs/milvus_lite.md)**: Milvus Lite Guide
 * **[PyMilvus Repository](https://github.com/milvus-io/pymilvus)**: PyMilvus on GitHub
 
-> **Note**: This documentation accurately describes the Milvus Lite setup, collection management, and troubleshooting steps. Descriptions of vector types, embeddings, and connection handling are correct. Periodically verify that code snippets and links, such as [Milvus Lite Documentation](https://milvus.io/docs/milvus_lite.md), correspond to the latest Milvus versions and documentation specifics, as these may be updated.
+
 
