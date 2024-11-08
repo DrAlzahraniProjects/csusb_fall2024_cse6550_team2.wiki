@@ -37,9 +37,19 @@
 </details>
 
 ### 2.2 Connect using PyMilvus
-<div align="justify">
-In these images, the code is setting up a local Milvus Lite environment by creating a directory named milvus_lite and defining the MILVUS_URI to point to a local database file. The initialize_milvus function connects to Milvus using pymilvus's connections.connect method, with the URI specified by MILVUS_URI, enabling interaction with the vector database stored in this local file. This setup allows the user to run Milvus in a lightweight manner, suitable for development and testing, without needing a full server deployment.
-</div><br>
+* **Setting up Milvus Lite Environment**:
+  - Creates a directory named `milvus_lite` to store local database files.
+  
+* **Defining the Connection**:
+  - Sets the `MILVUS_URI` to point to a local database file, enabling local storage for Milvus.
+
+* **Connecting to Milvus**:
+  - Uses the `initialize_milvus` function, which connects to Milvus with the `pymilvus` `connections.connect` method.
+  - Connects via the specified `MILVUS_URI` to interact with the vector database stored in this local file.
+
+* **Purpose of This Setup**:
+  - Provides a **lightweight Milvus environment**, ideal for development and testing.
+  - Allows users to work with Milvus without needing a full server deployment.
 
 
 **Screenshots**
