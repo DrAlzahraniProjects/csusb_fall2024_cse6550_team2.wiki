@@ -135,12 +135,13 @@ CURATOR_CONFIG: /app/curator_config.yaml
 
 ### **Step 1: Running NeMo Curator**
 
-To run NeMo Curator, load the ASR model based on the configuration file inside the container:
+To run NeMo Curator, load the ASR model based on the configuration file inside the container. Copy the below command and run it in the development environment.
 
 ```bash
 python -m nemo.collections.asr.models.automatic_speech_recognition --config-file /app/curator_config.yaml
 
 ```
+
 
 ### **Step 2: Integrating NeMo Curator**
 
