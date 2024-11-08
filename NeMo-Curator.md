@@ -70,6 +70,21 @@ ENV CURATOR_CONFIG=/app/curator_config.yaml
 ```
 <img width="569" alt="Screenshot 2024-10-13 at 11 06 22 PM" src="https://github.com/user-attachments/assets/26585ded-a76e-466b-ab3d-f101c6bd7cb5">
 
+
+After building the Docker container, you can check if these environment variables are set correctly by running:
+
+```bash
+docker run --rm nemo_curator_image env | grep "NEMO_DATA_PATH\|CURATOR_CONFIG"
+```
+
+We get this as output:
+
+```bash
+NEMO_DATA_PATH=/data
+CURATOR_CONFIG=/app/curator_config.yaml
+```
+
+
 ### **Step 2: NeMo Curator Configuration**
 
 Create the configuration file for NeMo Curator (```curator_config.yaml```) and ensure it’s copied into the Docker container. Example configuration:
@@ -100,6 +115,12 @@ You can check if the paths and environment variables are correctly set by runnin
 ```docker
 docker run --rm -v $(pwd)/data:/data nemo_curator_image \
     python -c "import os; print(f'NEMO_DATA_PATH: {os.getenv("NEMO_DATA_PATH")}'); print(f'CURATOR_CONFIG: {os.getenv("CURATOR_CONFIG")})"
+```
+
+After this commands, we will et the following output
+```bash
+NEMO_DATA_PATH: /data
+CURATOR_CONFIG: /app/curator_config.yaml
 ```
 ---
 
