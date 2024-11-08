@@ -5,14 +5,14 @@
 4. [Usage](#Usage)<br/>
 5. [Troubleshooting](#Troubleshooting)<br/>
 
-## 1. Installation
+## 1.Installation
 Install FAISS via pip to use it in your Python project. Run the following command in your terminal:
 ##
        pip install faiss-cpu
 
 ![WhatsApp Image 2024-10-11 at 01 19 19_3cad3fb4](https://github.com/user-attachments/assets/d39389fe-eabf-45ba-9d50-cec560085d86)
 
-## 2. Configuration
+## 2.Configuration
 FAISS is highly configurable. Depending on the use case, different types of indexes and configurations can be chosen.
 
 Index Types
@@ -35,7 +35,7 @@ Define a directory where FAISS indexes will be saved:
        index_path = os.path.join(directory_path, "faissindex.index")
        print("completed.")
 
-## 3. Implementation
+## 3.Implementation
 Add and implement data 
 Before utilizing FAISS, you must first create an index and populate it with data. The following example demonstrates how to create a FAISS index using randomly generated data:
 ##
@@ -98,7 +98,7 @@ You can save the FAISS index you created to a file and later retrieve it when ne
      print(f"FAISS cosine similarity index loaded from {index_path}.")
 ![WhatsApp Image 2024-10-11 at 01 43 56_ccf4655f](https://github.com/user-attachments/assets/2e27738a-2a1b-4bf0-bc12-0b806c06d9b4)
 
-## 4. Usage
+## 4.Usage
 ### **Similarity Search**
 The theme of the code is similarity search using FAISS. It demonstrates how to create an index for efficient retrieval of similar vectors based on cosine similarity (calculated through inner products) and showcases the steps to normalize the data, add it to the index, and perform a search for the most similar vectors to a given query.
 ##
@@ -132,7 +132,7 @@ The theme of the code is similarity search using FAISS. It demonstrates how to c
 
 ![WhatsApp Image 2024-10-11 at 01 44 18_bfb146b7](https://github.com/user-attachments/assets/d1797cd0-465c-46d8-9334-10af8bebb674)
 
-## 5. Troubleshooting
+## 5.Troubleshooting
 * Directory Not Found
 If you encounter errors like "No such file or directory," ensure the directory for the index path exists before saving:
 ##
