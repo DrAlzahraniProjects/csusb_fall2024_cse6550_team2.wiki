@@ -20,9 +20,15 @@
 * **Insert Search and Query Data**: Add documents to the collection and retrieve them based on criteria.
 * **Close Connection**: Once finished, close the connection.
 
-### 2.1 Setup Milvus Lite 
+### 2.1 Setup Milvus Lite
 
-<details> <summary><strong>Using Docker to Install Packages</strong></summary> <div align="justify"> This Dockerfile snippet installs essential Python libraries using Mamba and Pip. It includes pymilvus for connecting to Milvus, langchain for managing workflows, and Streamlit for UI support. </div>
+<details> 
+  <summary><strong>Using Docker to Install Packages</strong></summary>
+  <div align="justify">
+    This Dockerfile snippet installs essential Python libraries using Mamba and Pip. It includes `pymilvus` for connecting to Milvus, `langchain` for managing workflows, and `streamlit` for UI support.
+  </div>
+</details>
+
   
   **Screenshot**
   
