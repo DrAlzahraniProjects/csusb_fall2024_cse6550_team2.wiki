@@ -61,7 +61,7 @@ RUN pip install nemo-curator==0.3.0
 
 ### **Step-1: Set Environment Variables**
 
-Set up environment variables to manage data paths and configuration files.
+Environment variables are crucial for specifying paths to data, configuration files, and other project-specific settings. In this step, we will set up the environment variables for NeMo Curator inside the Docker container.
 
 ```bash
 ENV NEMO_DATA_PATH=/data
@@ -87,6 +87,20 @@ model:
 The official NeMo GitHub repository contains code examples and additional configuration tips that can be helpful for setting up NeMo Curator in a project.
 
 #### NeMo GitHub repository:- https://github.com/NVIDIA/NeMo
+
+
+### **Step 4: Verify The Configuration**
+
+Once the environment variables are set and the configuration file is copied into the container, it is important to verify that everything is configured correctly.
+
+#### Verifying Paths and Configurations
+
+You can check if the paths and environment variables are correctly set by running the following command inside the container:
+
+```docker
+docker run --rm -v $(pwd)/data:/data nemo_curator_image \
+    python -c "import os; print(f'NEMO_DATA_PATH: {os.getenv("NEMO_DATA_PATH")}'); print(f'CURATOR_CONFIG: {os.getenv("CURATOR_CONFIG")})"
+```
 ---
 
 ## **3. Implementation**
