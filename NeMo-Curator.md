@@ -176,14 +176,16 @@ audio_file = '/data/audio_files/sample.wav'
 * Call the transcribe() method on the ASR model (asr_model), passing in the file path. The transcribe method processes the audio file, converting spoken words into text, making it suitable for speech-to-text applications. The parameter paths2audio_files accepts a list, allowing for batch processing of multiple audio files.
 
 ```bash
+transcription = asr_model.transcribe(paths2audio_files=[audio_file])
+```
 * After transcribing, transcription will store the results as a list of text strings. Here, transcription[0] contains the transcription of the first file in paths2audio_files. Print the transcription to verify successful ASR processing.
 
 ```bash
 audio_file = '/data/audio_files/sample.wav'
 transcription = asr_model.transcribe(paths2audio_files=[audio_file])
 print(f"Transcription: {transcription[0]}")
-
 ```
+This process is beneficial for applications that require real-time or batch speech-to-text conversion, and it demonstrates how NeMo Curator's ASR capabilities can be utilized within the Dockerized setup.
 ### **Step-2: Expose Ports**
 
 Expose necessary ports: 
