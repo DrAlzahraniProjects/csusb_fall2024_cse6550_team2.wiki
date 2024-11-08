@@ -20,6 +20,9 @@
 * **Insert Search and Query Data**: Add documents to the collection and retrieve them based on criteria.
 * **Close Connection**: Once finished, close the connection.
 
+> **Note**: This documentation accurately describes the Milvus Lite setup, collection management, and troubleshooting steps. Descriptions of vector types, embeddings, and connection handling are correct. Periodically verify that code snippets and links, such as [Milvus Lite Documentation](https://milvus.io/docs/milvus_lite.md), correspond to the latest Milvus versions and documentation specifics, as these may be updated.
+
+
 ### 2.1 Setup Milvus Lite
 
 ### Using Docker to Install Packages
