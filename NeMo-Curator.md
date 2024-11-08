@@ -13,26 +13,31 @@ NeMo Curator is a module in NVIDIA's NeMo framework, designed to manage and depl
 
 ### **Step-1: Base Image**
 
-We start with the Python 3.9 slim image as the base for efficiency in both size and performance.
+Start with the Python 3.9 slim image as the base for efficiency in both size and performance. You can try versions like Python 3.10 or Python 3.11, all are same. Here we used Python 3.9 slim.
 
 ```dockerfile
 FROM python:3.9-slim
 ```
 <img width="496" alt="Screenshot 2024-10-13 at 10 51 25 PM" src="https://github.com/user-attachments/assets/b4a8ea70-3840-46a1-b639-a191f919f4a3">
 
+Above is the command snippet that explains python implementation in docker file.
 
 ### **Step-2: Install System Dependencies**
 
-Install the essential system dependencies required for the NeMo setup, such as ```wget``` and ```git```.
+Install the essential system dependencies required for the NeMo setup, such as ```wget``` and ```git```. Make sure to install these system dependencies as these are key features for NeMo setup. Copy below command and use in your docker file to install these dependencies.
 
 ```dockerfile
 RUN apt-get update && apt-get install -y wget
 ```
 <img width="528" alt="Screenshot 2024-10-13 at 10 54 31 PM" src="https://github.com/user-attachments/assets/f476d853-174e-4799-8dc0-1ba3dd160e96">
 
+Above diagram shows how it looks like in the docker, I just put one line snippet for better understanding and avoid any confusions.
+
 ### **Step-3: Install Mamba and Python packages**
 
 Install Mamba for efficient package management. You can also directly install Python packages with pip or Mamba based on your requirements.
+
+Below is the command for installing mamba from dockerfile. You can install mamba via mentioning in requirements file as well.
 
 ```dockerfile
 RUN /root/miniconda3/bin/conda install mamba -c conda-forge -y \
@@ -42,6 +47,7 @@ RUN /root/miniconda3/bin/conda install mamba -c conda-forge -y \
 ```
 <img width="707" alt="Screenshot 2024-10-13 at 10 55 39 PM" src="https://github.com/user-attachments/assets/2d20ab41-47ef-4bd8-b71b-2d9ef9da68f7">
 
+Above is the snippet used in the docker for better understanding.
 
 ### **Step-4: Install NeMo Toolkit and Nemo Curator**
 
@@ -61,7 +67,7 @@ RUN pip install nemo-curator==0.3.0
 
 ### **Step-1: Set Environment Variables**
 
-Environment variables are crucial for specifying paths to data, configuration files, and other project-specific settings. In this step, we will set up the environment variables for NeMo Curator inside the Docker container.
+Environment variables are crucial for specifying paths to data, configuration files, and other project-specific settings. In this step, you will set up the environment variables for NeMo Curator inside the Docker container. Refer the below commands and setup your environment.
 
 ```bash
 ENV NEMO_DATA_PATH=/data
@@ -70,6 +76,7 @@ ENV CURATOR_CONFIG=/app/curator_config.yaml
 ```
 <img width="569" alt="Screenshot 2024-10-13 at 11 06 22 PM" src="https://github.com/user-attachments/assets/26585ded-a76e-466b-ab3d-f101c6bd7cb5">
 
+Refer the above snippet to avoid confusions in code while setting up the NeMo environment.
 
 After building the Docker container, you can check if these environment variables are set correctly by running:
 
@@ -77,7 +84,7 @@ After building the Docker container, you can check if these environment variable
 docker run --rm nemo_curator_image env | grep "NEMO_DATA_PATH\|CURATOR_CONFIG"
 ```
 
-We get this as output:
+After running the above command on terminal, you will get the below output.
 
 ```bash
 NEMO_DATA_PATH=/data
@@ -160,6 +167,16 @@ print(transcription)
 ### **Step-1: ASR Inference Example**
 
 After configuring NeMo Curator, you can run Automatic Speech Recognition (ASR) to transcribe audio files. This example demonstrates how to use Python to perform ASR on a sample audio file stored within the Docker container.
+* Here, audio_file represents the path to the audio file you want to transcribe, which should be located in the specified data directory within the Docker container (e.g., /data/audio_files/sample.wav).
+
+```bash
+audio_file = '/data/audio_files/sample.wav'
+```
+
+* Call the transcribe() method on the ASR model (asr_model), passing in the file path. The transcribe method processes the audio file, converting spoken words into text, making it suitable for speech-to-text applications. The parameter paths2audio_files accepts a list, allowing for batch processing of multiple audio files.
+
+```bash
+* After transcribing, transcription will store the results as a list of text strings. Here, transcription[0] contains the transcription of the first file in paths2audio_files. Print the transcription to verify successful ASR processing.
 
 ```bash
 audio_file = '/data/audio_files/sample.wav'
