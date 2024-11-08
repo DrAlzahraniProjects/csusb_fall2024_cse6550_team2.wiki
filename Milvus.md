@@ -200,6 +200,8 @@ connections.disconnect("default")
   - Solution: Ensure that the vector type in your query matches the collection schema (e.g., both should be `VECTOR_FLOAT` or `VECTOR_SPARSE_FLOAT`).
 
   ![error](https://github.com/user-attachments/assets/f2653cc6-18a1-451a-8224-81910a51934a)
+
+
   *The above error shows when there is a mismatch of vector types while inserting documents into the collection.*
 
 * **Embedding Errors**:
@@ -208,6 +210,8 @@ connections.disconnect("default")
     - Using a **fallback response** for unsupported inputs.
 
 
-### 4. Related Resources
-* **MilvusLite**: https://milvus.io/docs/milvus_lite.md
-* **PyMilvus**: https://github.com/milvus-io/pymilvus
+## 4. Related Resources
+
+* **[Milvus Lite Documentation](https://milvus.io/docs/milvus_lite.md)**: Milvus Lite Guide
+* **[PyMilvus Repository](https://github.com/milvus-io/pymilvus)**: PyMilvus on GitHub
+
