@@ -211,12 +211,18 @@ CMD ["sh", "-c", "streamlit run app.py --server.port=5002 --server.address=0.0.0
 
 ### **Step 4: Running the Application in Streamlit**
 
-Run the Streamlit interface, exposing it on the specified port and URL path, it allows you to interact with NeMo Curator's ASR capabilities through a web UI.
+#### Run Streamlit with Custom Settings:
+The CMD command starts Streamlit, instructing it to serve the application (app.py) on port ```5002```. By using ```--server.port=5002``` command, you’re explicitly setting the port, and ```--server.address=0.0.0.0``` ensures that Streamlit listens on all available network interfaces, allowing external access to the app from outside Docker.
 
 ```bash
 docker run --rm -p 5002:5002 nemo_curator_image sh -c "streamlit run app.py --server.port=5002 --server.address=0.0.0.0 --server.baseUrlPath=/team2"
 ```
-This command runs app.py on Streamlit, exposing it on port 5002 for browser access. Use the --server.baseUrlPath=/team2 to specify a custom base URL path.
+
+This command runs app.py on Streamlit, exposing it on port 5002 for browser access. Use the ```--server.baseUrlPath=/team2``` to specify a custom base URL path.
+
+#### Custom Base URL Path:
+
+The option ```--server.baseUrlPath=/team2``` sets a custom base URL for the app (e.g., ```http://localhost:5002/team2```). This path makes it easier to configure sub-routes when deploying multiple applications on the same host. It provides a convenient way for users to navigate directly to the ASR interface without conflicting with other running applications.
 
 #### Open a browser and navigate to http://localhost:5002/team2 to interact with the ASR functionality in a user-friendly interface.
 
