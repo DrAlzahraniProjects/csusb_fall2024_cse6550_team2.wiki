@@ -22,12 +22,15 @@
 
 ### 2.1 Setup Milvus Lite
 
-<details> 
-  <summary><strong>Using Docker to Install Packages</strong></summary>
-  <div align="justify">
-    This Dockerfile snippet installs essential Python libraries using Mamba and Pip. It includes `pymilvus` for connecting to Milvus, `langchain` for managing workflows, and `streamlit` for UI support.
-  </div>
-</details>
+### Using Docker to Install Packages
+
+* **Purpose**: This Dockerfile snippet installs essential Python libraries using **Mamba** and **Pip**.
+
+* **Installed Libraries**:
+  - `pymilvus`: For connecting to Milvus.
+  - `langchain`: For managing workflows.
+  - `streamlit`: For UI support.
+
 
   
   **Screenshot**
