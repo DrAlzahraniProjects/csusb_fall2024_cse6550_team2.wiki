@@ -1,5 +1,4 @@
 
----
 
 # FAISS GitHub Wiki
 
@@ -18,8 +17,8 @@
 
 ### Prerequisites:
 - **Python**: 3.6 or higher (Tested on Python 3.6 to 3.11).
-- **CUDA**: 11.0+ is required for GPU support. Verify compatibility by running `nvidia-smi` (for Linux) or checking your GPU model's compatibility online.
-  
+- **CUDA**: 11.0+ for GPU support. Verify compatibility by running `nvidia-smi` (Linux) or checking your GPU model's compatibility online.
+
 ### Step 1: Create a Virtual Environment (Recommended)
 ```bash
 python -m venv faiss-env
@@ -38,7 +37,7 @@ source faiss-env/bin/activate  # On Windows, use `faiss-env\Scripts\activate`
     pip install faiss-gpu
     ```
 
-**Expected Output:**
+**Expected Output**:  
 You should see a message like `Successfully installed faiss-cpu` or `faiss-gpu`.
 
 ### Step 3: Alternative Installation via Conda
@@ -46,58 +45,55 @@ You should see a message like `Successfully installed faiss-cpu` or `faiss-gpu`.
 conda install -c pytorch faiss-cpu
 ```
 
-**Tip:** Ensure your Conda environment is using the correct Python version. Run `conda info` to check your environment's details.
+**Tip**: Ensure your Conda environment uses the correct Python version. Run `conda info` to check the details.
 
 ### Common Installation Issues:
-- **Error**: `Permission denied` when installing dependencies.  
-  **Solution**: Use `sudo` (Linux/Mac) or ensure your virtual environment has the necessary permissions.
-  
-- **Error**: `CUDA not found` when installing the GPU version.  
-  **Solution**: Verify CUDA 11.0+ installation and ensure your GPU driver supports the selected version.
-
-- **Error**: `ImportError` after installation.  
-  **Solution**: Ensure all dependencies are installed, and check for any conflicting versions of `faiss` or `torch`.
+- **Permission denied**: Use `sudo` (Linux/Mac) or ensure your virtual environment has the necessary permissions.
+- **CUDA not found**: Ensure CUDA 11.0+ is installed and that your GPU driver supports the selected version.
+- **ImportError**: Check for conflicting versions of `faiss` or `torch`.
 
 ---
 
 ## 2. Configuration
 
 ### Index Types and Use Cases
-FAISS offers a range of index types to optimize different use cases based on speed, accuracy, and memory usage. Below is a quick reference to help you choose the best one for your project.
+FAISS offers various index types optimized for different use cases based on speed, accuracy, and memory usage. Choose the best one for your project based on your needs.
 
-| Index Type        | Description                                           | Use Case                           |
-|-------------------|-------------------------------------------------------|------------------------------------|
-| **IndexFlatL2**   | Exact nearest neighbor search using L2 distance.      | Small datasets requiring high accuracy. |
-| **IndexIVFFlat**  | Approximate search using an inverted file index.      | Large datasets, speed prioritized over accuracy. |
-| **IndexHNSWFlat** | Graph-based search balancing speed and accuracy.     | Ideal for datasets needing both fast results and precision. |
-| **IndexIVFPQ**    | Compressed index using product quantization.          | Efficient for memory-constrained environments. |
+| Index Type        | Description                                           | Use Case                                           |
+|-------------------|-------------------------------------------------------|----------------------------------------------------|
+| **IndexFlatL2**   | Exact nearest neighbor search using L2 distance.      | Small datasets requiring high accuracy.            |
+| **IndexIVFFlat**  | Approximate search using an inverted file index.      | Large datasets, prioritizing speed over accuracy.  |
+| **IndexHNSWFlat** | Graph-based search balancing speed and accuracy.     | Ideal for datasets needing both speed and precision.|
+| **IndexIVFPQ**    | Compressed index using product quantization.          | Suitable for memory-constrained environments.      |
 
 ### Performance Tuning
-
-- **nlist**: Number of clusters. Increasing it improves accuracy but adds to processing time.
+- **nlist**: Number of clusters. Higher values improve accuracy but add processing time.
     ```python
     index_ivf = faiss.IndexIVFFlat(dimension, nlist=100)
     ```
 
-- **nprobe**: Number of clusters to search. Higher values improve accuracy but lower speed.
+- **nprobe**: Number of clusters to search. Higher values improve accuracy but reduce speed.
     ```python
     index_ivf.nprobe = 10
     ```
 
-#### Speed vs. Accuracy Trade-Off Diagram:
+#### Speed vs. Accuracy Trade-Off:
 ![Speed vs. Accuracy](nlist-nprobe-diagram.png)  
-*A diagram illustrating the trade-offs between `nlist` and `nprobe` for speed and accuracy.*
+*A diagram illustrating the trade-offs between `nlist` and `nprobe`. Increasing `nlist` improves accuracy but adds processing time, while increasing `nprobe` enhances precision at the cost of speed.*
 
 ### Example: Cosine Similarity Index
 For cosine similarity (using inner product):
 ```python
 index = faiss.IndexFlatIP(dimension)  # Inner product for cosine similarity
 ```
-**Important**: Always normalize vectors before using cosine similarity.
+**Important**: Always normalize vectors before using cosine similarity:
+```python
+faiss.normalize_L2(query_vector)
+```
 
 ### Advanced Configuration Tips:
-- For massive datasets with memory constraints, use `IndexIVFPQ` to balance memory usage and speed.
-- If you need both fast querying and high precision, `IndexHNSWFlat` is a great choice for medium-sized datasets.
+- **Massive Datasets**: Use `IndexIVFPQ` or `IndexIVFD` for efficient memory usage.
+- **Real-Time Applications**: Fine-tune `IndexHNSWFlat` for both high precision and speed. Adjust the `efConstruction` parameter for further optimization.
 
 ---
 
@@ -125,7 +121,7 @@ Number of vectors in index: 1000
 ```
 
 ### Step 2: Handling Large Datasets
-For very large datasets, use disk-based indices to avoid memory overflow:
+For large datasets, use disk-based indices to avoid memory overflow:
 ```python
 # Create an IVF index and train it with the data
 index_ivf = faiss.IndexIVFFlat(dimension, nlist=100)
@@ -138,7 +134,7 @@ index_ivf.add(vectors)
 faiss.write_index(index_ivf, 'faiss_large_index.index')
 ```
 
-**Tip**: You can also use `faiss.index_factory` to quickly create indices using multiple strategies.
+**Tip**: Use `faiss.index_factory` to quickly create indices using multiple strategies.
 
 ### Step 3: Error Handling During Index Loading
 ```python
@@ -199,7 +195,7 @@ distances, indices = index.search(query_vectors, k)
 print("Parallel search results:", indices)
 ```
 
-**Tip for Batch Processing**: Use `index.search_batched` for large-scale searches when dealing with a large number of queries.
+**Tip for Batch Processing**: Use `index.search_batched` for large-scale searches with many queries.
 
 ---
 
@@ -207,35 +203,34 @@ print("Parallel search results:", indices)
 
 ### Common Issues:
 - **Memory Errors**: Consider using disk-based indices or reduce the `nlist` value to optimize memory usage.
-- **Dimension Mismatch**: Ensure that the vector dimension matches the index configuration.
-- **Import Errors**: Verify that FAISS and its dependencies (like NumPy, CUDA) are properly installed.
+- **Dimension Mismatch**: Ensure the vector dimension matches the index configuration. Double-check the `dimension` parameter in `IndexFlatL2` or other index types.
+- **Import Errors**: Verify that FAISS and its dependencies (NumPy, CUDA) are installed correctly.
 - **Index File Corruption**: Use try-except blocks to handle index file loading errors.
 
 #### Troubleshooting Flowchart:
 ![Troubleshooting Flowchart](troubleshooting-flowchart.png)  
-*A visual guide to help you troubleshoot common FAISS issues.*
+*A visual guide to troubleshoot common FAISS issues. If you encounter memory issues, consider switching to a disk-based index or verifying your CUDA version.*
 
 ---
 
 ## 6. FAQ
 
 - **How do I handle very large datasets with FAISS?**  
-  Use disk-based indices like `IndexIVFD` or `IndexIVFPQ` to efficiently handle large datasets when memory is limited.
+  Use disk-based indices like `IndexIVFD` or `IndexIVFPQ` to efficiently handle large datasets when memory is limited. Break datasets into smaller chunks if necessary.
 
 - **How do I improve search performance on large datasets?**  
-  Experiment with indexing strategies like `IndexHNSWFlat` or `IndexIVFPQ` for faster search times. Fine-tune the `nlist` and `nprobe` parameters for better performance.
+  Use indexing strategies like `IndexHNSWFlat` or `IndexIVFPQ` for faster searches. Fine-tune the `nlist` and `nprobe` parameters for a balance between performance and accuracy.
 
 - **What should I do if FAISS is not recognizing my GPU?**  
-  Ensure that CUDA 11.0+ is properly installed and that your GPU driver supports the installed version. Use `nvidia-smi` to check if the GPU is available.
+  Ensure CUDA 11.0+ is properly installed and that your GPU driver supports the version. Use `nvidia-smi` to check if your GPU is available.
+
+- **How can I optimize FAISS for real-time applications?**  
+  Use `IndexHNSWFlat` for faster results with minimal accuracy trade-offs. Fine-tune parameters like `efConstruction` to optimize performance for real-time applications.
 
 ---
 
 ## 7. Contributing
 
-We welcome contributions to improve FAISS! Please follow these steps to contribute:
-1. Fork this repository.
-2. Create a new branch for your feature.
-3. Make your changes and commit them.
-4. Open a pull request with a clear description of what you have changed.
+We welcome contributions to the FAISS project! To get started, please follow these guidelines:
 
----
+- **Reporting Issues**: If you encounter any bugs or issues, please open an issue in the
