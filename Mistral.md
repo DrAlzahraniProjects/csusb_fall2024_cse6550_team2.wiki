@@ -1,7 +1,9 @@
+This wiki provide the information about Mistral for CSE chatbot 
 * [Requirements](#Requirements)
 * [Installation](#Installation)
 * [Configuration](#Configuration)
 * [Implementation](#Implementation)
+* [Usage](#Usage)
 * [Troubleshooting](#Troubleshooting)
 ----
 ## Requirements
@@ -93,7 +95,7 @@ Need to add GPU settings
 ![mistralimg6](https://github.com/user-attachments/assets/d8789a2c-72ab-46d8-8ffd-8ecd5c90e98d)
 
 
- 2. Prompt setup creates a template for how the chatbot uses the retrieved documents to formulate a response using the function ```create_prompt()```
+2. Prompt setup creates a template for how the chatbot uses the retrieved documents to formulate a response using the function ```create_prompt()```
  ```python
     def create_prompt():
     PROMPT_TEMPLATE = """
@@ -117,9 +119,26 @@ Need to add GPU settings
 
 
 ![mistralimg7](https://github.com/user-attachments/assets/b45f31eb-7ceb-491f-b7b0-9525bc5d6b99)
-
-
 -----
+## Usage
+To use the CSE department chatbot powered by Mistral AI, follow these steps:
+
+### Initialize the Chatbot Environment:
+
+Start your Docker container with the environment configured for Mistral AI.
+Ensure that all necessary dependencies, including langchain-mistralai and other specified libraries, are installed.
+Start the Chatbot Service:
+
+Run the main script or service that activates the chatbot, making sure that the MISTRAL_API_KEY is set in your .env file and loaded properly.
+This will initialize the Mistral AI model with the open-mistral-7b version, configured to generate responses based on the information retrieved.
+Query the Chatbot:
+
+Input a question or query related to the CSE department.
+The query_rag function will process your query, retrieve relevant documents, and use Mistral AI to generate a response based on the information found.
+Response Interpretation:
+
+The chatbot will generate concise and fact-based responses, referencing any relevant sources.
+If the chatbot doesn't have enough information, it will indicate it doesn't know the answer, providing transparency in responses.
 ## Troubleshoot
  * It has several issues like
  1. Environment and installation issues
