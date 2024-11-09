@@ -20,7 +20,7 @@ ZAP, or "Zed Attack Proxy," is an open-source web application security scanner d
  * Mac 
     * Open the downloaded .dmg file drag ZAP to the applications folder
  * Linux
-    * Extra the downloaded file
+    * Extract the downloaded file
 ##
        tar -xzf ZAP_2.x.x_Linux.tar.gz
 ##
