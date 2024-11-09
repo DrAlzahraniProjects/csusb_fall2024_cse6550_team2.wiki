@@ -25,7 +25,7 @@ Choose the appropriate version for your operating system (Windows, macOS, or Lin
 
 ## 2. Configuration
 
-After installation, you need to configure Burp Suite to effectively use its features.
+After installation, you need to configure Burp Suite to effectively use its features. Firefox is the recommended browser.
 Proxy Configuration
 
 * Launch Burp Suite.
@@ -46,7 +46,7 @@ Proxy Configuration
 
 ![burp4](https://github.com/user-attachments/assets/00a104e7-3b44-449e-8642-9bfc4e479b6e)
 
-* Configure your browser to use Burp as a proxy: For firefox, go to browser's network settings, bash set the HTTP proxy to 127.0.0.1 and port 8080.
+* Configure your browser to use Burp as a proxy: For firefox, go to browser's network settings, set the HTTP proxy to 127.0.0.1 and port 8080.
 
 ![burp6](https://github.com/user-attachments/assets/991d712d-f811-4244-b114-25e0d2a15e80)
 
@@ -77,7 +77,7 @@ Burp Suite provides various features for web application testing. Here are some 
 
 ### Intercepting Requests
 
-* Ensure the Proxy is active and your browser is configured and intercept on.
+* Intercepting requests in Burp Suite allows you to examine, modify, and replay HTTP(s) traffic between your computer and the target web application. This is a fundamental feature for web application security testing. Ensure the Proxy is active and your browser is configured and intercept on.
 
 ![burp5](https://github.com/user-attachments/assets/d27637e1-a5e9-4b0a-9fa0-2bbfe386763d)
 
@@ -96,7 +96,7 @@ Burp Suite provides various features for web application testing. Here are some 
 
 ##  4. Usage
 
-### Repeater for testing websocket vulnariebilities
+### Repeater for testing websocket vulnerabilities
 
 * Selected WebSocket request to test for vulnerabilities in a WebSocket request, send this to repeater and view the request in the repeater tab.
 
@@ -106,7 +106,9 @@ Burp Suite provides various features for web application testing. Here are some 
 
 ![burp14](https://github.com/user-attachments/assets/4f3996f6-ca90-41d8-b38c-5c779668faff)
 
-* Click on 'Send' for any kind of modification or to get a response from server. Response from the server will be displayed at the right side
+* In Repeater, modify headers.
+
+    Origin Header: Changing this header helps test if the server restricts connections based on the origin, enhancing security against CSWSH. Click on 'Send' for any kind of modification or to get a response from server. Response from the server will be displayed at the right side
 
 ![burp16](https://github.com/user-attachments/assets/5e8a9e6f-9fb6-449c-9249-39a40e674dc8)
 
@@ -114,6 +116,13 @@ Burp Suite provides various features for web application testing. Here are some 
 
 ![burp15](https://github.com/user-attachments/assets/018ae213-ac2c-499d-8617-e23e843470d9)
 
+### Spidering a website 
+
+![burp17](https://github.com/user-attachments/assets/1e0a5192-5c80-4428-bdee-11d9c32c46cf)
+
+* Navigate to the Target tab.
+* Right-click on the target site and select Spider this host.
+* Burp will start crawling the website to discover additional endpoints.
 
 
 ## 5. Troubleshooting
@@ -123,11 +132,16 @@ Burp Suite provides various features for web application testing. Here are some 
     * Verify Java is installed.
 
 
-2. SSL/TLS Certificate Error
+2. Proxy Issues:
+   
+   *  Ensure your browser is correctly configured to route traffic through Burp Suite's proxy.
+
+3. SSL/TLS Certificate Error
 
    *  If you encounter SSL/TLS certificate errors, ensure Burp Suite's certificate is installed in your browser. Go to Proxy > Options > Import / export CA Certificate, and follow the instructions for your browser.
 
-3. High CPU Usage
+4. High CPU Usage
 
    *  Reduce threads in Burp Suite settings: Go to Settings > Project Options > Connections > Reduce threads.
+
 
