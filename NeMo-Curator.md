@@ -259,13 +259,13 @@ docker logs <8ba42b6ac65a893856c37939f4bee62cf64ae2f6372e53989c22272a8854aae5>
 
 ### **Step-4: Rebuild Docker Image**
 
-Delete the current docker image:
+When you delete the docker container it deletes all the previous container data. Delete the current docker image, by using the below commands. Sometimes the new builds are ignored without proper building of docker container. So deleting and rebuilding helps in most of the cases.
 ```bash
-docker stop 8ba42b6ac65a893856c37939f4bee62cf64ae2f6372e53989c22272a8854aae5
+docker stop <Container_ID>
 ```
 <img width="885" alt="Screenshot 2024-10-13 at 11 31 51 PM" src="https://github.com/user-attachments/assets/52259a3d-6139-4872-9668-96cbac9b0e47">
 
-Rebuild Docker Image:
+Rebuild Docker Image: Once you delete the docker image, rebuild it with the below command and make sure you have the latest docker image.
 ```bash
 docker build -t team2-app .
 ```
