@@ -1,145 +1,140 @@
+This page shows the wiki for Denial of Service (DoS) for CSE Chatbot.
+* [Requirements](#Requirements)
+* [Installation](#Installation)
+* [Configuration](#Configuration)
+* [Implementation](#Implementation)
+* [Usage](#Usage)
+* [Troubleshooting](#Troubleshooting)
 
-1. [Introduction](#introduction)
-2. [DoS Protection Policy](#dos-protection-policy)
-3. [Implementation and Configuration](#implementation-of-configuration)
+# Requirements
+The Requirements section provides the necessary prerequisites for using the software or project. It includes:
 
-## **1. Introduction**
+Hardware Requirements: Describe any specific hardware configurations necessary to run the software. This may include minimum CPU, RAM, and storage requirements.
 
-Denial of Service (DoS) is an attempt to attack a computer system, network, or service (like a chatbot) unavailable to users by sending too many requests which slows it down or completely stopping user access.
+2 GHz dual-core processor or better
+4 GB RAM (8 GB recommended)
+10 GB available disk space
+Software Requirements: List all required software, including specific versions.
 
-**General types of DoS attacks are:**
+Operating System: Windows 10, macOS, or Linux
+Dependencies: Python 3.8+, Node.js, Java JDK 11+
+Tools: Docker, Kubernetes, Git
+Network Requirements: Outline any network conditions necessary for the software to function properly.
 
-- **Flooding Attacks:** Sending an overwhelming number of requests to the system to exhaust resources.
-- **Application-Layer Attacks:** Targeting the software or application (like a chatbot) by exploiting specific weaknesses in how it processes requests.
-- **Distributed Denial of Service (DDoS):** Similar to a DoS attack, but carried out from multiple machines or networks.
+Internet connection for installation and updates
+Specific open ports for communication, such as 8080 or 443
+Installation
+The Installation section provides a step-by-step guide on how to install the software. This should include:
 
-*Flooding Attack is the most common threat that would be expected to happen for this chatbot project.*
+# Installation:
+Download the Software:
 
----
+Provide links or instructions on where to download the software package or installer.
+Installing Dependencies:
 
-## **2. DoS Protection Policy**
+Detail any third-party dependencies that need to be installed before proceeding.
+Installation Process:
 
-To protect the chatbot against DoS attacks, we are implementing the following measures:
+Provide platform-specific installation instructions (e.g., for Windows, macOS, Linux).
+Use terminal commands or GUI instructions.
 
-### **Rate Limiting**
-
-A user will be restricted to 10 questions per minute. If the limit is exceeded, the user will receive the following message:
-
-**Error Message:**  
-*"You’ve reached the limit of 10 questions per minute because the server has limited resources. Please try again in 3 minutes."*
-
-### **Connection Throttling**
-
-Connections that exceed the allowed number of requests within a short period will be automatically closed by the server.
-
-### **Bot Detection**
-
-Basic bot detection will be implemented to recognize and block automated systems trying to flood the chatbot with requests.
-
-### **Logging and Monitoring**
-
-Logs of all requests will be stored, and traffic monitoring tools will be used to detect anomalies or potential DoS attacks.
-
----
-
-## **3. Implementation and Configuration**
-
-This requires a combination of techniques at different layers of the network and application stack. Here are common prevention methods, along with examples of installation, configuration, and code for setup:
-
-### **Rate Limiting**
-
-Rate limiting restricts the number of requests a user or IP can make to a service within a certain period. This helps prevent overwhelming a system with traffic.
-
-#### **Step-by-step Setup**
-
-**Download and installation**
-
-- Download the latest stable version of Nginx from the official website: [Nginx Windows Download](https://nginx.org/en/download.html).
-- Extract the downloaded `.zip` file to a directory on your system (e.g., `C:\nginx`).
-
-**Start Nginx**
-
-- Open Command Prompt as Administrator, navigate to the folder where Nginx is installed, and run the following command to start Nginx:
-
-  ```
-  cd C:\nginx
-  start nginx
-  ```
-
-**Create a Custom Error Page**
-
-- Create a custom error page that will be shown to users when they exceed the request limit.
-- Navigate to the Nginx HTML directory (`C:\nginx\html` by default) and create an HTML file named `custom_503.html`:
-
-  ```
-  notepad C:\nginx\html\custom_503.html
-  ```
-
-- Add the following content to the file:
-
-  ```html
-  <!DOCTYPE html>
-  <html lang="en">
-  <head>
-      <meta charset="UTF-8">
-      <meta name="viewport" content="width=device-width, initial-scale=1.0">
-      <title>Rate Limit Exceeded</title>
-      <style>
-         body {
-           display: flex;
-           justify-content: center;
-           align-items: center;
-           height: 100vh;
-           font-family: Arial, sans-serif;
-         }
-         h1 {
-            font-size: 24px;
-            color: red;
-       }
-      </style>
-   </head>
-   <body>
-      <h1>You’ve reached the limit of 10 questions per minute because the server has limited resources. Please try again in 3 minutes.</h1>
-   </body>
-   </html>
-  ```
-
-**Test if Nginx is Running**
-
-- Open a web browser and navigate to `http://localhost`. You should see the Nginx welcome page.
-
-**Install Nginx if it's not already installed**
-
+```bash
+Copy code
+sudo apt-get update
+sudo apt-get install <software-name>
+Verification:
 ```
-sudo apt update
-sudo apt install nginx
-```
+Explain how to verify the installation, such as running a command or opening a URL.
 
-**Configure rate limiting in the Nginx configuration file:**
+```bash
+Copy code
+<software-command> --version
+```
+# Configuration
+The Configuration section explains how to set up the software after installation to meet specific needs:
 
+Specify any configuration files that need to be edited.
+Provide examples of the default configuration, often found in YAML, JSON, or other formats.
+```bash
+yaml
+Copy code
+server:
+  port: 8080
+database:
+  username: user
+  password: pass
+Environment Variables:
 ```
-sudo nano /etc/nginx/nginx.conf
-```
+List any environment variables that need to be set for the software to run correctly.
 
-**Add the Rate Limiting Configuration**
+```bash
+Copy code
+export DATABASE_URL="postgres://username:password@localhost:5432/dbname"
+Customizing Settings:
+```
+Explain options for customizing settings to adapt the software to different use cases.
+Examples could include changing the server port, setting log levels, or modifying UI components.
+Implementation
+The Implementation section gives detailed guidance on integrating the software into existing systems or using it to achieve a specific goal:
 
-```
-http {
-    limit_req_zone $binary_remote_addr zone=one:10m rate=10r/m;  # Limit to 10 requests per minute
-    server {
-        listen 80;  # Adjust port as necessary
-        server_name your_domain.com;  # Replace with your domain
-        location / {
-            limit_req zone=one burst=20 nodelay;  # Allow bursts of up to 20
-            proxy_pass http://backend;  # Adjust backend server as needed
-            error_page 503 /custom_503.html;  # Custom error page
-        }
-    }
-}
-```
+# Usage:
 
-**Create a custom HTML file that will display the error message**
+Provide a simple example of how to run the software for the first time.
 
+```bash
+Copy code
+<software-command> start
 ```
-sudo nano /usr/share/nginx/html/custom_503.html
+### Integration:
+
+Explain how to integrate the software with other systems. This may include API calls, SDK integration, or plugin details.
+Describe example use cases and how to implement them.
+Provide step-by-step workflows with commands or pseudocode.
+Code Snippets:
+
+Add code snippets for commonly used functionality to help developers quickly understand the software’s capabilities.
+Usage
+The Usage section describes how to operate the software, including commands, features, and user interactions:
+
+Command-Line Usage:
+
+Document the available commands and flags that can be used.
+```bash
+Copy code
+<software-command> --help
+User Interface (UI) Overview:
 ```
+Provide screenshots or descriptions of the UI and explain key functionality.
+API Usage:
+
+Provide details for interacting with the software programmatically through an API.
+Include endpoints, request methods, headers, and body examples.
+Examples and Tutorials:
+
+Walk through common tasks users would perform using the software.
+Provide tutorials or how-tos for advanced usage.
+Troubleshooting
+The Troubleshooting section assists users in solving common problems they may encounter:
+
+Common Issues and Fixes:
+
+List common problems users may face during installation, configuration, or usage.
+Provide clear steps to resolve each issue.
+Example:
+
+Issue: Server does not start.
+Solution: Check if another application is using the configured port (use netstat or similar tools).
+Error Messages:
+
+Document frequent error messages and their meanings.
+Offer suggested solutions or workarounds.
+Error: "Connection refused"
+Cause: The server may be down or firewall settings are blocking the connection.
+Solution: Verify the server is running and that the firewall allows traffic on the required port.
+Logs and Debugging:
+
+Explain how to enable logging and where to find log files for debugging issues.
+Provide guidance on interpreting common log entries.
+FAQs:
+
+Include frequently asked questions related to errors, performance issues, and user misunderstandings.
