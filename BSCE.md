@@ -85,28 +85,28 @@ Burp Suite provides various features for web application testing. Here are some 
 
 ![burp10](https://github.com/user-attachments/assets/6173f13c-2288-4ddc-9041-cc6d6f2fd89e)
 
-* Burp will intercept the requests, allowing you to analyze and modify them before they reach the server.
+* Burp will intercept the requests, allowing you to analyze and modify them before they reach the server. In the Proxy tab, click "Forward" to pass through requests, and use "HTTP history" to monitor all HTTP traffic.
 
 ![burp11](https://github.com/user-attachments/assets/c800c546-fbd6-46ec-84cf-5b3995e76e40)
 
-* Click Forward to allow the requests to pass through while monitoring the traffic and select http history option.
+* Click Forward to allow the requests to pass through while monitoring the traffic and select http history option
 
 ![burp12](https://github.com/user-attachments/assets/50d3badc-5c43-471c-90f0-cc5e85ce9669)
 
 
 ##  4. Usage
 
-### Repeater for testing
+### Repeater for testing websocket vulnariebilities
 
 * Selected WebSocket request to test for vulnerabilities in a WebSocket request, send this to repeater and view the request in the repeater tab.
 
 ![burp13](https://github.com/user-attachments/assets/6d964806-2ddd-4a88-94cc-9d4226471f66)
 
-* The request is attempting to upgrade the connection to a WebSocket. View Request in repeater tab. 
+* The request is attempting to upgrade the connection to a WebSocket. We focus on testing how the server responds to unexpected modifications in Host, Connection, Sec-WebSocket-Key, Sec-WebSocket-Version and Origin
 
 ![burp14](https://github.com/user-attachments/assets/4f3996f6-ca90-41d8-b38c-5c779668faff)
 
-* Click on 'Send' for any kind of modification or to get a response from server.
+* Click on 'Send' for any kind of modification or to get a response from server. Response from the server will be displayed at the right side
 
 ![burp16](https://github.com/user-attachments/assets/5e8a9e6f-9fb6-449c-9249-39a40e674dc8)
 
@@ -115,22 +115,19 @@ Burp Suite provides various features for web application testing. Here are some 
 ![burp15](https://github.com/user-attachments/assets/018ae213-ac2c-499d-8617-e23e843470d9)
 
 
-### Spidering a Website
-
-* Navigate to the Target tab.
-* Right-click on the target site and select Spider this host.
-* Burp will start crawling the website to discover additional endpoints.
-
-### Scanning for Vulnerabilities
-
-* Go to the Scanner tab.
-* Right-click on the target and select Scan.
-* Review the findings for potential vulnerabilities.
 
 ## 5. Troubleshooting
 
-If you encounter issues while using Burp Suite, consider the following troubleshooting tips:
+1. Unable to Launch Burp Suite
 
-* Proxy Issues: Ensure your browser is correctly configured to route traffic through Burp Suite's proxy.
-* SSL Errors: If you face SSL certificate errors, confirm that the Burp CA certificate is correctly installed in your browser.
-* Performance Issues: If Burp is slow or unresponsive, check your system resources and consider restarting the application.
+    * Verify Java is installed.
+
+
+2. SSL/TLS Certificate Error
+
+   *  If you encounter SSL/TLS certificate errors, ensure Burp Suite's certificate is installed in your browser. Go to Proxy > Options > Import / export CA Certificate, and follow the instructions for your browser.
+
+3. High CPU Usage
+
+   *  Reduce threads in Burp Suite settings: Go to Settings > Project Options > Connections > Reduce threads.
+
