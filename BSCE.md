@@ -25,8 +25,7 @@ Choose the appropriate version for your operating system (Windows, macOS, or Lin
 
 ## 2. Configuration
 
-After installation, you need to configure Burp Suite to effectively use its features. Firefox is the recommended browser.
-Proxy Configuration
+After installation, you need to configure Burp Suite to effectively use its features. The process varies depending on the browser you’re using; in this example, I’ll use Firefox. However, you can refer to the Burp Suite documentation [here](https://portswigger.net/burp/documentation/desktop/external-browser-config) on how to configure other browsers.
 
 * Launch Burp Suite.
 
@@ -96,7 +95,7 @@ Burp Suite provides various features for web application testing. Here are some 
 
 ##  4. Usage
 
-### Repeater for testing websocket vulnerabilities
+### Using Repeater for testing websocket vulnerabilities
 
 * Selected WebSocket request to test for vulnerabilities in a WebSocket request, send this to repeater and view the request in the repeater tab.
 
