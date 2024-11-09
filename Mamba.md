@@ -1,4 +1,4 @@
-
+ 
 1. [Installation](#installation)  
 2. [Configuration](#configuration)  
 3. [Implementation](#implementation)  
@@ -197,6 +197,26 @@ If you encounter issues while using Mamba, consider the following troubleshootin
 ```bash
   mamba clean --all
 ```
+
+## Advanced Troubleshooting
+
+### Package Compatibility Issues:
+
+1. Problem: Conflicting versions between Mamba-installed packages and system dependencies.
+
+
+> Solution: Use ``` mamba create -n <env_name> <package=version> ``` to specify compatible versions. Run mamba info for details.
+Environment Conflicts:
+
+2. Problem: Errors when switching environments.
+
+> Solution: Clear caches with ``` mamba clean --all ``` and restart Mamba. For persistent issues, try ``` mamba env remove -n <env_name> ``` before re-creating.
+
+### Permissions Errors on macOS/Linux:
+
+3. Problem: Restricted permissions during installation.
+
+> Solution: Use ```sudo mamba``` for installations requiring elevated permissions.
 
 
 For more troubleshooting tips, visit the [Mamba documentation](https://mamba.readthedocs.io/).
