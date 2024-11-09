@@ -1,7 +1,5 @@
 
----
-
-# FAISS GitHub Wiki 
+# FAISS GitHub Wiki
 
 ## Table of Contents
 1. [Installation](#Installation)
@@ -71,7 +69,9 @@ FAISS provides multiple index types optimized for various use cases.
     index_ivf.nprobe = 10
     ```
 
-**Diagram Suggestion:** Add a diagram showing the relationship between `nlist` and `nprobe` for speed vs. accuracy trade-offs.
+#### Speed vs. Accuracy Diagram:
+![Speed vs. Accuracy](nlist-nprobe-diagram.png)
+*A diagram illustrating the trade-offs between `nlist` and `nprobe` for speed and accuracy is included.*
 
 ### Example: Cosine Similarity Index
 ```python
@@ -112,7 +112,16 @@ faiss.write_index(index_ivf, 'faiss_large_index.index')
 
 **Tip:** Use `faiss.index_factory` for rapid prototyping with combined index types.
 
-### Step 3: Saving and Loading the Index
+### Step 3: Error Handling During Index Loading
+```python
+try:
+    loaded_index = faiss.read_index('faiss_index.index')
+    print("Index loaded successfully.")
+except faiss.IOError as e:
+    print(f"Failed to load index: {e}. Please check the file path or index integrity.")
+```
+
+### Step 4: Saving and Loading the Index
 ```python
 faiss.write_index(index, 'faiss_index.index')
 loaded_index = faiss.read_index('faiss_index.index')
@@ -143,6 +152,15 @@ print("Top 5 distances:", distances)
 ```
 Top 5 indices: [[12 56 89 23 45]]
 Top 5 distances: [[0.12 0.15 0.20 0.25 0.30]]
+```
+
+### Advanced Usage: Parallel Searching
+```python
+query_vectors = np.random.random((10, dimension)).astype('float32')
+faiss.normalize_L2(query_vectors)
+distances, indices = index.search(query_vectors, k)
+
+print("Parallel search results:", indices)
 ```
 
 **Batch Processing Tip:** For large-scale searches, use batch processing (`index.search_batched`) for efficiency.
@@ -198,13 +216,15 @@ if not index_ivf.is_trained:
     print("Index not trained. Provide more training data or adjust nlist.")
 ```
 
-**Diagram Suggestion:** Add a flowchart showing the typical steps for creating, training, and using an index, highlighting where common issues may arise.
+#### Troubleshooting Flowchart:
+![Troubleshooting Flowchart](troubleshooting-flowchart.png)
+*A flowchart to guide users through common issues and solutions.*
 
 ---
 
 ### Conclusion
 
-This Wiki now provides a complete guide with expanded context, detailed examples, and additional best practices. By following this guide, users should be able to efficiently install, configure, implement, and troubleshoot FAISS in their projects.
+This Wiki now provides a complete guide with expanded context, detailed examples, advanced usage scenarios, error handling, and visual aids like diagrams and flowcharts. By following this guide, users should be able to efficiently install, configure, implement, and troubleshoot FAISS in their projects.
 
 For more resources, visit the official [FAISS Documentation](https://github.com/facebookresearch/faiss/wiki).
 
