@@ -1,11 +1,11 @@
-# Table of Content
+# Table of Content 
 1. [Installation](#Installation)<br/>
 2. [Configuration](#Configuration)<br/>
 3. [Implementation](#Implemantation)<br/>
 4. [Usage](#Usage)<br/>
 5. [Troubleshooting](#Troubleshooting)<br/>
 
-## 1.Installation
+## 1.Installation 
 * LangChain can be installed on Windows, macOS, and Linux. Below are detailed instructions for each operating system.
 
 Prerequisites
@@ -16,7 +16,7 @@ Prerequisites
 * Install Python: Ensure that Python 3.8 or higher is installed. You can download Python from the [official Python website](https://www.python.org/downloads/).
 
 * During installation, check the box for "Add Python to PATH".
-Install pip: pip is bundled with Python, but if you need to reinstall or upgrade it:
+Install the pip: pip is bundled with Python, but if you need to reinstall or upgrade it:
 ##
        python -m ensurepip --upgrade
 * Set Up Virtual Environment:
