@@ -200,7 +200,7 @@ If the chatbot lacks information or cannot process a query, it will indicate so 
 
 > - Example 3: User 1 follows up: “Do you recommend any specific textbooks for Data Structures?” Expected Response: "Yes, 'Introduction to Algorithms' by Cormen et al. is widely recommended. See your course syllabus for additional resources."
 
-Complex Query with Multiple Parameters: Example: “Can you provide me with research papers on the applications of deep learning in CSE?” Expected Response: "Here are some papers on Deep Learning in CSE: [Paper 1], [Paper 2], and [Paper 3]. You can download them from [repository link]()."
+Complex Query with Multiple Parameters: Example: “Can you provide me with research papers on the applications of deep learning in CSE?” Expected Response: "Here are some papers on Deep Learning in CSE: [Paper 1], [Paper 2], and [Paper 3]. You can download them from [repository link](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team2.git)."
 
 
 
