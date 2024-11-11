@@ -1,5 +1,3 @@
-Here is an updated version of your GitHub Wiki page with enhancements based on the QA review to meet the 10/10 criteria:
-
 ---
 
 # Mistral for CSE Chatbot Wiki
@@ -10,6 +8,10 @@ Here is an updated version of your GitHub Wiki page with enhancements based on t
 * [Implementation](#implementation)
 * [Usage](#usage)
 * [Troubleshooting](#troubleshooting)
+* [Validation](#validation)
+* [Security Considerations](#security-considerations)
+* [Version Control and Contributions](#version-control-and-contributions)
+* [Advanced Usage](#advanced-usage)
 
 ---
 
@@ -17,39 +19,34 @@ Here is an updated version of your GitHub Wiki page with enhancements based on t
 
 #### Requirements for Windows:
 - **Docker:**
-> - **Minimum version:** Docker Desktop 4.0 or higher is recommended for Windows users.
-> - Ensure that Docker is correctly set up and running with virtualization enabled.
-> - **Verify Docker installation:** Run the following command to check if Docker is installed correctly:
-  ```bash
-  docker --version
-  ```
-> Follow the official Docker installation guide for Windows.
+  - **Minimum version:** Docker Desktop 4.0 or higher is recommended for Windows users.
+  - Ensure Docker is set up and running with virtualization enabled. For troubleshooting Docker setup on Windows, refer to the official Docker troubleshooting guide.
+  - **Verify Docker installation:** Run the following command to check if Docker is installed correctly:
+    ```bash
+    docker --version
+    ```
 
-**Windows Subsystem for Linux (WSL):**
-- **Minimum version:** WSL 2 is required for compatibility with Docker. Ensure that WSL 2 is enabled and configured. Refer to [this guide](https://docs.microsoft.com/en-us/windows/wsl/install) for setting up WSL 2.
-> - **Verify WSL version:** Run the following command to confirm your WSL version:
-  ```bash
-  wsl --list --verbose
-  ```
+- **Windows Subsystem for Linux (WSL):**
+  - **Minimum version:** WSL 2 is required for compatibility with Docker. Ensure WSL 2 is enabled and configured. Refer to [this guide](https://docs.microsoft.com/en-us/windows/wsl/install) for setting up WSL 2.
+  - **Verify WSL version:** Run the following command to confirm your WSL version:
+    ```bash
+    wsl --list --verbose
+    ```
 
 #### Requirements for macOS:
 - **Homebrew:**
   - **Minimum version:** Homebrew 3.0 or higher.
   - Ensure Homebrew is installed by running:
-  ```bash
-  brew --version
-  ```
-  If it’s not installed, use the following command:
-  ```bash
-  /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
-  ```
+    ```bash
+    brew --version
+    ```
 
 - **Miniconda:**
   - Ensure you're using Miniconda 4.11.0 or higher for Python 3.11 compatibility.
   - You can verify the Miniconda version with:
-  ```bash
-  conda --version
-  ```
+    ```bash
+    conda --version
+    ```
 
 ### Step 1: Create a Mamba Environment for Mistral AI
 ```bash
@@ -62,23 +59,60 @@ In your Dockerfile, add:
 ```bash
 RUN /bin/bash -c "source ~/.bashrc && mamba install mistral -c conda-forge"
 ```
-**Image Caption**: Docker installation setup for Mistral AI.
 
 ### Step 3: Update requirements.txt for Hugging Face Transformers
 Ensure your `requirements.txt` file includes:
 ```bash
 transformers>=4.0
 ```
-> **Note:** Configure GPU settings in Docker for performance optimization.
+> **Note:** If using GPUs, ensure Docker has GPU support configured for performance optimization.
 
-**Image Caption**: Example of `requirements.txt` including Hugging Face transformers.
+---
+
+## Installation for Linux
+
+### Requirements:
+- **Docker:** Install Docker using the following commands:
+  ```bash
+  sudo apt update
+  sudo apt install docker.io
+  ```
+
+- **Install Docker Compose:**  
+  ```bash
+  sudo curl -L "https://github.com/docker/compose/releases/download/1.29.2/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose
+  sudo chmod +x /usr/local/bin/docker-compose
+  ```
+
+- **Verify Docker and Docker Compose installation:**
+  ```bash
+  docker --version
+  docker-compose --version
+  ```
+
+### Step 1: Setup Docker Environment
+Ensure Docker and Docker Compose are running. Start Docker service if necessary:
+```bash
+sudo systemctl start docker
+sudo systemctl enable docker
+```
+
+### Step 2: Create Mamba Environment and Install Dependencies
+```bash
+mamba create -n mistral_env python=3.11
+conda activate mistral_env
+mamba install mistral -c conda-forge
+```
 
 ---
 
 ## Configuration
 
 ### Step 1: Install Mistral Dependencies
-Install additional dependencies, such as `langchain-mistralai`.
+Install additional dependencies such as `langchain-mistralai` by running:
+```bash
+pip install langchain-mistralai
+```
 
 ### Step 2: Configure API Key
 Securely store and load the API key from an `.env` file:
@@ -87,26 +121,24 @@ from dotenv import load_dotenv
 load_dotenv()
 MISTRAL_API_KEY = "your_mistral_api_key"
 ```
-**Image Caption**: API key setup in `.env` file for secure access.
 
 ### Step 3: Initialize the Mistral Model
-Set up the Mistral model to generate responses:
+Set up the Mistral model for generating responses:
 ```python
 from langchain_mistralai.chat_models import ChatMistralAI
 model = ChatMistralAI(model='open-mistral-7b')
 ```
-**Image Caption**: Mistral model initialization example.
 
 #### Advanced Configuration
 1. **Model Temperature and Max Tokens:** Adjust the temperature and max_tokens parameters to control the randomness and response length of the chatbot.
 ```python
 model = ChatMistralAI(model='open-mistral-7b', temperature=0.7, max_tokens=150)
 ```
-**Explanation**:
-- **Temperature**: Controls randomness (0.0 for deterministic, 1.0 for more randomness).
-- **Max Tokens**: Limits the response length to avoid excessively long outputs.
+Explanation:
+- **Temperature:** Controls randomness (0.0 for deterministic, 1.0 for more randomness).
+- **Max Tokens:** Limits the response length to avoid excessively long outputs.
 
-2. **API Request Handling:** If you need to interact with the model using API requests, make sure to handle timeouts and retries for robust integration:
+2. **API Request Handling:** Handle timeouts and retries for robust integration:
 ```python
 import requests
 from requests.exceptions import Timeout
@@ -121,18 +153,13 @@ def fetch_data_from_api(url):
     except requests.exceptions.RequestException as e:
         print(f"API request failed: {e}")
 ```
-**Explanation**:
-- **Timeout**: Always set a timeout to avoid hanging requests.
-- **Error Handling**: Implement retries and error handling to manage network-related issues.
 
 ---
 
 ## Implementation
 
 ### Query Handling with `query_rag` Function
-Use Mistral AI to process user queries through a retrieval-augmented generation (RAG) approach. RAG integrates external knowledge from databases or other data stores and uses this knowledge in generating responses.
-
-Here’s a detailed breakdown of how the `query_rag` function works:
+Use Mistral AI to process user queries through a retrieval-augmented generation (RAG) approach. Here’s a breakdown of how the `query_rag` function works:
 
 ```python
 def query_rag(query):
@@ -141,193 +168,166 @@ def query_rag(query):
     print("Mistral Model Loaded")
 
     # Load the vector store from an existing database or index
-    vector_store = load_exisiting_db(uri=MILVUS_URI)  # URI points to the database or search index
+    vector_store = load_existing_db(uri=MILVUS_URI)  # URI points to the database or search index
     
-    # Convert the vector store into a retriever that can fetch relevant documents based on the query
+    # Convert the vector store into a retriever
     retriever = vector_store.as_retriever()
     
-    # Create a prompt that combines context and query for effective retrieval and generation
+    # Create a prompt combining context and query
     prompt = create_prompt()
     
-    # Build the document chain which will process the query and context for retrieval
+    # Build document chain to process query with context
     document_chain = create_stuff_documents_chain(model, prompt)
     
-    # Create a retrieval chain that will manage the flow of information from the retriever to the document chain
+    # Create retrieval chain
     retrieval_chain = create_retrieval_chain(retriever, document_chain)
 
-    # Invoke the retrieval chain and generate a response
+    # Invoke retrieval chain and generate response
     response = retrieval_chain.invoke({"input": f"{query}"})
     
-    # Return the generated answer along with the metadata source for reference
+    # Return the generated answer and metadata source
     return response["answer"], response["context"][0].metadata["source"]
 ```
 
-#### Detailed Explanation:
-
-1. **Mistral Model Initialization:**
-   - The Mistral model (`ChatMistralAI`) is initialized with the pre-trained model `open-mistral-7b`. This model is fine-tuned for conversational tasks and processes the user's input query.
-
-2. **Vector Store and Retriever:**
-   - The `load_exisiting_db(uri=MILVUS_URI)` function loads a vector store (e.g., a Milvus database or another search index) containing pre-processed data for similarity search to find relevant documents based on the query. 
-   - The vector store is converted into a **retriever**, responsible for fetching the most relevant documents that may help answer the query.
-
-3. **Prompt Creation:**
-   - A **prompt** is created that combines the user's query with the relevant context retrieved from the database. The prompt structure guides the chatbot's response generation.
-
-4. **Document and Retrieval Chains:**
-   - A **document chain** processes the query with the retrieved context to ensure the model understands both the context and the question.
-   - A **retrieval chain** is created by combining the retriever (which fetches documents) and the document chain (which processes the query and context). The retrieval chain manages the flow of data from the input query to the output.
-
-5. **Invocation:**
-   - The `retrieval_chain.invoke` method executes the entire process and returns the generated response, combining the model's answer and metadata from the relevant documents.
-
-6. **Returning Results:**
-   - The function returns both the **generated answer** and the **metadata source**, helping users trace the origin of the data used to generate the response.
-
----
-
-### Additional Considerations for RAG Integration:
-- **Handling Large Queries:** 
-   - For larger queries, consider breaking the query into smaller parts or using techniques like chunking the context into sections to avoid memory overload.
-
-- **Improving Query Context:**
-   - Add more sophisticated context management to ensure the most relevant information is consistently pulled from the vector store, such as:
-     - Ranking documents based on relevance score.
-     - Filtering documents based on keywords or specific criteria.
-
-- **Error Handling and Robustness:**
-   - Add error handling to manage issues like the retriever failing to fetch relevant documents or the model encountering issues during response generation:
-   ```python
-   try:
-       response = retrieval_chain.invoke({"input": f"{query}"})
-   except Exception as e:
-       print(f"Error during query processing: {e}")
-       return "Sorry, something went wrong while processing your query."
-   ```
-
-- **Scalability Considerations:**
-   - If the RAG setup handles high volumes of queries, optimize with parallel processing, efficient retrieval methods, and GPU acceleration for faster responses.
-
----
-
-## Usage
-
-Here’s the revised **Usage** section with more detailed instructions and examples:
+#### Enhanced Explanation:
+1. **Mistral Model Initialization:** 
+   - The `ChatMistralAI` model is initialized with `open-mistral-7b`, which is fine-tuned for conversational tasks and processing user input.
+   
+2. **Vector Store & Retriever:**
+   - The vector store (e.g., Milvus or another search index) stores pre-processed data for similarity searches. The retriever fetches the most relevant documents.
+   
+3. **Prompt & Document Chain:**
+   - The prompt combines context from the retrieved documents with the query to ensure the chatbot generates contextually relevant responses.
+   
+4. **Error Handling & Robustness:** 
+   - In case of failures (e.g., missing context or retrieval issues), add appropriate fallback mechanisms such as retry logic or informative error messages.
 
 ---
 
 ## Usage
 
 ### Step 1: Initialize the Chatbot Environment
-Once the installation and configuration are complete, you can start the chatbot environment. First, ensure that all dependencies, including `langchain-mistralai`, are installed. This should already be handled by the installation and configuration steps.
+Ensure all dependencies, including `langchain-mistralai`, are installed and the `.env` file is properly configured with the API key.
 
 ### Step 2: Start the Chatbot Service
-To activate the chatbot, run the main service script. Ensure that the `MISTRAL_API_KEY` is correctly loaded from your `.env` file.
-
+Run the main script to start the chatbot service:
 ```bash
 python start_chatbot_service.py
 ```
 
-The service will begin running and the chatbot will be ready to handle queries.
-
 ### Step 3: Interact with the Chatbot
-Once the service is running, you can send queries to the chatbot. Here are some example queries to try:
+Once the service is running, users can query the chatbot.
 
-#### Example 1: Basic Query (General Information)
-**Query:**  
-"Can you tell me about the core courses in the CSE major?"
+#### Example Queries:
+- **Basic Query:**  
+  Query: "What are the core courses in the CSE major?"  
+  Response: "The core courses include 'Intro to Programming,' 'Data Structures and Algorithms,' and 'Discrete Mathematics.'"
 
-**Expected Response:**  
-"The core courses for the Computer Science and Engineering major include 'Intro to Programming,' 'Data Structures and Algorithms,' and 'Discrete Mathematics.' You can find more details in the course catalog."
+- **Edge Case:**  
+  Query: "What is quantum computing?"  
+  Response: "I don't have information on quantum computing. Please refer to the Physics Department."
 
-#### Example 2: Edge Case (Unsupported Query)
-**Query:**  
-"Can you explain quantum computing research in CSE?"
+- **Complex Query:**  
+  Query: "What are the prerequisites for Data Structures, and what textbooks do you recommend?"  
+  Response: "Prerequisites include 'Intro to Programming.' Recommended books: 'Introduction to Algorithms' by Cormen."
 
-**Expected Response:**  
-"I'm sorry, I don’t have any information about quantum computing research in CSE. Please refer to the Physics Department for more details."
+- **Performance Under Load:**  
+  Multiple simultaneous queries should be handled without delay:
+  - User 1: "Difference between Algorithms and Data Structures?"
+  - User 2: "Can I learn AI from the CSE department?"
 
-#### Example 3: Complex Query Handling (Multiple Parts)
-**Query:**  
-"What are the prerequisites for Data Structures, and what textbooks do you recommend?"
-
-**Expected Response:**  
-"The prerequisites for Data Structures are courses like 'Intro to Programming' and 'Discrete Mathematics.' Recommended textbooks include 'Introduction to Algorithms' by Cormen et al. and 'Data Structures and Algorithms in Python' by Michael T. Goodrich."
-
-#### Example 4: Performance Under Load (Multiple Simultaneous Queries)
-**Scenario:** Multiple users send queries simultaneously.
-
-**Expected Behavior:**  
-The chatbot will handle each query concurrently and provide responses independently without any delays or errors. For instance:
-
-- User 1: "What’s the difference between Algorithms and Data Structures?"
-- User 2: "Can I learn AI from the CSE department?"
-  
-Both users should receive timely, accurate responses, and the system should not crash or become unresponsive.
-
-#### Example 5: Handling Ambiguities and Clarifications
-**Query:**  
-"What labs are available for research in AI within the CSE department?"
-
-**Expected Response:**  
-"The AI Lab in the CSE department focuses on machine learning, computer vision, and AI applications. You can find more information on the [AI Lab homepage]."
-
-**Query (Vague):**  
-"Help."
-
-**Expected Response:**  
-"Could you please specify your question? For example, you can ask 'What courses are required for the CSE major?'"
-
-#### Example 6: Real-Life Use Case (Internship Opportunities)
-**Query:**  
-"Can you help me find internship opportunities for CSE students?"
-
-**Expected Response:**  
-"The Career Services Office offers internship opportunities for CSE students. Please visit the [Career Center website] for more information on current listings."
-
----
-
-### Advanced Usage: Customizing Responses
-
-If you wish to modify the chatbot's behavior, you can adjust certain parameters, such as:
-
-- **Temperature:** Controls the randomness of the response. Lower values make the output more deterministic.
-- **Max Tokens:** Limits the length of the response to avoid excessively long outputs.
-
-For example, to change these settings:
-
+#### Advanced Customization:
+Modify response behavior with parameters:
 ```python
-model = ChatMistralAI(model='open-mistral-7b', temperature=0.7, max_tokens=150)
+model = ChatMistralAI(model='open-mistral-7b', temperature=0.5, max_tokens=200)
 ```
-
-- **Temperature (0.0 for deterministic, 1.0 for more randomness)**  
-- **Max Tokens (Limits the length of the chatbot's response)**
+- **Temperature:** Controls randomness (0.0 for deterministic).
+- **Max Tokens:** Limits the response length.
 
 ---
-
-This section provides a complete overview of how to interact with the chatbot, manage different types of queries, and customize the behavior of the chatbot based on your needs.
-
---- 
-
-This version gives a more comprehensive look at how users can work with the chatbot, detailing specific query types, edge cases, and configuration options. Let me know if you need any more adjustments!
 
 ## Troubleshooting
 
 ### Common Issues and Solutions
 
-- **Issue: Docker container fails to start**
-  - **Solution**: Ensure Docker is properly configured and running. Check Docker logs with:
-    ```bash
-    docker logs <container_name>
-    ```
+- **Docker Container Fails to Start:**  
+  Ensure Docker is properly configured. Check logs with:
+  ```bash
+  docker logs <container_name>
+  ```
 
-- **Issue: Missing dependencies during installation**
-  - **Solution**: Ensure all dependencies in `requirements.txt` are installed. Run:
-    ```bash
-    pip install -r requirements.txt
-    ```
+- **Missing Dependencies:**  
+  Ensure all dependencies in `requirements.txt` are installed:
+  ```bash
+  pip install -r requirements.txt
+  ```
 
-- **Issue: API key not loading**
-  - **Solution**: Ensure the `.env` file is in the correct directory and the key is correctly formatted. Use the `load_dotenv()` function to load the API key.
+- **API Key Not Loading:**  
+  Ensure the `.env` file is in the correct directory and the
+
+ key is correctly formatted. Use `load_dotenv()` to load the key.
+
+- **Model Response Delay:**  
+  Ensure that the Docker container has adequate resources (memory/CPU). Monitor system performance with:
+  ```bash
+  docker stats
+  ```
+
+---
+
+## Validation
+
+### Step 1: Verify Mistral AI Installation
+To ensure Mistral AI is properly installed, run the following command to test if the model is accessible:
+```bash
+python -c "from langchain_mistralai.chat_models import ChatMistralAI; model = ChatMistralAI(model='open-mistral-7b'); print(model)"
+```
+
+If the command returns a model object without errors, the installation is successful.
+
+### Step 2: Run a Test Query
+To further validate, run a simple test query:
+```python
+query = "What is the capital of France?"
+response, source = query_rag(query)
+print(response)
+```
+If the response is generated without errors, then the setup is complete.
+
+---
+
+## Security Considerations
+
+### API Key Security:
+It’s essential to store your API keys securely. Here are some best practices:
+1. Use environment variables (as shown with `dotenv` in the configuration section).
+2. Encrypt your `.env` files if possible or store them in secure vaults for production environments.
+3. Always use HTTPS when transmitting API keys or other sensitive data.
+
+### Docker Security:
+1. Limit container permissions using Docker's user namespaces.
+2. Run containers with the least privilege principle.
+3. Regularly update Docker images to ensure vulnerabilities are patched.
+
+---
+
+## Version Control and Contributions
+
+### Versioning:
+Ensure to specify the version of the software you are working with. You can view the current version with:
+```bash
+git describe --tags
+```
+
+### Contributing:
+To contribute to the project, follow these guidelines:
+1. Fork the repository.
+2. Create a new branch for your feature or fix.
+3. Write tests for any new functionality.
+4. Submit a pull request describing your changes.
+5. Ensure your code adheres to the project's coding standards and passes all tests.
+
+### Issue Tracking:
+If you encounter any bugs or have feature requests, please create an issue on the GitHub repository. Make sure to provide detailed information for effective issue resolution.
 
 ---
