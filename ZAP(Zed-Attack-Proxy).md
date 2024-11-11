@@ -97,9 +97,10 @@ Fig 4: Home page of Chrome
 ![Screenshot 2024-10-06 223837](https://github.com/user-attachments/assets/51fd24d3-2281-442d-ae3e-7f2657213b57)
 Fig 5: Search Network settings inside Chrome browser
 
-* Chose the manual proxy configuration option.
+* Choose the manual proxy configuration option.
 * Set the HTTP Proxy to 127.0.0.1 and the Port to 8080.
 ![Screenshot 2024-10-06 224207](https://github.com/user-attachments/assets/6e1d365f-c3d1-4281-ae26-c3316b6b207c)
+
 Fig 6: Open Connection Settings inside Chrome browser
 
 * Check the option to use this proxy for all protocols.
