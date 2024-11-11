@@ -51,11 +51,11 @@ Fig 1: Home page of Zed Attack Proxy
 
 Sections of the interface
 
-*Sites Pane (Top Left): A tree structure of every website you visit is displayed here. ZAP will add the requested domains and URLs to this list as you navigate.
+* Sites Pane (Top Left): A tree structure of every website you visit is displayed here. ZAP will add the requested domains and URLs to this list as you navigate.
 * History Pane (Bottom Left): Every request and response, including headers and contents, is logged in this window. For more investigation, you can examine each request separately.
 * Request/Response Tabs (Right Panel): The headers, body, and parameters of a request are shown here when you choose it from the History window. It enables you to examine or alter the traffic.
 *  Spider and Active Scan: We'll go into more depth later, but these programs automatically crawl and scan webpages for vulnerabilities.
-** Click on the Tools menu and choose Options
+ Click on the Tools menu and choose Options
 ![Screenshot 2024-10-06 222912](https://github.com/user-attachments/assets/0d345f16-023d-407c-a224-2515f1c2fd76)
 * Under the Local Proxy settings, ensure that the default proxy port is set (e.g., 8080). You can change this if needed
 ![Screenshot 2024-10-06 223154](https://github.com/user-attachments/assets/f2fcad92-4d47-41d9-8b33-ec6760655aab)
