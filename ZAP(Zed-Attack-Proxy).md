@@ -109,8 +109,11 @@ Fig 6: Open Connection Settings inside Chrome browser
 ### Step 3: Test the Proxy Setup
 * In your browser, visit a simple website (e.g., http://testphp.vulnweb.com/)
 ![Screenshot 2024-10-06 224357](https://github.com/user-attachments/assets/4ad36040-4da6-48b5-a7a2-3c7abeb75e03)
+Fig 7: Opening Example website (http://testphp.vulnweb.com/) to test the vulnerabilities inside the Chrome 
+
 * In ZAP, you should see the traffic captured in the Sites or History tab
 ![Screenshot 2024-10-06 224427](https://github.com/user-attachments/assets/f3081438-dcc4-4743-aa49-9e6b7b534080)
+Fig 8: Traffic of the website inside the ZAP tool
 
 ## **Implementation**
 ### Step 1: Scanning a Target Website
