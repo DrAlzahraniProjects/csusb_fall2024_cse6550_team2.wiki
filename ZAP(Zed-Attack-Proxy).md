@@ -93,9 +93,7 @@ This configuration (127.0.0.1:8080) is important in OWASP ZAP for several reason
 ![Screenshot 2024-10-06 223635](https://github.com/user-attachments/assets/729f01a6-55d4-488f-b031-8f36016886e7)
 Fig 4: Home page of Chrome
 
-* Check the system settings
-![Screenshot 2024-10-06 223822](https://github.com/user-attachments/assets/80788cc5-11b8-416a-b2ef-ff37f4e8767c)
-* Open the computer's proxy settings
+* Check the system settings and click on Settings.
 ![Screenshot 2024-10-06 223837](https://github.com/user-attachments/assets/51fd24d3-2281-442d-ae3e-7f2657213b57)
 * Set the HTTP Proxy to 127.0.0.1 and the Port to 8080
 ![Screenshot 2024-10-06 224207](https://github.com/user-attachments/assets/6e1d365f-c3d1-4281-ae26-c3316b6b207c)
