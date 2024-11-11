@@ -47,7 +47,7 @@ Proxy Interception: Fundamentally, ZAP serves as an intercepting proxy. In other
 ### Step 1: Set Up ZAP Proxy
 * Open ZAP on your machine
 ![Screenshot 2024-10-06 222813](https://github.com/user-attachments/assets/91119275-4cf5-4e69-b405-8e686530df4d)
-Fig 1: Home page of Zed Attack Proxy
+##Fig 1: Home page of Zed Attack Proxy
 
 Sections of the interface
 
