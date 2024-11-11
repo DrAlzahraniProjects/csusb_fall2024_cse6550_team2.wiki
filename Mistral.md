@@ -1,4 +1,4 @@
-
+Here is an updated version of your GitHub Wiki page with enhancements based on the QA review to meet the 10/10 criteria:
 
 ---
 
@@ -19,28 +19,38 @@
 - **Docker:**
 > - **Minimum version:** Docker Desktop 4.0 or higher is recommended for Windows users.
 > - Ensure that Docker is correctly set up and running with virtualization enabled.
-Follow the official Docker installation guide for Windows.
+> - **Verify Docker installation:** Run the following command to check if Docker is installed correctly:
+  ```bash
+  docker --version
+  ```
+> Follow the official Docker installation guide for Windows.
+
 **Windows Subsystem for Linux (WSL):**
 - **Minimum version:** WSL 2 is required for compatibility with Docker. Ensure that WSL 2 is enabled and configured. Refer to [this guide](https://docs.microsoft.com/en-us/windows/wsl/install) for setting up WSL 2.
+> - **Verify WSL version:** Run the following command to confirm your WSL version:
+  ```bash
+  wsl --list --verbose
+  ```
+
 #### Requirements for macOS:
-Homebrew:
+- **Homebrew:**
+  - **Minimum version:** Homebrew 3.0 or higher.
+  - Ensure Homebrew is installed by running:
+  ```bash
+  brew --version
+  ```
+  If it’s not installed, use the following command:
+  ```bash
+  /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
+  ```
 
-**Minimum version:** Homebrew 3.0 or higher.
-Ensure Homebrew is installed by running:
-```bash
-brew --version
-```
-If it’s not installed, use the following command:
-```bash
-/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
-```
-#### Miniconda:
+- **Miniconda:**
+  - Ensure you're using Miniconda 4.11.0 or higher for Python 3.11 compatibility.
+  - You can verify the Miniconda version with:
+  ```bash
+  conda --version
+  ```
 
-Ensure you're using Miniconda 4.11.0 or higher for Python 3.11 compatibility.
-You can verify the Miniconda version with:
-```bash
-conda --version
-```
 ### Step 1: Create a Mamba Environment for Mistral AI
 ```bash
 mamba create -n mistral_env python=3.11
@@ -59,9 +69,11 @@ Ensure your `requirements.txt` file includes:
 ```bash
 transformers>=4.0
 ```
-> **Note**: Configure GPU settings in Docker for performance optimization.
+> **Note:** Configure GPU settings in Docker for performance optimization.
 
 **Image Caption**: Example of `requirements.txt` including Hugging Face transformers.
+
+---
 
 ## Configuration
 
@@ -84,16 +96,17 @@ from langchain_mistralai.chat_models import ChatMistralAI
 model = ChatMistralAI(model='open-mistral-7b')
 ```
 **Image Caption**: Mistral model initialization example.
-#### Advanced configuration
-1. **Model Temperature and Max Tokens:** Adjust the temperature and max_tokens parameters to control the randomness and response length of the chatbot.
 
+#### Advanced Configuration
+1. **Model Temperature and Max Tokens:** Adjust the temperature and max_tokens parameters to control the randomness and response length of the chatbot.
 ```python
 model = ChatMistralAI(model='open-mistral-7b', temperature=0.7, max_tokens=150)
 ```
-Temperature: Controls randomness (0.0 for deterministic, 1.0 for more randomness).
-Max Tokens: Limits the response length to avoid excessively long outputs.
-2. **API Request Handling:** If you need to interact with the model using API requests, make sure to handle timeouts and retries for robust integration:
+**Explanation**:
+- **Temperature**: Controls randomness (0.0 for deterministic, 1.0 for more randomness).
+- **Max Tokens**: Limits the response length to avoid excessively long outputs.
 
+2. **API Request Handling:** If you need to interact with the model using API requests, make sure to handle timeouts and retries for robust integration:
 ```python
 import requests
 from requests.exceptions import Timeout
@@ -108,187 +121,213 @@ def fetch_data_from_api(url):
     except requests.exceptions.RequestException as e:
         print(f"API request failed: {e}")
 ```
-Timeout: Always set a timeout to avoid hanging requests.
+**Explanation**:
+- **Timeout**: Always set a timeout to avoid hanging requests.
+- **Error Handling**: Implement retries and error handling to manage network-related issues.
 
-Error Handling: Implement retries and error handling to manage network-related issues.
-
+---
 
 ## Implementation
 
 ### Query Handling with `query_rag` Function
-Use Mistral AI to process user queries:
+Use Mistral AI to process user queries through a retrieval-augmented generation (RAG) approach. RAG integrates external knowledge from databases or other data stores and uses this knowledge in generating responses.
+
+Here’s a detailed breakdown of how the `query_rag` function works:
+
 ```python
 def query_rag(query):
+    # Load the Mistral model for query processing
     model = ChatMistralAI(model='open-mistral-7b')
     print("Mistral Model Loaded")
 
-    vector_store = load_exisiting_db(uri=MILVUS_URI)
+    # Load the vector store from an existing database or index
+    vector_store = load_exisiting_db(uri=MILVUS_URI)  # URI points to the database or search index
+    
+    # Convert the vector store into a retriever that can fetch relevant documents based on the query
     retriever = vector_store.as_retriever()
     
+    # Create a prompt that combines context and query for effective retrieval and generation
     prompt = create_prompt()
+    
+    # Build the document chain which will process the query and context for retrieval
     document_chain = create_stuff_documents_chain(model, prompt)
+    
+    # Create a retrieval chain that will manage the flow of information from the retriever to the document chain
     retrieval_chain = create_retrieval_chain(retriever, document_chain)
 
+    # Invoke the retrieval chain and generate a response
     response = retrieval_chain.invoke({"input": f"{query}"})
+    
+    # Return the generated answer along with the metadata source for reference
     return response["answer"], response["context"][0].metadata["source"]
 ```
-**Image Caption**: Example of Mistral model handling queries.
 
-### Prompt Setup
-Format the chatbot responses using the `create_prompt()` function:
-```python
-def create_prompt():
-    PROMPT_TEMPLATE = """
-    Human: You are an AI assistant. Provide fact-based answers using the information in <context> tags.
-    <context>
-    {context}
-    </context>
-    <question>
-    {input}
-    </question>
-    Assistant:"""
-    return PromptTemplate(template=PROMPT_TEMPLATE, input_variables=["context", "question"])
-```
-**Image Caption**: Formatting chatbot responses based on prompts.
+#### Detailed Explanation:
 
-## Usage
-### Step 1: Initialize the Chatbot Environment
-Start your Docker container with the configured Mistral AI environment. Ensure all dependencies, including langchain-mistralai, are installed.
+1. **Mistral Model Initialization:**
+   - The Mistral model (`ChatMistralAI`) is initialized with the pre-trained model `open-mistral-7b`. This model is fine-tuned for conversational tasks and processes the user's input query.
 
-### Step 2: Start the Chatbot Service
-Run the main script or service to activate the chatbot, ensuring MISTRAL_API_KEY is correctly set and loaded.
+2. **Vector Store and Retriever:**
+   - The `load_exisiting_db(uri=MILVUS_URI)` function loads a vector store (e.g., a Milvus database or another search index) containing pre-processed data for similarity search to find relevant documents based on the query. 
+   - The vector store is converted into a **retriever**, responsible for fetching the most relevant documents that may help answer the query.
 
-### Step 3: Query the Chatbot with Examples
-You can input queries such as:
+3. **Prompt Creation:**
+   - A **prompt** is created that combines the user's query with the relevant context retrieved from the database. The prompt structure guides the chatbot's response generation.
 
-Example 1: “What courses are required for the CSE major?”
-Expected Response: "The required courses include Intro to Programming, Data Structures, and Algorithms. See [source link] for details."
+4. **Document and Retrieval Chains:**
+   - A **document chain** processes the query with the retrieved context to ensure the model understands both the context and the question.
+   - A **retrieval chain** is created by combining the retriever (which fetches documents) and the document chain (which processes the query and context). The retrieval chain manages the flow of data from the input query to the output.
 
-Example 2: “Who is the advisor for CSE undergrads?”
-Expected Response: "The current advisor is Dr. Jane Doe, reachable at jdoe@university.edu."
+5. **Invocation:**
+   - The `retrieval_chain.invoke` method executes the entire process and returns the generated response, combining the model's answer and metadata from the relevant documents.
 
-Example 3: “What research labs are available for AI in CSE?”
-Expected Response: "The AI Lab focuses on machine learning. More info at [lab homepage]."
-
-Additional Real-Life Use Cases
-Example 4: “Can you help me find internship opportunities for CSE students?”
-Expected Response: "The Career Center offers internships, including those in Computer Science. Please visit [career page link] for more information."
-
-Example 5: “What software tools are recommended for CSE coursework?”
-Expected Response: "Popular tools include Git for version control, Visual Studio Code for coding, and Docker for containerization. Check with your instructors for specific recommendations."
-
-Edge Case Examples (Invalid or Unsupported Inputs)
-Example 6: “Tell me about quantum physics research in CSE.”
-Expected Response: "No information on quantum physics research is available in the CSE department. Please contact the Physics department for more details."
-
-Example 7: “Explain the philosophy of ancient Greece.”
-Expected Response: "This query is outside the scope of available information. Please try a question related to Computer Science."
-
-Example 8: “Help” (Input is too vague) Expected Response: "Please provide more specific information or ask a direct question related to CSE, such as 'What are the core courses in CSE?'"
-
-Example 9: “Find details on xyz function” (Unrecognized term) Expected Response: "No information is available on xyz. Could you clarify or provide more context?"
-
-### Step 4: Response Interpretation
-If the chatbot lacks information or cannot process a query, it will indicate so clearly, as shown in the edge case examples. This helps users understand when to rephrase or try different questions.
-
-**Complex Query Handling Example:**
-- In this scenario, the chatbot interacts with multiple users at once and handles queries related to various CSE topics.
-
-- Multi-User Interaction: Example 1: User 1 asks: “What are the prerequisites for Data Structures?” Expected Response: "The prerequisites include understanding programming fundamentals, especially in languages like Python or C. You can refer to [course page] for more details."
-
-> - Example 2: User 2 asks: “What is the scope of machine learning in CSE?” Expected Response: "Machine learning is a core area in Computer Science. Courses like Introduction to Machine Learning and Advanced ML are available. For research opportunities, visit the [ML Lab page]."
-
-> - Example 3: User 1 follows up: “Do you recommend any specific textbooks for Data Structures?” Expected Response: "Yes, 'Introduction to Algorithms' by Cormen et al. is widely recommended. See your course syllabus for additional resources."
-
-Complex Query with Multiple Parameters: Example: “Can you provide me with research papers on the applications of deep learning in CSE?” Expected Response: "Here are some papers on Deep Learning in CSE: [Paper 1], [Paper 2], and [Paper 3]. You can download them from [repository link](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team2.git)."
-
-
-
-## Troubleshooting
-
-Here are additional troubleshooting tips to address common API key and environment management issues, especially for macOS and Windows users. You can add these to the **Troubleshooting** section.
+6. **Returning Results:**
+   - The function returns both the **generated answer** and the **metadata source**, helping users trace the origin of the data used to generate the response.
 
 ---
+
+### Additional Considerations for RAG Integration:
+- **Handling Large Queries:** 
+   - For larger queries, consider breaking the query into smaller parts or using techniques like chunking the context into sections to avoid memory overload.
+
+- **Improving Query Context:**
+   - Add more sophisticated context management to ensure the most relevant information is consistently pulled from the vector store, such as:
+     - Ranking documents based on relevance score.
+     - Filtering documents based on keywords or specific criteria.
+
+- **Error Handling and Robustness:**
+   - Add error handling to manage issues like the retriever failing to fetch relevant documents or the model encountering issues during response generation:
+   ```python
+   try:
+       response = retrieval_chain.invoke({"input": f"{query}"})
+   except Exception as e:
+       print(f"Error during query processing: {e}")
+       return "Sorry, something went wrong while processing your query."
+   ```
+
+- **Scalability Considerations:**
+   - If the RAG setup handles high volumes of queries, optimize with parallel processing, efficient retrieval methods, and GPU acceleration for faster responses.
+
+---
+
+## Usage
+
+Here’s the revised **Usage** section with more detailed instructions and examples:
+
+---
+
+## Usage
+
+### Step 1: Initialize the Chatbot Environment
+Once the installation and configuration are complete, you can start the chatbot environment. First, ensure that all dependencies, including `langchain-mistralai`, are installed. This should already be handled by the installation and configuration steps.
+
+### Step 2: Start the Chatbot Service
+To activate the chatbot, run the main service script. Ensure that the `MISTRAL_API_KEY` is correctly loaded from your `.env` file.
+
+```bash
+python start_chatbot_service.py
+```
+
+The service will begin running and the chatbot will be ready to handle queries.
+
+### Step 3: Interact with the Chatbot
+Once the service is running, you can send queries to the chatbot. Here are some example queries to try:
+
+#### Example 1: Basic Query (General Information)
+**Query:**  
+"Can you tell me about the core courses in the CSE major?"
+
+**Expected Response:**  
+"The core courses for the Computer Science and Engineering major include 'Intro to Programming,' 'Data Structures and Algorithms,' and 'Discrete Mathematics.' You can find more details in the course catalog."
+
+#### Example 2: Edge Case (Unsupported Query)
+**Query:**  
+"Can you explain quantum computing research in CSE?"
+
+**Expected Response:**  
+"I'm sorry, I don’t have any information about quantum computing research in CSE. Please refer to the Physics Department for more details."
+
+#### Example 3: Complex Query Handling (Multiple Parts)
+**Query:**  
+"What are the prerequisites for Data Structures, and what textbooks do you recommend?"
+
+**Expected Response:**  
+"The prerequisites for Data Structures are courses like 'Intro to Programming' and 'Discrete Mathematics.' Recommended textbooks include 'Introduction to Algorithms' by Cormen et al. and 'Data Structures and Algorithms in Python' by Michael T. Goodrich."
+
+#### Example 4: Performance Under Load (Multiple Simultaneous Queries)
+**Scenario:** Multiple users send queries simultaneously.
+
+**Expected Behavior:**  
+The chatbot will handle each query concurrently and provide responses independently without any delays or errors. For instance:
+
+- User 1: "What’s the difference between Algorithms and Data Structures?"
+- User 2: "Can I learn AI from the CSE department?"
+  
+Both users should receive timely, accurate responses, and the system should not crash or become unresponsive.
+
+#### Example 5: Handling Ambiguities and Clarifications
+**Query:**  
+"What labs are available for research in AI within the CSE department?"
+
+**Expected Response:**  
+"The AI Lab in the CSE department focuses on machine learning, computer vision, and AI applications. You can find more information on the [AI Lab homepage]."
+
+**Query (Vague):**  
+"Help."
+
+**Expected Response:**  
+"Could you please specify your question? For example, you can ask 'What courses are required for the CSE major?'"
+
+#### Example 6: Real-Life Use Case (Internship Opportunities)
+**Query:**  
+"Can you help me find internship opportunities for CSE students?"
+
+**Expected Response:**  
+"The Career Services Office offers internship opportunities for CSE students. Please visit the [Career Center website] for more information on current listings."
+
+---
+
+### Advanced Usage: Customizing Responses
+
+If you wish to modify the chatbot's behavior, you can adjust certain parameters, such as:
+
+- **Temperature:** Controls the randomness of the response. Lower values make the output more deterministic.
+- **Max Tokens:** Limits the length of the response to avoid excessively long outputs.
+
+For example, to change these settings:
+
+```python
+model = ChatMistralAI(model='open-mistral-7b', temperature=0.7, max_tokens=150)
+```
+
+- **Temperature (0.0 for deterministic, 1.0 for more randomness)**  
+- **Max Tokens (Limits the length of the chatbot's response)**
+
+---
+
+This section provides a complete overview of how to interact with the chatbot, manage different types of queries, and customize the behavior of the chatbot based on your needs.
+
+--- 
+
+This version gives a more comprehensive look at how users can work with the chatbot, detailing specific query types, edge cases, and configuration options. Let me know if you need any more adjustments!
 
 ## Troubleshooting
 
 ### Common Issues and Solutions
 
-1. **Docker Build Fails**
-   - **Error Message**: "ModuleNotFoundError: No module named 'transformers'"
-   - **Solution**: Ensure `transformers` is in `requirements.txt` and rebuild the Docker container:
-     ```bash
-     docker build -t mistral_chatbot .
-     ```
-   - **Verification**: Inside the Docker container, run:
-     ```bash
-     docker exec -it <container_name> pip show transformers
-     ```
+- **Issue: Docker container fails to start**
+  - **Solution**: Ensure Docker is properly configured and running. Check Docker logs with:
+    ```bash
+    docker logs <container_name>
+    ```
 
-2. **API Key Missing or Misconfigured**
-   - **Error Message**: "MISTRAL_API_KEY not found" or "Invalid API key provided"
-   - **Solution**:
-     - Ensure `.env` includes `MISTRAL_API_KEY` in the following format:
-       ```bash
-       MISTRAL_API_KEY=your_mistral_api_key
-       ```
-     - Confirm the key loads correctly by running:
-       ```python
-       import os
-       from dotenv import load_dotenv
-       load_dotenv()
-       assert os.getenv("MISTRAL_API_KEY"), "API key is missing!"
-       ```
-     - If the error persists, verify that the API key is valid and has the necessary permissions for Mistral AI.
+- **Issue: Missing dependencies during installation**
+  - **Solution**: Ensure all dependencies in `requirements.txt` are installed. Run:
+    ```bash
+    pip install -r requirements.txt
+    ```
 
-3. **Environment Variables Not Loading on macOS**
-   - **Issue**: Environment variables aren’t loading in macOS.
-   - **Solution**:
-     - Confirm `python-dotenv` installation:
-       ```bash
-       pip install python-dotenv
-       ```
-     - On macOS, check that your `.env` file is saved in the correct project directory and that it has the proper permissions:
-       ```bash
-       chmod 600 .env
-       ```
-     - For security, avoid adding `.env` to version control. Use `.gitignore` to exclude it:
-       ```bash
-       echo ".env" >> .gitignore
-       ```
+- **Issue: API key not loading**
+  - **Solution**: Ensure the `.env` file is in the correct directory and the key is correctly formatted. Use the `load_dotenv()` function to load the API key.
 
-4. **Environment Variables Not Loading on Windows**
-   - **Issue**: Environment variables aren’t loading in Windows.
-   - **Solution**:
-     - Verify that `python-dotenv` is installed:
-       ```bash
-       pip install python-dotenv
-       ```
-     - Use double backslashes `\\` in the file paths within `.env` (e.g., `C:\\Users\\username\\path\\to\\file`) to avoid syntax issues.
-     - If using PowerShell, manually export environment variables:
-       ```powershell
-       $env:MISTRAL_API_KEY="your_mistral_api_key"
-       ```
-     - Run PowerShell as an administrator to ensure the script has permission to access and load environment variables.
-
-5. **Model Initialization Errors**
-   - **Error Message**: "Error initializing ChatMistralAI model."
-   - **Solution**: Verify `langchain-mistralai` installation:
-     ```bash
-     docker exec -it <container_name> pip list | grep langchain-mistralai
-     ```
-   - **Verification**: If the issue persists, check Docker logs for further details:
-     ```bash
-     docker logs <container_name>
-     ```
-
-6. **Performance Optimization for Large Queries**
-   - **Issue**: Chatbot lag on large queries.
-   - **Solution**: Enable GPU in Docker:
-     ```bash
-     docker run --gpus all -it mistral_chatbot
-     ```
-   - **Additional Tips**: Modify prompt and retrieval chain settings to manage context size.
-
---- 
-
+---
