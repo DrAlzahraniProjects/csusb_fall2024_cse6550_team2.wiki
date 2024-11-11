@@ -59,9 +59,11 @@ Sections of the interface
  Click on the Tools menu and choose Options
 ![Screenshot 2024-10-06 222912](https://github.com/user-attachments/assets/0d345f16-023d-407c-a224-2515f1c2fd76)
 Fig 2: Open Tools menu and choose Options
+
  Under the Local Proxy settings, ensure that the default proxy port is set (e.g., 8080). You can change this if needed
 ![Screenshot 2024-10-06 223154](https://github.com/user-attachments/assets/f2fcad92-4d47-41d9-8b33-ec6760655aab)
 Fig 3: Options of ZAP tool
+
  Take note of the proxy IP (usually 127.0.0.1) and port
 ##
 ### Step 2: Configure Your Browser to Use ZAP as a Proxy
