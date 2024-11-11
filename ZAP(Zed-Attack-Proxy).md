@@ -43,6 +43,7 @@ ZAP, or "Zed Attack Proxy," is an open-source web application security scanner d
      * Port: 8080
 
 ## **Configuration**
+## Proxy Interception: Fundamentally, ZAP serves as an intercepting proxy. In other words, ZAP intercepts and examines all HTTP/S communication while positioned in between the browser and the web application. If you set up ZAP as your browser's proxy, ZAP will track, examine, and even alter requests and answers in real time. Proxy Setup: “Configure ZAP to act as a proxy between your browser and the web application. In ZAP’s settings, assign 127.0.0.1 as the address and 8080 as the port. This intercepts web traffic for analysis.” SSL Configuration: Briefly cover SSL setup to enable secure traffic interception, especially useful for testing HTTPS sites
 ### Step 1: Set Up ZAP Proxy
 * Open ZAP on your machine
 ![Screenshot 2024-10-06 222813](https://github.com/user-attachments/assets/91119275-4cf5-4e69-b405-8e686530df4d)
