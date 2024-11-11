@@ -91,6 +91,8 @@ This configuration (127.0.0.1:8080) is important in OWASP ZAP for several reason
 ### Step 2: Configure Your Browser to Use ZAP as a Proxy
 * Open chrome and go to settings
 ![Screenshot 2024-10-06 223635](https://github.com/user-attachments/assets/729f01a6-55d4-488f-b031-8f36016886e7)
+Fig 4: Home page of Chrome
+
 * Check the system settings
 ![Screenshot 2024-10-06 223822](https://github.com/user-attachments/assets/80788cc5-11b8-416a-b2ef-ff37f4e8767c)
 * Open the computer's proxy settings
