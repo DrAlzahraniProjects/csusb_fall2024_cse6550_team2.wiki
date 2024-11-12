@@ -168,7 +168,7 @@ To check for typical vulnerabilities, ZAP will send the server specially constru
    * ZAP will perform vulnerability tests on the website
     ![Screenshot 2024-10-06 225435](https://github.com/user-attachments/assets/b2cce54d-df3e-4a42-b7de-97cc011306bc)
     Fig 13: Zap performing vulnerabilities test
-### Step2:Review the Results
+### Step 2: Review the Results
 * Vulnerability Severity Levels: As the scan progresses, vulnerabilities will appear in the Alerts tab, categorized by severity: low, medium, high, and critical. Each alert can be clicked for more detailed information, including the method of discovery and suggested corrective actions.
 * Customizing the Scan Policy: You can customize the scan policy by enabling or disabling specific attack types. This feature is useful when testing specific areas of the web application.
 * Alert Details: Each alert provides detailed information, including the risk level and potential exploitations.
@@ -193,8 +193,16 @@ To check for typical vulnerabilities, ZAP will send the server specially constru
    * After scanning, go to Reports > Generate Report
    * Choose the format (HTML, XML) and location to save the file
     ![Screenshot 2024-10-06 225805](https://github.com/user-attachments/assets/c66b2d75-9480-4e00-ab78-1e824e2f5ed9)
+     Fig 17: This figure shows the Report File formate i.e; .html
 * Review Alerts
    * ZAP will categorize the vulnerabilities found (e.g., XSS, SQL Injection) under the Alerts tab. Each alert has detailed descriptions and recommended fixes
+    ![Screenshot 2024-11-11 170948](https://github.com/user-attachments/assets/38a2e34b-b4bc-48ac-8ff4-4af828899a21)
+     Fig 18: The summery of the alerts in side the report
+    ![Screenshot 2024-11-11 171011](https://github.com/user-attachments/assets/5178a55e-31f3-4825-822d-5d925dc3ffa2)
+     Fig 19: The fig represents the types of alerts, Risk level and no of instances
+    ![Screenshot 2024-11-11 171035](https://github.com/user-attachments/assets/e7c2b0ee-a8ca-4a7e-aee6-d858e9dc3b60)
+     Fig 20: The fig represents the alert Missing click-jacking header.
+
 
 ---
 
