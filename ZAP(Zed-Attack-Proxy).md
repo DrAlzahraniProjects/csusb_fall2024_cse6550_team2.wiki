@@ -134,7 +134,34 @@ Active Scan:
 
 Spidering:
 * To find every resource on a web application, ZAP's spider crawler is utilized. It builds a sitemap by methodically visiting each link on the target website. Spidering is helpful for locating obscure or unknown pages that may be at risk.
-
+1. Clone the GitHub Repository Clone the project repository and navigate to the project directory:
+##
+  git clone https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team2.git
+  cd csusb_fall2024_cse6550_team2
+2. Pull the ZAP Docker Images Pull the ZAP Docker images from both GitHub Container Registry and Docker Hub:
+##
+docker pull ghcr.io/zaproxy/zaproxy:stable
+docker pull zaproxy/zap-stable
+3. Build the Application Docker Image Build the Docker image for the application:
+##
+docker build -t team2-app .
+4. Run the Application Start the application with the necessary environment settings:
+##
+docker run --env-file .env -p 5003:5003 -p 6003:6003 team2-app
+This command launches the application on http://localhost:5003/team2/.
+5.Run the ZAP Scan
+  * Open a new terminal window and execute the following ZAP scan command:
+docker run -v D:\csusb_fall2024_cse6550_team2:/zap/wrk -t zaproxy/zap-stable zap-full-scan.py -t http://host.docker.internal:5003/team2/ -r /zap/wrk/zap_report.html
+  * Explanation of the Command:
+     * -v D:\csusb_fall2024_cse6550_team2:/zap/wrk: Maps your local directory to the ZAP container so the report is saved on your local machine.
+     * -t http://host.docker.internal:5003/team2/: Targets the application URL for the scan.
+     * -r /zap/wrk/zap_report.html: Specifies where the report will be saved.
+     ![Screenshot 2024-11-11 233737](https://github.com/user-attachments/assets/2f71fc06-32e1-4baa-bcbd-c049430776ea)
+6.Review the ZAP Report
+   * After the scan completes, locate the zap_report.html file in your directory:
+##
+    D:\csusb_fall2024_cse6550_team3\zap_report.html
+   * Open this file in a browser to review any identified security issues.
 
 ## **Usage**
 * This section walks you through sample tests with ZAP, from simple proxy setups to complete security assessments.”
