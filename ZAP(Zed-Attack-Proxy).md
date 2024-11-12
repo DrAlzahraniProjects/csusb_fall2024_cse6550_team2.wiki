@@ -117,15 +117,9 @@ Fig 8: Traffic of the website inside the ZAP tool
 
 ## **Implementation**
 * Active vs. Passive Scanning: Briefly outline the scenarios and purposes for each type of scan. For instance, passive scanning is useful for initial analysis, while active scanning is suited for more in-depth testing.
-
-* Automated Scanning Workflow:
-1. Perform a passive scan.
-2. Review any initial findings.
-3. Set up rules and triggers.
-4.Conduct an active scan.
-5.Generate a report and analyze the results.
-
+* Automated Scanning Workflow:"1) Perform a passive scan.2) Review any initial findings.3) Set up rules and triggers.4) Conduct an active scan.5)Generate a report and analyze the results.
 * Sample Workflow: Provide an example scan command and anticipated output, such as zap-cli --active-scan <target_url>. Include a brief explanation of each section of the output.
+### Automated Scanning
 ### Step 1: Scanning a Target Website
 * Spider the website
    * In ZAP, enter the URL of the website you want to scan in the URL to Attack field at the top
