@@ -158,6 +158,7 @@ This command launches the application on http://localhost:5003/team2/.
 ##
 
 docker run -v D:\csusb_fall2024_cse6550_team2:/zap/wrk -t zaproxy/zap-stable zap-full-scan.py -t http://host.docker.internal:5003/team2/ -r /zap/wrk/zap_report.html
+##
   * Explanation of the Command:
 ##
      * -v D:\csusb_fall2024_cse6550_team2:/zap/wrk: Maps your local directory to the ZAP container so the report is saved on your local machine.
