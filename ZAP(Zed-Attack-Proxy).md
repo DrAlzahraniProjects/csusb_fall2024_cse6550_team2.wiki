@@ -174,9 +174,21 @@ To check for typical vulnerabilities, ZAP will send the server specially constru
 * Alert Details: Each alert provides detailed information, including the risk level and potential exploitations.
    * As ZAP scans, it will log any security issues in the Alerts tab.
    * You can view detailed information about each alert, including risk levels and possible exploitations
-    ![Screenshot 2024-10-06 225640](https://github.com/user-attachments/assets/0a9ee8ab-5ef8-482c-83ef-2a91b6d779ff)
+    ![Screenshot 2024-11-11 164643](https://github.com/user-attachments/assets/6115d467-cd79-453c-91a0-8e01203e6272)
+    Fig 14: Viewing Alerts of the website inside ZAP tool
 
-### Step 2: Saving and Analyzing Reports
+### Step 3:Authentication and Session Handling
+   * Authentication Setup : Authentication is required for many online applications, and ZAP can be configured to handle authenticated sessions.
+   1. Context Management: ZAP uses Contexts to manage various aspects of a website, including login and logout mechanisms. To set up authentication, right-click on a site in the Sites pane and select Include in Context.
+   ![Screenshot 2024-11-11 164034](https://github.com/user-attachments/assets/3bb37447-b413-44de-b3dc-0cf874e25c9a)
+    Fig 15: Figure shows the context management setup
+
+   2. Configure Authentication:
+   * In the Context settings, you can specify login URLs, session management methods, and parameters that indicate a logged-in session.
+   * You can even script custom login mechanisms using ZAP's built-in scripting interface.
+    ![Screenshot 2024-11-11 170353](https://github.com/user-attachments/assets/004dc60e-372c-413c-9cef-8881ae584574)
+    Fig 16: This figure shows Context settings, you can specify login URLs, session management methods, and parameters that indicate a logged-in session
+### Saving and Analyzing Reports
 * Generate a report:
    * After scanning, go to Reports > Generate Report
    * Choose the format (HTML, XML) and location to save the file
