@@ -134,14 +134,14 @@ Active Scan:
 
 Spidering:
 * To find every resource on a web application, ZAP's spider crawler is utilized. It builds a sitemap by methodically visiting each link on the target website. Spidering is helpful for locating obscure or unknown pages that may be at risk.
-* 1. Clone the GitHub Repository Clone the project repository and navigate to the project directory:
 ##
-
+1. Clone the GitHub Repository Clone the project repository and navigate to the project directory:
+##
   git clone https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team2.git
   cd csusb_fall2024_cse6550_team2
+##
 2. Pull the ZAP Docker Images Pull the ZAP Docker images from both GitHub Container Registry and Docker Hub:
 ##
-
 docker pull ghcr.io/zaproxy/zaproxy:stable
 docker pull zaproxy/zap-stable
 3. Build the Application Docker Image Build the Docker image for the application:
@@ -150,14 +150,13 @@ docker pull zaproxy/zap-stable
 docker build -t team2-app .
 4. Run the Application Start the application with the necessary environment settings:
 ##
-
 docker run --env-file .env -p 5003:5003 -p 6003:6003 team2-app
 This command launches the application on http://localhost:5003/team2/.
+##
 5.Run the ZAP Scan
   * Open a new terminal window and execute the following ZAP scan command:
 ##
-
-docker run -v D:\csusb_fall2024_cse6550_team2:/zap/wrk -t zaproxy/zap-stable zap-full-scan.py -t http://host.docker.internal:5003/team2/ -r /zap/wrk/zap_report.html
+    docker run -v D:\csusb_fall2024_cse6550_team2:/zap/wrk -t zaproxy/zap-stable zap-full-scan.py -t http://host.docker.internal:5003/team2/ -r /zap/wrk/zap_report.html
 ##
   * Explanation of the Command:
 ##
