@@ -124,6 +124,7 @@ Fig 8: Traffic of the website inside the ZAP tool
 3. Set up rules and triggers.
 4.Conduct an active scan.
 5.Generate a report and analyze the results.
+
 * Sample Workflow: Provide an example scan command and anticipated output, such as zap-cli --active-scan <target_url>. Include a brief explanation of each section of the output.
 ### Step 1: Scanning a Target Website
 * Spider the website
