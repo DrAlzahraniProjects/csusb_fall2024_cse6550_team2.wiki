@@ -148,16 +148,30 @@ To find every page and link on a website, ZAP's Spider tool crawls it. When mapp
 
    * ZAP will crawl the site and find all accessible pages
      ![Screenshot 2024-10-06 225132](https://github.com/user-attachments/assets/2d8bd7eb-cea9-49fe-b0bc-676839fcdee9)
-     Fig 10: Pages that are accessible to check vulnerabilities in ZAP tool
+      Fig 10: Pages that are accessible to check vulnerabilities in ZAP tool
 
-   * On Spider bar we can see the following
+   * Configure the Spider:
+     * In the Sites pane, right-click on the website you want to spider and choose Attack > Spider Site.
+     * In the Spider configuration, choose the scope (domains and subdomains) and hit Start. On Spider tab we can see the following.
      ![Screenshot 2024-10-06 225039](https://github.com/user-attachments/assets/88a53a57-de16-432c-9806-057ec0161cc0)
-* Perform Active Scanning
-   * After the spider has completed, click on the + symbol and select Active Scan
+     Fig 11: Performing Spidering Operation
+     * As the Spider runs, you’ll see new URLs appear in the Sites pane, indicating that they’ve been discovered. ZAP can also discover hidden or hard- 
+       to-find pages.
+   * Perform Active Scanning
+   ZAP's most effective technique for identifying security flaws, such as SQL Injection, XSS, insecure cookies, and more, is Active Scanning. Initiating a Scan:
+    * After manually browsing the website or spidering it, right-click on it in the Sites pane and choose Attack > Active Scan.
+To check for typical vulnerabilities, ZAP will send the server specially constructed queries.
+    * After the spider has completed, click on the + symbol and select Active Scan
     ![Screenshot 2024-10-06 225359](https://github.com/user-attachments/assets/6e2b5db2-7a9f-498c-9aff-3f15b065d7e6)
+    Fig 12: This shows Performing active scanning
+
    * ZAP will perform vulnerability tests on the website
     ![Screenshot 2024-10-06 225435](https://github.com/user-attachments/assets/b2cce54d-df3e-4a42-b7de-97cc011306bc)
-* Review the Results
+    Fig 13: Zap performing vulnerabilities test
+### Step2:Review the Results
+* Vulnerability Severity Levels: As the scan progresses, vulnerabilities will appear in the Alerts tab, categorized by severity: low, medium, high, and critical. Each alert can be clicked for more detailed information, including the method of discovery and suggested corrective actions.
+* Customizing the Scan Policy: You can customize the scan policy by enabling or disabling specific attack types. This feature is useful when testing specific areas of the web application.
+* Alert Details: Each alert provides detailed information, including the risk level and potential exploitations.
    * As ZAP scans, it will log any security issues in the Alerts tab.
    * You can view detailed information about each alert, including risk levels and possible exploitations
     ![Screenshot 2024-10-06 225732](https://github.com/user-attachments/assets/ea3c74bf-e9d5-412e-8431-5cb675422dcd)
