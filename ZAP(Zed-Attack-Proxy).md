@@ -174,7 +174,7 @@ To check for typical vulnerabilities, ZAP will send the server specially constru
 * Alert Details: Each alert provides detailed information, including the risk level and potential exploitations.
    * As ZAP scans, it will log any security issues in the Alerts tab.
    * You can view detailed information about each alert, including risk levels and possible exploitations
-    ![Screenshot 2024-10-06 225732](https://github.com/user-attachments/assets/ea3c74bf-e9d5-412e-8431-5cb675422dcd)
+    ![Screenshot 2024-10-06 225640](https://github.com/user-attachments/assets/0a9ee8ab-5ef8-482c-83ef-2a91b6d779ff)
 
 ### Step 2: Saving and Analyzing Reports
 * Generate a report:
