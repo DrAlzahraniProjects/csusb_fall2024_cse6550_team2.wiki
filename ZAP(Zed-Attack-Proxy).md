@@ -135,6 +135,7 @@ Active Scan:
 Spidering:
 * To find every resource on a web application, ZAP's spider crawler is utilized. It builds a sitemap by methodically visiting each link on the target website. Spidering is helpful for locating obscure or unknown pages that may be at risk.
 
+
 ## **Usage**
 * This section walks you through sample tests with ZAP, from simple proxy setups to complete security assessments.”
 * Login Session Handling: "To test a login-protected page, use ZAP's session handling features to ensure all pages, even those requiring login, are covered. Go to Options > Session Management and enter session cookies manually or through browser plugins.”
