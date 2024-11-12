@@ -59,7 +59,7 @@ Copilot Chat offers AI-assisted coding support within Visual Studio Code, provid
 ![Group 24](https://github.com/user-attachments/assets/abf0854b-a154-4772-99bb-6c32751d85d4)
 - Enable **Copilot Chat** from the extension’s settings.
 ![Group 19 (1)](https://github.com/user-attachments/assets/9e230cfb-5160-499c-9360-b633a53a7f51)
-- Use the chat window to ask coding-related questions, get suggestions, or/ debug your code.
+- Use the chat window to ask coding-related questions, get suggestions, or debug your code.
 ![Group 20](https://github.com/user-attachments/assets/2b7a4685-1c0e-4c05-a533-dfaba87c1483)
 
 **Use Cases:**
@@ -68,7 +68,7 @@ Copilot Chat offers AI-assisted coding support within Visual Studio Code, provid
 
 **Best For:**
 - Manually review AI-suggested code, especially for security-sensitive tasks.
-- Use Copilot as a learning tool but validate AI-generated code rigorously.
+- Leverage Copilot as a learning aid but rigorously validate any AI-generated code, especially in critical sections.
 - Adjust settings to suit team workflows and avoid reliance on AI for critical code sections.
 
 
