@@ -120,6 +120,21 @@ Fig 8: Traffic of the website inside the ZAP tool
 * Automated Scanning Workflow:"1) Perform a passive scan.2) Review any initial findings.3) Set up rules and triggers.4) Conduct an active scan.5)Generate a report and analyze the results.
 * Sample Workflow: Provide an example scan command and anticipated output, such as zap-cli --active-scan <target_url>. Include a brief explanation of each section of the output.
 ### Automated Scanning
+* ZAP offers a range of automated scanning capabilities, including spidering, active scanning, and passive scanning. These tools allow users to perform security assessments efficiently and effectively.
+
+Passive Scan:
+* The passive scanner operates without modifying or interacting with the application; it inspects requests and responses as they pass through the proxy.
+* Since it doesn’t send additional traffic to the server, passive scanning is well-suited for production environments.
+* Common issues detected by passive scanning include information leakage, weak SSL/TLS configurations, and missing security headers.
+
+Active Scan:
+* The active scanner sends additional requests to the target web application to identify vulnerabilities.
+* Active scanning should be used cautiously, particularly on production systems, as it can be intrusive.
+* Certain web application functionalities may be disrupted during an active scan.
+
+Spidering:
+* To find every resource on a web application, ZAP's spider crawler is utilized. It builds a sitemap by methodically visiting each link on the target website. Spidering is helpful for locating obscure or unknown pages that may be at risk.
+
 ### Step 1: Scanning a Target Website
 * Spider the website
    * In ZAP, enter the URL of the website you want to scan in the URL to Attack field at the top
