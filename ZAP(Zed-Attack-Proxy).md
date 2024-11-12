@@ -136,14 +136,15 @@ Spidering:
 * To find every resource on a web application, ZAP's spider crawler is utilized. It builds a sitemap by methodically visiting each link on the target website. Spidering is helpful for locating obscure or unknown pages that may be at risk.
 
 1. Clone the GitHub Repository Clone the project repository and navigate to the project directory:
+
     git clone https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team2.git
     cd csusb_fall2024_cse6550_team2
-##
+
 2. Pull the ZAP Docker Images Pull the ZAP Docker images from both GitHub Container Registry and Docker Hub:
-##
+
     docker pull ghcr.io/zaproxy/zaproxy:stable
     docker pull zaproxy/zap-stable
-##
+
 3. Build the Application Docker Image Build the Docker image for the application:
 ##
     docker build -t team2-app .
