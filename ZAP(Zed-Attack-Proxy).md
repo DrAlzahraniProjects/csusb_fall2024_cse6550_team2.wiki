@@ -135,12 +135,21 @@ Active Scan:
 Spidering:
 * To find every resource on a web application, ZAP's spider crawler is utilized. It builds a sitemap by methodically visiting each link on the target website. Spidering is helpful for locating obscure or unknown pages that may be at risk.
 
+## **Usage**
+* This section walks you through sample tests with ZAP, from simple proxy setups to complete security assessments.”
+* Login Session Handling: "To test a login-protected page, use ZAP's session handling features to ensure all pages, even those requiring login, are covered. Go to Options > Session Management and enter session cookies manually or through browser plugins.”
+* SQL Injection Detection: "Enable ZAP's SQL injection test rules, then run an active scan to see if the application is vulnerable. Look for entries under ‘Injection Flaws’ in the report." Example Code: Provide code snippets or JSON configurations for automated workflows with zap-cli.
 ### Step 1: Scanning a Target Website
-* Spider the website
+* Spider the website:
+To find every page and link on a website, ZAP's Spider tool crawls it. When mapping a huge application or making sure you've covered every region for testing, this is really helpful.
    * In ZAP, enter the URL of the website you want to scan in the URL to Attack field at the top
      ![Screenshot 2024-10-06 224829](https://github.com/user-attachments/assets/5954ab44-eb0b-44bf-98e5-381e16656665)
+     Fig 9: Entering the URL manually to check the vulnerabilities in ZAP tool
+
    * ZAP will crawl the site and find all accessible pages
      ![Screenshot 2024-10-06 225132](https://github.com/user-attachments/assets/2d8bd7eb-cea9-49fe-b0bc-676839fcdee9)
+     Fig 10: Pages that are accessible to check vulnerabilities in ZAP tool
+
    * On Spider bar we can see the following
      ![Screenshot 2024-10-06 225039](https://github.com/user-attachments/assets/88a53a57-de16-432c-9806-057ec0161cc0)
 * Perform Active Scanning
