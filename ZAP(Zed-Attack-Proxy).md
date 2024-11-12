@@ -247,4 +247,4 @@ What are the general troubleshooting tips for ZAP(Zed Attack Proxy)
 ### Step 3: Tutorials and Getting Started Guides
 * OWASP ZAP Quick Start Guide: A beginner's guide to setting up ZAP and scanning for vulnerabilities [OWASP ZAP Quick Start Guide](https://www.zaproxy.org/docs/desktop/addons/quick-start/)
 ### Step 4: ZAP Add-ons Marketplace
-* ZAP has a built-in marketplace for add-ons to extend functionality, accessible from the ZAP UI under Manage Add-ons
+* ZAP has a built-in marketplace for add-ons to extend functionality, accessible from the ZAP UI under Manage Add-ons [ZAP  Marketplace](https://www.zaproxy.org/addons/)
