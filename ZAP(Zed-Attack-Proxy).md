@@ -56,11 +56,11 @@ Sections of the interface
 * Request/Response Tabs (Right Panel): The headers, body, and parameters of a request are shown here when you choose it from the History window. It enables you to examine or alter the traffic.
 *  Spider and Active Scan: We'll go into more depth later, but these programs automatically crawl and scan webpages for vulnerabilities.
 
- Click on the Tools menu and choose Options
+* Click on the Tools menu and choose Options
 ![Screenshot 2024-10-06 222912](https://github.com/user-attachments/assets/0d345f16-023d-407c-a224-2515f1c2fd76)
 Fig 2: Open Tools menu and choose Options
 
- Under the Local Proxy settings, ensure that the default proxy port is set (e.g., 8080). You can change this if needed
+* Under the Local Proxy settings, ensure that the default proxy port is set (e.g., 8080). You can change this if needed
 ![Screenshot 2024-10-06 223154](https://github.com/user-attachments/assets/f2fcad92-4d47-41d9-8b33-ec6760655aab)
 Fig 3: Options of ZAP tool
 
@@ -207,10 +207,37 @@ To check for typical vulnerabilities, ZAP will send the server specially constru
 ### Step 1: Check Windows Firewall Settings
 * If ZAP can’t bind to a port or access certain resources, ensure that Windows Firewall isn’t blocking it. Allow ZAP through the firewall if necessary
 ![Screenshot 2024-10-06 230252](https://github.com/user-attachments/assets/4ed70c50-7107-415f-895f-666e9c0a2f36)
+Fig 21: Security settings of Windows
 
 ### Step 2: Permission Issues
 * Ensure that ZAP has the necessary permissions on your computer to intercept traffic, especially if testing local websites
 ![Screenshot 2024-10-06 230313](https://github.com/user-attachments/assets/23f03840-27d3-41c9-8e05-766c800306fd)
+Fig 22: Allowing the ZAP through the firewall
+What are the general troubleshooting tips for ZAP(Zed Attack Proxy)
+1. ZAP Not Starting or Crashing
+* Verify Java Installation: ZAP requires Java to run. Confirm Java is installed by running java --version in the terminal.
+* Reinstall ZAP: If the issue persists, try reinstalling the latest stable version from the official ZAP website.
+* Check Logs: Review ZAP’s logs for errors. Logs are located in ~/.ZAP on macOS/Linux or %USER_HOME%\.ZAP on Windows.
+2. ZAP Running Slowly or Becoming Unresponsive
+* Disable Unused Add-ons: Unnecessary add-ons can slow down ZAP. Disable them from the "Manage Add-ons" menu.
+* Increase Memory Allocation: For large scans, adjust the memory allocation by modifying the -Xmx parameter in zap.sh (Linux/macOS) or zap.bat (Windows).
+* Limit Scan Scope: Define a narrower scope to speed up scans by focusing only on specific areas of the site.
+3. Problems Intercepting Traffic
+* Install Root CA Certificate: To intercept HTTPS traffic, install ZAP’s Root CA certificate in your browser from the "Tools > Options > Dynamic SSL Certificates" menu.
+* Check Proxy Settings: Ensure both ZAP and the browser are using the same proxy settings (default is localhost:8080).
+* Check Firewall or Antivirus: Ensure ZAP has permissions in your firewall or antivirus settings.
+4. Scanner Not Detecting Vulnerabilities
+* Update ZAP and Add-ons: Keep ZAP and add-ons updated to ensure the latest vulnerability checks are included.
+* Configure Scan Policy: In the "Policy Manager," customize the scan policy to ensure relevant tests are enabled.
+* Set Up Authentication: For authenticated scans, configure the authentication settings in the "Context" menu.
+5. Crawling Issues with Certain Websites
+* Enable AJAX Spider for JavaScript-Heavy Sites: The AJAX Spider can handle dynamic content better on single-page applications (SPAs).
+* Review Restrictions: Some sites have robots.txt or security headers that can block crawling; check for these restrictions.
+6. Add-ons Failing to Install
+* Network Settings: Ensure ZAP can access the internet for add-on downloads. Configure proxy settings if required.
+* Manual Installation: If issues persist, download add-ons manually from the ZAP marketplace and install them via “Manage Add-ons.”
+7. Proxy Fails to Start
+* Resolve Port Conflicts: If another service is using ZAP's default port (8080), change the port in "Tools > Options > Local Proxies" to an available one.
 
 ## Resources 
 ### Step 1: ZAP User Guide 
