@@ -133,10 +133,10 @@ docker logs <container_id>
 
 ### **Step 3: Rebuilding Docker Image**
 - Stop and remove the existing Docker container:
-bash
+```bash
 docker stop <container_id>
 docker rm <container_id>
-
+```
 - Rebuild the Docker image:
 
 ```bash
