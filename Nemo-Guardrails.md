@@ -95,7 +95,7 @@ print(response)
 ---
 
 ## **4. Usage**
-### **Step-1: etting Up Guardrails**
+### **Step-1: Defining Guardrails**
 Add multiple types of guardrails in the configuration file:
 ```yaml
 guardrails:
