@@ -145,5 +145,7 @@ docker stop <container_id>
 docker rm <container_id>
 
 - Rebuild the Docker image:
-bash
+
+```bash
 docker build -t nemo-guardrails.
+```
