@@ -1,5 +1,8 @@
-NeMo Guardrails is a feature within NVIDIA's NeMo framework that ensures AI-powered systems (e.g., conversational agents, models) follow specific, user-defined constraints or "guardrails" to make their outputs reliable, safe, and relevant. This guide provides steps to implement NeMo Guardrails within a Python 3.10 slim Dockerized environment.
+Overview
 
+NeMo Guardrails is a feature within NVIDIA's NeMo framework that ensures AI-powered systems (e.g., conversational agents, models) follow specific, user-defined constraints or "guardrails" to make their outputs reliable, safe, and relevant. This documentation provides step-by-step instructions for implementing NeMo Guardrails in a Python 3.10 slim Dockerized environment.
+
+Tables of content
 
 1. [Installation](#installation)
 2. [Configuration](#configuration)
@@ -10,7 +13,6 @@ NeMo Guardrails is a feature within NVIDIA's NeMo framework that ensures AI-powe
 ---
 
 ## **1. Installation**
-
 ### **Step-1: Base Image**
 
 Start with the Python 3.9 slim image as the base for efficiency.
@@ -22,7 +24,6 @@ FROM python:3.9-slim
 
 
 ### **Step-2: Install System Dependencies**
-
 Install the essential dependencies:
 
 ```dockerfile
@@ -32,7 +33,6 @@ RUN apt-get update && apt-get install -y wget
 
 
 ### **Step-3: Install NeMo Toolkit and Nemo Guardrails**
-
 Install NeMo toolkit and guardrails using pip:
 
 ```dockerfile
@@ -45,9 +45,7 @@ RUN pip install --no-cache-dir nemo_toolkit[all] nemo-guardrails
 ---
 
 ## **2. Configuration**
-
 ### **Step-1: Set Environment Variables**
-
 Define necessary environment variables for configuration:
 
 ```bash
@@ -57,7 +55,6 @@ ENV GUARDRAILS_CONFIG=/app/guardrails_config.yaml
 <img width="482" alt="Screenshot 2024-10-13 at 11 17 51 PM" src="https://github.com/user-attachments/assets/b2648339-e5e8-4195-9532-a2f80eed888b">
 
 ### **Step 2: Create and Add Configuration File**
-
 Example guardrails_config.yaml:
 yaml
 guardrails:
@@ -76,9 +73,7 @@ COPY guardrails_config.yaml /app/guardrails_config.yaml
 ---
 
 ## **3. Implementation**
-
 ### **Step 1: Using NeMo Guardrails in Your Application**
-
 Example Python code to apply guardrails:
 ```python
 import nemo_guardrails as ng
@@ -98,9 +93,7 @@ print(response)
 ---
 
 ## **4. Usage**
-
 ### **Step-1: etting Up Guardrails**
-
 Add multiple types of guardrails in the configuration file:
 ```yaml
 guardrails:
@@ -128,7 +121,6 @@ CMD ["streamlit", "run", "app.py", "--server.port=5002", "--server.address=0.0.0
 
 
 ## **5. Troubleshooting**
-
 ### **Step 1: Debugging Guardrails**
 - Use Docker logs to debug errors in guardrails:
 ```bash
