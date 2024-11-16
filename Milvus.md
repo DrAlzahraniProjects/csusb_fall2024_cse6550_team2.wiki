@@ -104,9 +104,7 @@ RUN pip install pymilvus[model] langchain langchain_community langchain_huggingf
 
 ![2](https://github.com/user-attachments/assets/3bdedd29-80b4-4de2-91ba-957c91d0a3f7)
 
-
-<img width="418" alt="3 2" src="https://github.com/user-attachments/assets/e00c2ae8-80f3-4f4d-905c-fc902f3fdc88">
-
+![3 2](https://github.com/user-attachments/assets/f4c9aa51-6a8a-4bf6-80c6-884007b721cc)
 
 ### 2.3 Create Collection
 
@@ -151,8 +149,7 @@ RUN pip install pymilvus[model] langchain langchain_community langchain_huggingf
 
 
 **Screenshots**
-
-<img width="646" alt="3 6" src="https://github.com/user-attachments/assets/8ec04af9-d842-4105-a57e-e37a687defc2">
+![3 6](https://github.com/user-attachments/assets/ac7de554-08e1-4b60-996c-9169b29ac26a)
 
 <img width="677" alt="3 7" src="https://github.com/user-attachments/assets/ef7ddf49-5f1d-41b4-b148-77aedbdf1b2d">
 
