@@ -34,11 +34,13 @@
   - `langchain`: For managing workflows.
   - `streamlit`: For UI support.
 
+## Installation Commands
 
-  
-  **Screenshot**
-  
-  <img width="622" alt="1" src="https://github.com/user-attachments/assets/631c6c9c-62b4-442f-82f2-9abe692580db">
+### Step 1: Installing Dependencies with Mamba
+The `mamba` package manager is used to handle dependencies efficiently. Use the following command to install all the necessary packages listed in `requirements.txt` and clean up afterwards:
+
+```bash
+RUN mamba install --yes --file requirements.txt && mamba clean --all -f -y
 
 </details>
 
