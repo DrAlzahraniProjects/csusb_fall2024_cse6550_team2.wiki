@@ -127,6 +127,8 @@ CMD ["sh", "-c", "streamlit run app/main.py --server.port=5002 --server.address=
 ```bash
 docker logs <container_id>
 ```
+![logs_L](https://github.com/user-attachments/assets/c4bf7a5d-35af-468c-8b52-761dd9e0d3dd)
+
 
 ### **Step 2: File Access Issues**
 - Ensure the configuration file is accessible in the container and matches the environment variable path.
@@ -137,8 +139,11 @@ docker logs <container_id>
 docker stop <container_id>
 docker rm <container_id>
 ```
+![stop-rm-L](https://github.com/user-attachments/assets/2f249a72-c115-4a6f-a095-33e7f48296db)
+
 - Rebuild the Docker image:
 
 ```bash
 docker build -t team2_app .
 ```
+![run_L](https://github.com/user-attachments/assets/3503fba5-2638-4f8f-ba1c-698b14190382)
