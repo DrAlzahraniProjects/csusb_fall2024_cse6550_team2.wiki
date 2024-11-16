@@ -140,5 +140,5 @@ docker rm <container_id>
 - Rebuild the Docker image:
 
 ```bash
-docker build -t nemo-guardrails.
+docker build -t team2_app .
 ```
