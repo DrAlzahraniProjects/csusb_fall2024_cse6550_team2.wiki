@@ -102,7 +102,7 @@ RUN pip install pymilvus[model] langchain langchain_community langchain_huggingf
 
 **Screenshots**
 
-<img width="340" alt="2" src="https://github.com/user-attachments/assets/29ea042c-5655-410e-8372-0add6d49d16e">
+![2](https://github.com/user-attachments/assets/3bdedd29-80b4-4de2-91ba-957c91d0a3f7)
 
 
 <img width="418" alt="3 2" src="https://github.com/user-attachments/assets/e00c2ae8-80f3-4f4d-905c-fc902f3fdc88">
