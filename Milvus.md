@@ -34,7 +34,7 @@
   - `langchain`: For managing workflows.
   - `streamlit`: For UI support.
 
-## Installation Commands
+### Installation Commands
 
 ### Step 1: Installing Dependencies with Mamba
 The `mamba` package manager is used to handle dependencies efficiently. Use the following command to install all the necessary packages listed in `requirements.txt` and clean up afterwards:
@@ -42,6 +42,49 @@ The `mamba` package manager is used to handle dependencies efficiently. Use the 
 ```bash
 RUN mamba install --yes --file requirements.txt && mamba clean --all -f -y
 ```
+### Step 2: Installing Python Libraries with Pip
+Use pip to install additional required Python libraries for the project. Below is the command to install all the necessary libraries:
+```bash
+RUN pip install pymilvus[model] langchain langchain_community langchain_huggingface langchain_milvus beautifulsoup4 requests nltk langchain_mistralai sentence-transformers scipy
+```
+# Installed Libraries
+
+This section provides an overview of the libraries installed as part of the project setup, along with their purposes.
+
+### List of Installed Libraries
+
+- **pymilvus[model]**  
+  For working with Milvus, a vector database.
+
+- **langchain**  
+  For building language model applications.
+
+- **langchain_community**  
+  Additional LangChain components.
+
+- **langchain_huggingface**  
+  Hugging Face integrations for LangChain.
+
+- **langchain_milvus**  
+  Integration between LangChain and Milvus.
+
+- **beautifulsoup4**  
+  For web scraping and parsing HTML/XML documents.
+
+- **requests**  
+  For handling HTTP requests.
+
+- **nltk**  
+  The Natural Language Toolkit for text processing.
+
+- **langchain_mistralai**  
+  Integrations for Mistral AI.
+
+- **sentence-transformers**  
+  For encoding sentences into embeddings.
+
+- **scipy**  
+  For scientific computations.
 
 </details>
 
