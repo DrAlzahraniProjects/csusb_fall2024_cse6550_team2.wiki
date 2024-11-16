@@ -41,6 +41,7 @@ The `mamba` package manager is used to handle dependencies efficiently. Use the 
 
 ```bash
 RUN mamba install --yes --file requirements.txt && mamba clean --all -f -y
+```
 
 </details>
 
