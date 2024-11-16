@@ -47,43 +47,39 @@ Use pip to install additional required Python libraries for the project. Below i
 ```bash
 RUN pip install pymilvus[model] langchain langchain_community langchain_huggingface langchain_milvus beautifulsoup4 requests nltk langchain_mistralai sentence-transformers scipy
 ```
-# Installed Libraries
-
-This section provides an overview of the libraries installed as part of the project setup, along with their purposes.
-
 ### List of Installed Libraries
 
-- **pymilvus[model]**  
+- `pymilvus[model]`  
   For working with Milvus, a vector database.
 
-- **langchain**  
+- `langchain`
   For building language model applications.
 
-- **langchain_community**  
+- `langchain_community`
   Additional LangChain components.
 
-- **langchain_huggingface**  
+- `langchain_huggingface`
   Hugging Face integrations for LangChain.
 
-- **langchain_milvus**  
+- `langchain_milvus` 
   Integration between LangChain and Milvus.
 
-- **beautifulsoup4**  
+- `beautifulsoup4`  
   For web scraping and parsing HTML/XML documents.
 
-- **requests**  
+- `requests`  
   For handling HTTP requests.
 
-- **nltk**  
+- `nltk`  
   The Natural Language Toolkit for text processing.
 
-- **langchain_mistralai**  
+- `langchain_mistralai`  
   Integrations for Mistral AI.
 
-- **sentence-transformers**  
+- `sentence-transformers`  
   For encoding sentences into embeddings.
 
-- **scipy**  
+- `scipy`  
   For scientific computations.
 
 </details>
