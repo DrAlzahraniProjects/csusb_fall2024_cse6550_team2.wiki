@@ -1,11 +1,11 @@
 NeMo Guardrails is a feature within NVIDIA's NeMo framework that ensures AI-powered systems (e.g., conversational agents, models) follow specific, user-defined constraints or "guardrails" to make their outputs reliable, safe, and relevant. This guide provides steps to implement NeMo Guardrails within a Python 3.10 slim Dockerized environment.
 
 
-1. [Installation](#installation)<br/>
-2. [Configuration](#configuration)<br/>
-3. [Implementation](#implementation)<br/>
-4. [Usage](#usage)<br/>
-5. [Troubleshooting](#troubleshooting)<br/>
+1. [Installation](#installation)
+2. [Configuration](#configuration)
+3. [Implementation](#implementation)
+4. [Usage](#usage)
+5. [Troubleshooting](#troubleshooting)
 
 ---
 
@@ -13,7 +13,7 @@ NeMo Guardrails is a feature within NVIDIA's NeMo framework that ensures AI-powe
 
 ### **Step-1: Base Image**
 
-We start with the Python 3.9 slim image as the base for efficiency in both size and performance.
+Start with the Python 3.9 slim image as the base for efficiency.
 
 ```dockerfile
 FROM python:3.9-slim
@@ -23,7 +23,7 @@ FROM python:3.9-slim
 
 ### **Step-2: Install System Dependencies**
 
-Install the essential system dependencies required for the NeMo setup, such as ```wget``` and ```git```.
+Install the essential dependencies:
 
 ```dockerfile
 RUN apt-get update && apt-get install -y wget
@@ -33,7 +33,7 @@ RUN apt-get update && apt-get install -y wget
 
 ### **Step-3: Install NeMo Toolkit and Nemo Guardrails**
 
-Install NeMo toolkit and NeMo guardrails 
+Install NeMo toolkit and guardrails using pip:
 
 ```dockerfile
 RUN pip install --no-cache-dir nemo_toolkit[all] nemo-guardrails
@@ -48,55 +48,52 @@ RUN pip install --no-cache-dir nemo_toolkit[all] nemo-guardrails
 
 ### **Step-1: Set Environment Variables**
 
-Set up environment variables to manage data paths and configuration files.
+Define necessary environment variables for configuration:
 
-```Dockerfile
+```bash
 ENV GUARDRAILS_CONFIG=/app/guardrails_config.yaml
 
 ```
 <img width="482" alt="Screenshot 2024-10-13 at 11 17 51 PM" src="https://github.com/user-attachments/assets/b2648339-e5e8-4195-9532-a2f80eed888b">
 
-### **Step 2: NeMo Guardrails Configuration**
+### **Step 2: Create and Add Configuration File**
 
-Create the configuration file for NeMo Curator (```guardrails_config.yaml```) and ensure it’s copied into the Docker container. Example configuration:
-
-```yaml
+Example guardrails_config.yaml:
+yaml
 guardrails:
-  - type: "block"
-    condition: "intent == 'sensitive_topic'"
-    message: "Sorry, I cannot discuss this topic."
+- type: "block"
+condition: "intent == 'sensitive_topic'"
+message: "Sorry, I cannot discuss this topic."
 
-```
-Copy the configuration file into the Docker container:
+- Copy the configuration file into the Docker container:
 
 ```dockerfile
 COPY guardrails_config.yaml /app/guardrails_config.yaml
 ```
+
 <img width="450" alt="Screenshot 2024-10-13 at 11 19 31 PM" src="https://github.com/user-attachments/assets/28e58953-1311-4c18-8f11-95235e6400be">
 
 ---
 
 ## **3. Implementation**
 
-### **Step 1: Applying Guardrails in Our Application**
+### **Step 1: Using NeMo Guardrails in Your Application**
 
-Once NeMo Guardrails is installed and configured, use it in your Python application to enforce guardrails on conversations or model outputs:
-
+Example Python code to apply guardrails:
 ```python
 import nemo_guardrails as ng
 
-# Load guardrails from the configuration file
+# Load guardrails from configuration file
 guardrails = ng.Guardrails.from_config("/app/guardrails_config.yaml")
 
-# Define a sample user query
+# Example user query
 user_input = "Can you discuss politics?"
 
-# Apply guardrails to the query
+# Apply guardrails to user input
 response = guardrails.apply(user_input)
 
-# Output the response (blocked or modified based on guardrails)
+# Output the response
 print(response)
-
 ```
 ---
 
@@ -104,51 +101,42 @@ print(response)
 
 ### **Step-1: etting Up Guardrails**
 
-We can define multiple types of guardrails in the configuration file, such as blocking specific intents or redirecting conversations:
-
+Add multiple types of guardrails in the configuration file:
 ```yaml
 guardrails:
-  - type: "block"
-    condition: "intent == 'sensitive_topic'"
-    message: "This topic is not allowed."
+- type: "block"
+condition: "intent == 'sensitive_topic'"
+message: "This topic is not allowed."
 
-  - type: "redirect"
-    condition: "intent == 'offensive_language'"
-    redirect_to: "polite_response"
+- type: "redirect"
+condition: "intent == 'offensive_language'"
+redirect_to: "polite_response"
 ```
 
-### **Step-2: Expose Ports**
-
-Expose necessary ports:
-
+### **Step 2: Expose Ports**
+- Expose necessary ports in the Dockerfile:
 ```dockerfile
 EXPOSE 5002
+```
+
+### **Step 3: Running the Application**
+- Run the application using Streamlit:
+```bash
+CMD ["streamlit", "run", "app.py", "--server.port=5002", "--server.address=0.0.0.0"]
 ```
 <img width="482" alt="Screenshot 2024-10-13 at 11 11 31 PM" src="https://github.com/user-attachments/assets/1944c73c-0fa2-4aca-a717-c2fa8db0756a">
 
 
-### **Step-3: Running the Application**
-
-Run with Python:
-
-```dockerfile
-CMD ["sh", "-c", "streamlit run app.py --server.port=5002 --server.address=0.0.0.0 --server.baseUrlPath=/team2", "tail -f /dev/null"]
-```
-<img width="884" alt="Screenshot 2024-10-13 at 11 12 26 PM" src="https://github.com/user-attachments/assets/57370055-f339-4643-b996-5948c8402aea">
-
----
-
 ## **5. Troubleshooting**
 
 ### **Step 1: Debugging Guardrails**
-If guardrails are not being applied as expected, check for errors in the configuration file or the rules specified.
-
+- Use Docker logs to debug errors in guardrails:
 ```bash
-docker logs <8ba42b6ac65a893856c37939f4bee62cf64ae2f6372e53989c22272a8854aae5>
+docker logs <container_id>
 ```
 
-### **Step 3: File Access Issues**
-Ensure that the guardrails configuration file is properly loaded into the container and accessible via the environment variable ```GUARDRAILS_CONFIG```.
+### **Step 2: File Access Issues**
+- Ensure the configuration file is accessible in the container and matches the environment variable path.```GUARDRAILS_CONFIG```.
 
 ### **Step-4: Rebuild Docker Image**
 
