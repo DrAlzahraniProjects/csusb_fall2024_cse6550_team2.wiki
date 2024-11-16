@@ -20,7 +20,8 @@ Start with the Python 3.9 slim image as the base for efficiency.
 ```dockerfile
 FROM python:3.9-slim
 ```
-<img width="496" alt="Screenshot 2024-10-13 at 10 51 25 PM" src="https://github.com/user-attachments/assets/2ffbcfbe-b343-46d7-8814-194d0bb9b368">
+![Python-L](https://github.com/user-attachments/assets/4de688f0-c12a-4e12-b149-9ccea94bb431)
+
 
 
 ### **Step-2: Install System Dependencies**
@@ -29,7 +30,7 @@ Install the essential dependencies:
 ```dockerfile
 RUN apt-get update && apt-get install -y wget
 ```
-<img width="528" alt="Screenshot 2024-10-13 at 10 54 31 PM" src="https://github.com/user-attachments/assets/e9c9b314-aabb-4759-80d1-5c4fd88c569c">
+![ss2-L](https://github.com/user-attachments/assets/0168a938-57d8-4f86-a221-83323808c671)
 
 
 ### **Step-3: Install NeMo Toolkit and Nemo Guardrails**
@@ -39,7 +40,7 @@ Install NeMo toolkit and guardrails using pip:
 RUN pip install --no-cache-dir nemo_toolkit[all] nemo-guardrails
 
 ```
-<img width="676" alt="Screenshot 2024-10-13 at 11 01 50 PM" src="https://github.com/user-attachments/assets/5abe2890-0824-4648-9557-2b3e16ecc53d">
+![nemo-inst_L](https://github.com/user-attachments/assets/f6a0f742-cf39-4607-91db-195a329919ae)
 
 
 ---
@@ -56,11 +57,12 @@ ENV GUARDRAILS_CONFIG=/app/guardrails_config.yaml
 
 ### **Step 2: Create and Add Configuration File**
 Example guardrails_config.yaml:
-yaml
+```yaml
 guardrails:
 - type: "block"
 condition: "intent == 'sensitive_topic'"
 message: "Sorry, I cannot discuss this topic."
+```
 
 - Copy the configuration file into the Docker container:
 
@@ -115,10 +117,9 @@ EXPOSE 5002
 ### **Step 3: Running the Application**
 - Run the application using Streamlit:
 ```bash
-CMD ["streamlit", "run", "app.py", "--server.port=5002", "--server.address=0.0.0.0"]
+CMD ["sh", "-c", "streamlit run app/main.py --server.port=5002 --server.address=0.0.0.0 --server.baseUrlPath=/team2 & jupyter notebook --ip=0.0.0.0 --port=6002 --no-browser --allow-root --NotebookApp.base_url=/team2/jupyter --NotebookApp.token=''"]
 ```
-<img width="482" alt="Screenshot 2024-10-13 at 11 11 31 PM" src="https://github.com/user-attachments/assets/1944c73c-0fa2-4aca-a717-c2fa8db0756a">
-
+![cmd-L](https://github.com/user-attachments/assets/d8ac7bf1-c18e-4a72-839e-50ff1f7aaf3c)
 
 ## **5. Troubleshooting**
 ### **Step 1: Debugging Guardrails**
