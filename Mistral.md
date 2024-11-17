@@ -15,12 +15,15 @@
 
 #### Requirements for Windows:
 - **Docker:**
-  - **Minimum version:** Docker Desktop 4.0 or higher is recommended for Windows users.
+  - **Minimum version:** Docker Desktop 4.0 or higher is recommended for Windows users. <img width="640" alt="Screenshot 2024-11-17 at 8 10 11 AM" src="https://github.com/user-attachments/assets/65789190-77a7-4817-b0b5-75af9e4d0e3c">
+
   - Ensure Docker is set up and running with virtualization enabled. For troubleshooting Docker setup on Windows, refer to the official Docker troubleshooting guide.
   - **Verify Docker installation:** Run the following command to check if Docker is installed correctly:
     ```bash
     docker --version
-    ```
+    ``` 
+     <img width="565" alt="Screenshot 2024-11-17 at 8 13 44 AM" src="https://github.com/user-attachments/assets/80945860-9902-4506-b00b-771cb5b4951b">
+
 
 - **Windows Subsystem for Linux (WSL):**
   - **Minimum version:** WSL 2 is required for compatibility with Docker. Ensure WSL 2 is enabled and configured. Refer to [this guide](https://docs.microsoft.com/en-us/windows/wsl/install) for setting up WSL 2.
@@ -36,6 +39,7 @@
     ```bash
     brew --version
     ```
+     <img width="557" alt="Screenshot 2024-11-17 at 8 16 43 AM" src="https://github.com/user-attachments/assets/46e4a847-fa5b-491c-a43f-482dd9a36fad">
 
 - **Miniconda:**
   - Ensure you're using Miniconda 4.11.0 or higher for Python 3.11 compatibility.
@@ -44,11 +48,13 @@
     conda --version
     ```
 
-### Step 1: Create a Mamba Environment for Mistral AI
+### Step 1: Create a new Mamba Environment 
 ```bash
-mamba create -n mistral_env python=3.11
-conda activate mistral_env
+RUN mamba create -n team2_env python=3.10 -y
+SHELL ["mamba", "run", "-n", "team2_env", "/bin/bash", "-c"]
 ```
+<img width="570" alt="Screenshot 2024-11-17 at 8 26 32 AM" src="https://github.com/user-attachments/assets/e89659b7-f491-4a89-9ba4-fa9de209246c">
+
 
 ### Step 2: Add Command for Mistral AI Installation
 In your Dockerfile, add:
@@ -76,15 +82,26 @@ transformers>=4.0
 
 - **Install Docker Compose:**  
   ```bash
-  sudo curl -L "https://github.com/docker/compose/releases/download/1.29.2/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose
-  sudo chmod +x /usr/local/bin/docker-compose
+  RUN arch=$(uname -m) && \
+	if [ "${arch}" = "x86_64" ]; then \
+		wget -q "https://github.com/conda-forge/miniforge/releases/latest/download/Miniforge3-Linux-x86_64.sh" -O miniforge.sh; \
+	elif [ "${arch}" = "aarch64" ]; then \
+		wget -q "https://github.com/conda-forge/miniforge/releases/latest/download/Miniforge3-Linux-aarch64.sh" -O miniforge.sh; \
+	else \
+		echo "Unsupported architecture: ${arch}"; \
+		exit 1; \
+	fi && \
+	bash miniforge.sh -b -p /opt/miniforge && \
+	rm miniforge.sh
   ```
+    <img width="1010" alt="Screenshot 2024-11-17 at 8 40 58 AM" src="https://github.com/user-attachments/assets/d848c429-e40f-4654-b655-f877a2175b1a">
+
 
 - **Verify Docker and Docker Compose installation:**
   ```bash
   docker --version
-  docker-compose --version
   ```
+    <img width="565" alt="Screenshot 2024-11-17 at 8 13 44 AM" src="https://github.com/user-attachments/assets/ed5a0220-ccba-4c8b-8c65-5e81a6cb8c2a">
 
 ### Step 1: Setup Docker Environment
 Ensure Docker and Docker Compose are running. Start Docker service if necessary:
@@ -113,17 +130,20 @@ pip install langchain-mistralai
 ### Step 2: Configure API Key
 Securely store and load the API key from an `.env` file:
 ```bash
-from dotenv import load_dotenv
-load_dotenv()
-MISTRAL_API_KEY = "your_mistral_api_key"
+MISTRAL_API_KEY=
+HF_TOKEN=
 ```
+<img width="371" alt="Screenshot 2024-11-17 at 8 46 26 AM" src="https://github.com/user-attachments/assets/45d3f79c-ee2c-4cd6-b63c-725caafa7363">
 
 ### Step 3: Initialize the Mistral Model
 Set up the Mistral model for generating responses:
 ```python
-from langchain_mistralai.chat_models import ChatMistralAI
-model = ChatMistralAI(model='open-mistral-7b')
+def invoke_llm_for_response(query):
+    """Generate a response with highlighted keywords and exclude sources if no information is provided."""
+    llm = ChatMistralAI(model='open-mistral-7b', api_key=os.getenv("API_KEY"))
 ```
+<img width="825" alt="Screenshot 2024-11-17 at 8 49 23 AM" src="https://github.com/user-attachments/assets/f9f26c50-5a04-4635-9444-9cd522fadad5">
+
 
 #### Advanced Configuration
 1. **Model Temperature and Max Tokens:** Adjust the temperature and max_tokens parameters to control the randomness and response length of the chatbot.
@@ -154,36 +174,30 @@ def fetch_data_from_api(url):
 
 ## Implementation
 
-### Query Handling with `query_rag` Function
+### If no context is found, pass a generic fallback context to the LLM
 Use Mistral AI to process user queries through a retrieval-augmented generation (RAG) approach. Here’s a breakdown of how the `query_rag` function works:
 
 ```python
-def query_rag(query):
-    # Load the Mistral model for query processing
-    model = ChatMistralAI(model='open-mistral-7b')
-    print("Mistral Model Loaded")
+if not selected_chunks:
+        fallback_context = (
+            "The context does not provide specific information relevant to the query. "
+            "Generate a general response to help the user."
+        )
+        response = rag_chain.invoke({"context": fallback_context, "question": query})
+        # Do not include sources in the response
+        return format_response_with_highlights(response, [], [])
 
-    # Load the vector store from an existing database or index
-    vector_store = load_existing_db(uri=MILVUS_URI)  # URI points to the database or search index
-    
-    # Convert the vector store into a retriever
-    retriever = vector_store.as_retriever()
-    
-    # Create a prompt combining context and query
-    prompt = create_prompt()
-    
-    # Build document chain to process query with context
-    document_chain = create_stuff_documents_chain(model, prompt)
-    
-    # Create retrieval chain
-    retrieval_chain = create_retrieval_chain(retriever, document_chain)
+    # Generate the response using the retrieved context
+    response = rag_chain.invoke({"context": context, "question": query})
 
-    # Invoke retrieval chain and generate response
-    response = retrieval_chain.invoke({"input": f"{query}"})
-    
-    # Return the generated answer and metadata source
-    return response["answer"], response["context"][0].metadata["source"]
+    # Define fallback phrases to exclude sources
+    fallback_phrases = [
+        "The context does not provide information",
+        "The context does not provide specific information",
+        "you may want to visit the university's official website"
+    ]
 ```
+<img width="654" alt="Screenshot 2024-11-17 at 8 52 25 AM" src="https://github.com/user-attachments/assets/d3572267-3430-40d0-b495-0f88931fb46c">
 
 #### Enhanced Explanation:
 1. **Mistral Model Initialization:** 
