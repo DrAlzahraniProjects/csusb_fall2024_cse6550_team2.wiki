@@ -1,6 +1,6 @@
 ---
 
-# Mistral for CSE Chatbot Wiki
+# This wiki shows the detailed steps of Mistral for CSE Chatbot
 
 ## Sections
 * [Installation](#installation)
