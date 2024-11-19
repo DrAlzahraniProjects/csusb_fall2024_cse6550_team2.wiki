@@ -39,7 +39,6 @@ Provide platform-specific installation instructions (e.g., for Windows, macOS, L
 Use terminal commands or GUI instructions.
 
 ```bash
-Copy code
 sudo apt-get update
 sudo apt-get install <software-name>
 Verification:
@@ -56,10 +55,8 @@ The Configuration section explains how to set up the software after installation
 Specify any configuration files that need to be edited.
 Provide examples of the default configuration, often found in YAML, JSON, or other formats.
 ```bash
-yaml
-Copy code
 server:
-  port: 8080
+  port: 5002
 database:
   username: user
   password: pass
