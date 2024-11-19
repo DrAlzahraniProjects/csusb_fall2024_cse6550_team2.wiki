@@ -243,7 +243,7 @@ if not selected_chunks:
 
 ### Troubleshooting: 
 
-1. **Docker Container Fails to Start (Expanded)**
+1. **Docker Container Fails to Start**
    - **Issue**: The Docker container may fail to start if certain system resources (like CPU or memory) are not sufficient, or if the Docker image is corrupted.
    - **Solution**:
      - **Check System Resources**: Ensure there’s enough available CPU and memory for the container. You can monitor system resources with:
@@ -263,7 +263,7 @@ if not selected_chunks:
        docker network ls
        ```
 
-2. **API Key Issues (Expanded)**
+2. **API Key Issues**
    - **Issue**: The application fails to load or authenticate using the API key.
    - **Solution**:
      - **Verify Environment Variables**: Ensure the API key is properly set in the `.env` file and that it matches the expected format. For example:
@@ -277,7 +277,7 @@ if not selected_chunks:
        headers = {"Authorization": f"Bearer {API_KEY}"}
        ```
 
-3. **Missing Dependencies (Expanded)**
+3. **Missing Dependencies**
    - **Issue**: The project fails to run due to missing Python or system dependencies.
    - **Solution**:
      - **Reinstall Dependencies**: Double-check that the `requirements.txt` file is up to date. You can reinstall the dependencies using:
@@ -290,13 +290,9 @@ if not selected_chunks:
        pip install --upgrade transformers
        pip install --upgrade langchain-mistralai
        ```
-
 ---
 
-
----
-
-### 3. API Key Not Loading
+4. **API Key Not Loading**
 
 If the application cannot access the API key, follow these steps:
 
@@ -316,7 +312,7 @@ If the application cannot access the API key, follow these steps:
 
 ---
 
-### 4. Model Response Delay or No Response
+5. **Model Response Delay or No Response**
 
 If you experience delays or no response from the model:
 
@@ -334,7 +330,7 @@ If you experience delays or no response from the model:
 
 ---
 
-### 5. Missing Configuration or Incorrect Setup
+6. **Missing Configuration or Incorrect Setup**
 
 If the configuration is incorrect or missing, it may prevent the project from running smoothly.
 
