@@ -5,7 +5,7 @@
 5. [Troubleshooting](#Troubleshooting)<br/>
  
 ## Installation steps
-1. Add jupyter as a requirement in requirement text
+1. Add jupyter as a requirement in requirement.txt
 
 ![WhatsApp Image 2024-10-05 at 13 15 21_7d825322](https://github.com/user-attachments/assets/da05162c-eb94-47d6-8b07-ec8b323ab31b)
 
@@ -24,9 +24,7 @@
 4. Check if its installed
 ##
     jupyter --version
-5. Open Jypyter
-##
-    jupyter notebook
+5. Open Jypyter notebook: http://localhost:6002/team2/jupyter
 
 ## Configuration
 * You can configure the notebook by using this command
@@ -42,6 +40,9 @@
 ##
     jupyter notebook
 ##
+
+* Or you can go to this url:
+http://localhost:6002/team2/jupyter
 
 * The command should open the notebook
 
