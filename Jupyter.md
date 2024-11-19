@@ -9,29 +9,32 @@
 
 ![WhatsApp Image 2024-10-05 at 13 15 21_7d825322](https://github.com/user-attachments/assets/da05162c-eb94-47d6-8b07-ec8b323ab31b)
 
-2. Copy requirement to docker
+2. Copy requirement to docker 
 
 ![WhatsApp Image 2024-10-05 at 13 16 23_bdd7d7a2](https://github.com/user-attachments/assets/f5d215c9-fc93-49d9-864f-3a0b8b1d626e)
 
-3. Install Jupyter
-##
-    pip install jupyter
+3. Install Jupyter notebook
 
-  or you can put it directly into the docker file using the following lines
+  Using the lines in the image below, we are able to install Jupyter notebook directly into the Dockerfile
 
 ![WhatsApp Image 2024-10-05 at 13 16 02_4bee5c57](https://github.com/user-attachments/assets/bad02305-6f57-4251-b887-2e0cf9dcce9d)
 
 4. Check if its installed
+
+  Type the folowing command into the terminal to make sure that its properly installed
 ##
     jupyter --version
-5. Open Jypyter notebook: http://localhost:6002/team2/jupyter
+5. Open Jypyter notebook
+
+  Using this url we are able to open the notebook: http://localhost:6002/team2/jupyter
 
 ## Configuration
-* You can configure the notebook by using this command
+* You can configure the notebook by using this command in the terminal
 ##
     jupyter notebook --generate-config
 ##
 * Jupyter is configures the port and other settings
+* The image below shows how the notebooks configuration are set by creating a directory with all the configuration.
 
 ![image](https://github.com/user-attachments/assets/18c69976-150b-4067-8a62-08bf081b49c1)
 
@@ -44,7 +47,7 @@
 * Or you can go to this url:
 http://localhost:6002/team2/jupyter
 
-* The command should open the notebook
+* The note book should look like the image below
 
 ![WhatsApp Image 2024-10-05 at 13 05 42_0fa1122c](https://github.com/user-attachments/assets/aa3c294d-7e44-4eb3-b00f-77c2d06ae3ca)
 
