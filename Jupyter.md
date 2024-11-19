@@ -29,21 +29,21 @@
     jupyter notebook
 
 ## Configuration
-* You can configure using the notebook using
+* You can configure the notebook by using this command
 ##
     jupyter notebook --generate-config
 ##
-* Jupyter is configures the port and other setings
+* Jupyter is configures the port and other settings
 
 ![image](https://github.com/user-attachments/assets/18c69976-150b-4067-8a62-08bf081b49c1)
 
-* You should be able to access the note book by using
+* You should be able to access the note book by using this command in the terminal
 
 ##
     jupyter notebook
 ##
 
-* the command should open the notebook
+* The command should open the notebook
 
 ![WhatsApp Image 2024-10-05 at 13 05 42_0fa1122c](https://github.com/user-attachments/assets/aa3c294d-7e44-4eb3-b00f-77c2d06ae3ca)
 
@@ -58,7 +58,7 @@
 
 ## Usage
 
-* Use jupyter in docker
+* The command below allows us to run jupyter notebook on port 6002 through the docker
 
 ![WhatsApp Image 2024-10-05 at 13 11 36_3d524820](https://github.com/user-attachments/assets/b3377d44-28c2-4f4b-975b-1acb889f2670)
 
@@ -66,12 +66,12 @@
 
 ![image](https://github.com/user-attachments/assets/0d5a2726-df25-49f9-b84d-929775bde2aa)
 
-by doing this
+* by writing this in mark down
 
 ![image](https://github.com/user-attachments/assets/d1b66590-f075-4ab5-8fd8-58f7e1e06f25)
 
 
-* Markdown allows us to write well formatted notes using
+* Markdown allows us to write well formatted notes using this format
 ##
     # for titles
     ## for major headings
@@ -79,14 +79,21 @@ by doing this
     - for bullet points
 ##
 
-* Jupyter allows us to put python normally alongside the markdowns
+* Jupyter allows us to use python normally alongside the markdowns so we can describe every segment of code in detail
 
 ![image](https://github.com/user-attachments/assets/a3e29b2c-edc6-42c5-a32f-280db01216f5)
 
 
 ## Troubleshooting
-* check for port conflicts 
+* Used to check for port conflicts 
 
 ##
     docker run -p 82:82 -p 5002:5002 -p 6002:6002 team2-app
+##
+
+*Increase Docker container resource limits to ensure the Docker environment has enough resources allocated.
+
+
+##
+   docker run -m 4g --cpus="2" -p 6002:6002 your_image_name
 ##
