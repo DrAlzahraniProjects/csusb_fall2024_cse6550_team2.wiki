@@ -91,9 +91,9 @@
     docker run -p 82:82 -p 5002:5002 -p 6002:6002 team2-app
 ##
 
-*Increase Docker container resource limits to ensure the Docker environment has enough resources allocated.
+* Increase Docker container resource limits to ensure the Docker environment has enough resources allocated.
 
 
 ##
-   docker run -m 4g --cpus="2" -p 6002:6002 your_image_name
+    docker run -m 4g --cpus="2" -p 6002:6002 your_image_name
 ##
