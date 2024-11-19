@@ -7,17 +7,17 @@
 ## Installation steps
 1. Add jupyter as a requirement in requirement.txt
 
-![WhatsApp Image 2024-10-05 at 13 15 21_7d825322](https://github.com/user-attachments/assets/da05162c-eb94-47d6-8b07-ec8b323ab31b)
+![requirement.txt screenshot](https://github.com/user-attachments/assets/da05162c-eb94-47d6-8b07-ec8b323ab31b)
 
 2. Copy requirement to docker 
 
-![WhatsApp Image 2024-10-05 at 13 16 23_bdd7d7a2](https://github.com/user-attachments/assets/f5d215c9-fc93-49d9-864f-3a0b8b1d626e)
+![copy requirement screenshot](https://github.com/user-attachments/assets/f5d215c9-fc93-49d9-864f-3a0b8b1d626e)
 
 3. Install Jupyter notebook
 
   Using the lines in the image below, we are able to install Jupyter notebook directly into the Dockerfile
 
-![WhatsApp Image 2024-10-05 at 13 16 02_4bee5c57](https://github.com/user-attachments/assets/bad02305-6f57-4251-b887-2e0cf9dcce9d)
+![Install Jupyter notebook screenshot](https://github.com/user-attachments/assets/bad02305-6f57-4251-b887-2e0cf9dcce9d)
 
 4. Check if its installed
 
@@ -33,10 +33,9 @@
 ##
     jupyter notebook --generate-config
 ##
-* Jupyter is configures the port and other settings
 * The image below shows how the notebooks configuration are set by creating a directory with all the configuration.
 
-![image](https://github.com/user-attachments/assets/18c69976-150b-4067-8a62-08bf081b49c1)
+![Jupyter notebook configuration screenshot](https://github.com/user-attachments/assets/18c69976-150b-4067-8a62-08bf081b49c1)
 
 * You should be able to access the note book by using this command in the terminal
 
@@ -49,7 +48,7 @@ http://localhost:6002/team2/jupyter
 
 * The note book should look like the image below
 
-![WhatsApp Image 2024-10-05 at 13 05 42_0fa1122c](https://github.com/user-attachments/assets/aa3c294d-7e44-4eb3-b00f-77c2d06ae3ca)
+![screenshot of Jupyter Notebook](https://github.com/user-attachments/assets/aa3c294d-7e44-4eb3-b00f-77c2d06ae3ca)
 
 
 
@@ -57,22 +56,22 @@ http://localhost:6002/team2/jupyter
 
 * This makes sure that jupyter is implemented
 
-![WhatsApp Image 2024-10-05 at 13 12 16_822c81c2](https://github.com/user-attachments/assets/f382b7ae-9068-4436-8175-f4fa49e80f5d)
+![Jupyter notebook implementation screenshot](https://github.com/user-attachments/assets/f382b7ae-9068-4436-8175-f4fa49e80f5d)
 
 
 ## Usage
 
 * The command below allows us to run jupyter notebook on port 6002 through the docker
 
-![WhatsApp Image 2024-10-05 at 13 11 36_3d524820](https://github.com/user-attachments/assets/b3377d44-28c2-4f4b-975b-1acb889f2670)
+![Jupyter Notebook port screenshot](https://github.com/user-attachments/assets/b3377d44-28c2-4f4b-975b-1acb889f2670)
 
 * Using markdown and python we are able to create this
 
-![image](https://github.com/user-attachments/assets/0d5a2726-df25-49f9-b84d-929775bde2aa)
+![juputer notebook example screenshot](https://github.com/user-attachments/assets/0d5a2726-df25-49f9-b84d-929775bde2aa)
 
 * by writing this in mark down
 
-![image](https://github.com/user-attachments/assets/d1b66590-f075-4ab5-8fd8-58f7e1e06f25)
+![markdown code screenshot](https://github.com/user-attachments/assets/d1b66590-f075-4ab5-8fd8-58f7e1e06f25)
 
 
 * Markdown allows us to write well formatted notes using this format
@@ -85,7 +84,7 @@ http://localhost:6002/team2/jupyter
 
 * Jupyter allows us to use python normally alongside the markdowns so we can describe every segment of code in detail
 
-![image](https://github.com/user-attachments/assets/a3e29b2c-edc6-42c5-a32f-280db01216f5)
+![python in Jupyter notebook screenshot](https://github.com/user-attachments/assets/a3e29b2c-edc6-42c5-a32f-280db01216f5)
 
 
 ## Troubleshooting
