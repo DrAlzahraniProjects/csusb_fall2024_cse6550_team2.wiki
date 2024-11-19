@@ -8,8 +8,6 @@
 * [Implementation](#implementation)
 * [Usage](#usage)
 * [Troubleshooting](#troubleshooting)
-* [Security Considerations](#security-considerations)
-* [Version Control and Contributions](#version-control-and-contributions)
 
 ---
 
