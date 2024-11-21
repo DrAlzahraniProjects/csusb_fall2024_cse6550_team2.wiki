@@ -144,7 +144,9 @@ All communication between the chatbot and the backend servers will occur over se
 ![image](https://github.com/user-attachments/assets/6a5d6cd1-b19a-407e-84d7-f599c2c28667)
 
 #### 3.6 Architecture Diagram
-<img width="838" alt="image" src="https://github.com/user-attachments/assets/6c88deb0-fe47-4901-95c4-f7ca01f93580">
+<img width="879" alt="image" src="https://github.com/user-attachments/assets/6f9f99cf-a30e-418e-9004-c2091c87fc69">
+
+
 
 
 ---
