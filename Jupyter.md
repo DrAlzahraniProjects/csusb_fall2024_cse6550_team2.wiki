@@ -5,22 +5,34 @@
 5. [Troubleshooting](#Troubleshooting)<br/>
  
 ## Installation steps
-1. Add jupyter as a requirement in requirement.txt
+1. Add jupyter as a requirement in requirement.txt so jupyter will install with the other required python packages.
 
 ![requirement.txt screenshot](https://github.com/user-attachments/assets/cb5b819e-d6b5-4983-94ce-63e74ec91146)
 
-
-
 Image 1: Add Jupyter added to requirements.txt
 
-2. Copy requirement to docker 
+
+
+2. check if docker is installed 
+
+Before adding jupyter to the docker, make sure docker is installed by using the following command in the terminal:
+
+##
+    docker --version
+
+If its is not installed you should go to the [Docker](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team2/wiki/Docker) wiki page and follow the instillation steps.
+
+3. Copy requirement to docker 
+
+
 
 ![copy requirement screenshot](https://github.com/user-attachments/assets/1849525a-9abf-4b9a-8322-d97e8aaaf305)
 
-
 Image 2: copy requirement.txt to docker
 
-3. Install Jupyter notebook
+This should copy the `requirements.txt` into `/app/requirements.txt` where the required packages will be downloaded from.
+
+4. Install Jupyter notebook
 
   Using the lines in the image below, we are able to install Jupyter notebook directly into the Dockerfile
 
@@ -29,7 +41,7 @@ Image 2: copy requirement.txt to docker
 
 Image 3: Install Jupyter notebook
 
-4. Check if its installed
+5. Check if its installed
 
   Type the following command into the terminal to make sure that its properly installed
 ##
