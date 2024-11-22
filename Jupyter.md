@@ -34,7 +34,12 @@ This should copy the `requirements.txt` into `/app/requirements.txt` where the r
 
 4. Install Jupyter notebook
 
-  Using the lines in the image below, we are able to install Jupyter notebook directly into the Dockerfile
+  Make sure that the python version is at least 3.6 and you can go [here](https://pip.pypa.io/en/stable/installation/) to make sure its up to date. When on the required version you can use the following command in the terminal to install jupyter
+
+##
+    pip install jupyter 
+
+  When it is installed we can use the lines in the image below to install jupyter directly into the Dockerfile
 
 ![Install Jupyter notebook screenshot](https://github.com/user-attachments/assets/b6f89ac0-7c0a-444e-a183-a4643b7f4dc8)
 
@@ -46,7 +51,7 @@ Image 3: Install Jupyter notebook
   Type the following command into the terminal to make sure that its properly installed
 ##
     jupyter --version
-5. Open Jypyter notebook
+6. Open Jypyter notebook
 
   Using this url we are able to open the notebook: http://localhost:6002/team2/jupyter
 
