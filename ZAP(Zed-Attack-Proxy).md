@@ -94,8 +94,7 @@ This configuration (127.0.0.1:8080) is important in OWASP ZAP for several reason
 Fig 4: Home page of Chrome
 
 * Check the system settings and click on Settings.
-![Screenshot 2024-10-06 223837](https://github.com/user-attachments/assets/51fd24d3-2281-442d-ae3e-7f2657213b57)
-Fig 5: Search Network settings inside Chrome browser
+![Screenshot 2024-10-06 223837](https://github.com/user-attachments/assets/51fd24d3-2281-442d-ae3e-7f2657213b57)Fig 5: Search Network settings inside Chrome browser
 
 * Choose the manual proxy configuration option.
 * Set the HTTP Proxy to 127.0.0.1 and the Port to 8080.
@@ -134,53 +133,14 @@ Active Scan:
 
 Spidering:
 * To find every resource on a web application, ZAP's spider crawler is utilized. It builds a sitemap by methodically visiting each link on the target website. Spidering is helpful for locating obscure or unknown pages that may be at risk.
-
-1. Clone the GitHub Repository Clone the project repository and navigate to the project directory:
-
-     git clone https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team2.git
-     cd csusb_fall2024_cse6550_team2 .
-
-2. Pull the ZAP Docker Images Pull the ZAP Docker images from both GitHub Container Registry and Docker Hub:
-
-    docker pull ghcr.io/zaproxy/zaproxy:stable
-    docker pull zaproxy/zap-stable
-##
-3. Build the Application Docker Image Build the Docker image for the application:
-##
-    docker build -t team2-app .
-##
-4. Run the Application Start the application with the necessary environment settings:
-##
-    docker run --env-file .env -p 5003:5003 -p 6003:6003 team2-app
-    This command launches the application on http://localhost:5003/team2/.
-##
-5.Run the ZAP Scan
-  * Open a new terminal window and execute the following ZAP scan command:
-##
-    docker run -v D:\csusb_fall2024_cse6550_team2:/zap/wrk -t zaproxy/zap-stable zap-full-scan.py -t http://host.docker.internal:5003/team2/ -r /zap/wrk/zap_report.html
-##
-  * Explanation of the Command:
-##
-     * -v D:\csusb_fall2024_cse6550_team2:/zap/wrk: Maps your local directory to the ZAP container so the report is saved on your local machine.
-##
-     * -t http://host.docker.internal:5003/team2/: Targets the application URL for the scan.
-##
-     * -r /zap/wrk/zap_report.html: Specifies where the report will be saved.
-     ![Screenshot 2024-11-11 233737](https://github.com/user-attachments/assets/2f71fc06-32e1-4baa-bcbd-c049430776ea)
-
-6.Review the ZAP Report
-   * After the scan completes, locate the zap_report.html file in your directory:
-##
-    D:\csusb_fall2024_cse6550_team3\zap_report.html
-   * Open this file in a browser to review any identified security issues.
+### Step 1: Scanning a Target Website
+* Spider the website:
+To find every page and link on a website, ZAP's Spider tool crawls it. When mapping a huge application or making sure you've covered every region for testing, this is really helpful.
 
 ## **Usage**
 * This section walks you through sample tests with ZAP, from simple proxy setups to complete security assessments.”
 * Login Session Handling: "To test a login-protected page, use ZAP's session handling features to ensure all pages, even those requiring login, are covered. Go to Options > Session Management and enter session cookies manually or through browser plugins.”
 * SQL Injection Detection: "Enable ZAP's SQL injection test rules, then run an active scan to see if the application is vulnerable. Look for entries under ‘Injection Flaws’ in the report." Example Code: Provide code snippets or JSON configurations for automated workflows with zap-cli.
-### Step 1: Scanning a Target Website
-* Spider the website:
-To find every page and link on a website, ZAP's Spider tool crawls it. When mapping a huge application or making sure you've covered every region for testing, this is really helpful.
    * In ZAP, enter the URL of the website you want to scan in the URL to Attack field at the top
      ![Screenshot 2024-10-06 224829](https://github.com/user-attachments/assets/5954ab44-eb0b-44bf-98e5-381e16656665)
      Fig 9: Entering the URL manually to check the vulnerabilities in ZAP tool
@@ -287,3 +247,7 @@ What are the general troubleshooting tips for ZAP(Zed Attack Proxy)
 * OWASP ZAP Quick Start Guide: A beginner's guide to setting up ZAP and scanning for vulnerabilities [OWASP ZAP Quick Start Guide](https://www.zaproxy.org/docs/desktop/addons/quick-start/)
 ### Step 4: ZAP Add-ons Marketplace
 * ZAP has a built-in marketplace for add-ons to extend functionality, accessible from the ZAP UI under Manage Add-ons [ZAP  Marketplace](https://www.zaproxy.org/addons/)
+* Popular Extensions:
+  * Advanced SQL Injection Scanner: Provides more in-depth testing for SQL injection vulnerabilities.
+  * Port Scanner: A built-in port scanner to find open ports on a target.
+  * HUD (Heads Up Display): A new UI that provides contextual security information as you browse.
