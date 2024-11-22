@@ -11,7 +11,7 @@
 ## **1. Installation**
 
 ### **Windows:**
-1. Visit the Docker Scout .
+1. Visit the Docker Scout . [Visit the Docker Scout](https://github.com/docker/scout/releases)
 2. Download the latest installer (`Docker-Scout-Setup.exe`).
 3. Open Command Prompt and run:
    ```bash
