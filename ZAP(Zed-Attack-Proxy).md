@@ -9,17 +9,14 @@ ZAP, or "Zed Attack Proxy," is an open-source web application security scanner d
 ## **Installation steps**
 ### 1.Download ZAP
  * Visit [OWASP ZAP Downloads page ](https://www.zaproxy.org/download/)
- * Select the Windows .exe installer.
-##
+ * Select the Windows .exe installer
 ### 2.Run the installer
- * Double-click the downloaded .exe file.
- * Follow the installation prompts to complete the setup.
-##
+ * Double-click the downloaded .exe file
+ * Follow the installation prompts to complete the setup
 ### 3. Launch ZAP
- * Open ZAP from the Start Menu or search for "ZAP" in the Windows search bar.
-##
+ * Open ZAP from the Start Menu or search for "ZAP" in the Windows search bar
 ### 4.Configure Proxy
-  * Set your browser to use 127.0.0.1 (localhost) and port 8080 for proxy settings.
+  * Set your browser to use 127.0.0.1 (localhost) and port 8080 for proxy settings
 
 ## **Configuration**
 Proxy Interception: Fundamentally, ZAP serves as an intercepting proxy. In other words, ZAP intercepts and examines all HTTP/S communication while positioned in between the browser and the web application. If you set up ZAP as your browser's proxy, ZAP will track, examine, and even alter requests and answers in real time. Proxy Setup: “Configure ZAP to act as a proxy between your browser and the web application. In ZAP’s settings, assign 127.0.0.1 as the address and 8080 as the port. This intercepts web traffic for analysis.” SSL Configuration: Briefly cover SSL setup to enable secure traffic interception, especially useful for testing HTTPS sites
@@ -184,7 +181,7 @@ To check for typical vulnerabilities, ZAP will send the server specially constru
    * You can even script custom login mechanisms using ZAP's built-in scripting interface.
     ![Screenshot 2024-11-11 170353](https://github.com/user-attachments/assets/004dc60e-372c-413c-9cef-8881ae584574)
     
-     **Fig 16: This figure shows Context settings, you can specify login URLs, session management methods, and parameters that indicate a logged-in session**
+    **Fig 16: This figure shows Context settings, you can specify login URLs, session management methods, and parameters that indicate a logged-in session**
 
 ### Saving and Analyzing Reports
 * Generate a report:
@@ -193,6 +190,7 @@ To check for typical vulnerabilities, ZAP will send the server specially constru
     ![Screenshot 2024-10-06 225805](https://github.com/user-attachments/assets/c66b2d75-9480-4e00-ab78-1e824e2f5ed9)
     
     **Fig 17: This figure shows the Report File formate i.e; .html**
+
 * Review Alerts
    * ZAP will categorize the vulnerabilities found (e.g., XSS, SQL Injection) under the Alerts tab. Each alert has detailed descriptions and recommended fixes
     ![Screenshot 2024-11-11 170948](https://github.com/user-attachments/assets/38a2e34b-b4bc-48ac-8ff4-4af828899a21)
