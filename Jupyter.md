@@ -135,7 +135,8 @@ Image 10: Python in jupyter notebook
 
 
 ## Troubleshooting
-* Used to check for port conflicts 
+
+If you are unable to open the jupyter in the browser, make sure that port 6002 is properly mapped to the docker. You can also used this command to check for port conflicts.
 
 ##
     docker run -p 82:82 -p 5002:5002 -p 6002:6002 team2-app
