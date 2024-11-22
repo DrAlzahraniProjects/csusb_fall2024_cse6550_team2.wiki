@@ -8,39 +8,18 @@ ZAP, or "Zed Attack Proxy," is an open-source web application security scanner d
 
 ## **Installation steps**
 ### 1.Download ZAP
- * Go to the [OWASP ZAP Downloads page ](https://www.zaproxy.org/download/)
- * Choose the appropriate installer for your operating system:
-    * Windows: .exe
-    * Mac: .dmg
-    * Linux: .tar.gz
+ * Visit [OWASP ZAP Downloads page ](https://www.zaproxy.org/download/)
+ * Select the Windows .exe installer.
 ##
-### 2.Install Zap
- * Windows
-    * Run the installer and follow the prompts
- * Mac 
-    * Open the downloaded .dmg file drag ZAP to the applications folder
- * Linux
-    * Extract the downloaded file
+### 2.Run the installer
+ * Double-click the downloaded .exe file.
+ * Follow the installation prompts to complete the setup.
 ##
-       tar -xzf ZAP_2.x.x_Linux.tar.gz
-##
-   Navigate to the directory and run
-##  
-       ./zap.sh
-##
-
 ### 3. Launch ZAP
- * Windows: Open ZAP from the start menu
- * Mac: Launch ZAP from applications
- * Linux: Run
+ * Open ZAP from the Start Menu or search for "ZAP" in the Windows search bar.
 ##
-    ./zap.sh
-##
-
 ### 4.Configure Proxy
-  * Set your browser to use ZAP as a proxy:
-     * Host: localhost
-     * Port: 8080
+  * Set your browser to use 127.0.0.1 (localhost) and port 8080 for proxy settings.
 
 ## **Configuration**
 Proxy Interception: Fundamentally, ZAP serves as an intercepting proxy. In other words, ZAP intercepts and examines all HTTP/S communication while positioned in between the browser and the web application. If you set up ZAP as your browser's proxy, ZAP will track, examine, and even alter requests and answers in real time. Proxy Setup: “Configure ZAP to act as a proxy between your browser and the web application. In ZAP’s settings, assign 127.0.0.1 as the address and 8080 as the port. This intercepts web traffic for analysis.” SSL Configuration: Briefly cover SSL setup to enable secure traffic interception, especially useful for testing HTTPS sites
@@ -99,7 +78,6 @@ Fig 4: Home page of Chrome
 * Choose the manual proxy configuration option.
 * Set the HTTP Proxy to 127.0.0.1 and the Port to 8080.
 ![Screenshot 2024-10-06 224207](https://github.com/user-attachments/assets/6e1d365f-c3d1-4281-ae26-c3316b6b207c)
-
 Fig 6: Open Connection Settings inside Chrome browser
 
 * Check the option to use this proxy for all protocols.
@@ -147,7 +125,7 @@ To find every page and link on a website, ZAP's Spider tool crawls it. When mapp
 
    * ZAP will crawl the site and find all accessible pages
      ![Screenshot 2024-10-06 225132](https://github.com/user-attachments/assets/2d8bd7eb-cea9-49fe-b0bc-676839fcdee9)
-      Fig 10: Pages that are accessible to check vulnerabilities in ZAP tool
+     Fig 10: Pages that are accessible to check vulnerabilities in ZAP tool
 
    * Configure the Spider:
      * In the Sites pane, right-click on the website you want to spider and choose Attack > Spider Site.
@@ -180,7 +158,7 @@ To check for typical vulnerabilities, ZAP will send the server specially constru
    * Authentication Setup : Authentication is required for many online applications, and ZAP can be configured to handle authenticated sessions.
    1. Context Management: ZAP uses Contexts to manage various aspects of a website, including login and logout mechanisms. To set up authentication, right-click on a site in the Sites pane and select Include in Context.
    ![Screenshot 2024-11-11 164034](https://github.com/user-attachments/assets/3bb37447-b413-44de-b3dc-0cf874e25c9a)
-    Fig 15: Figure shows the context management setup
+   Fig 15: Figure shows the context management setup
 
    2. Configure Authentication:
    * In the Context settings, you can specify login URLs, session management methods, and parameters that indicate a logged-in session.
@@ -192,15 +170,15 @@ To check for typical vulnerabilities, ZAP will send the server specially constru
    * After scanning, go to Reports > Generate Report
    * Choose the format (HTML, XML) and location to save the file
     ![Screenshot 2024-10-06 225805](https://github.com/user-attachments/assets/c66b2d75-9480-4e00-ab78-1e824e2f5ed9)
-     Fig 17: This figure shows the Report File formate i.e; .html
+    Fig 17: This figure shows the Report File formate i.e; .html
 * Review Alerts
    * ZAP will categorize the vulnerabilities found (e.g., XSS, SQL Injection) under the Alerts tab. Each alert has detailed descriptions and recommended fixes
     ![Screenshot 2024-11-11 170948](https://github.com/user-attachments/assets/38a2e34b-b4bc-48ac-8ff4-4af828899a21)
-     Fig 18: The summery of the alerts in side the report
+    Fig 18: The summery of the alerts in side the report
     ![Screenshot 2024-11-11 171011](https://github.com/user-attachments/assets/5178a55e-31f3-4825-822d-5d925dc3ffa2)
-     Fig 19: The fig represents the types of alerts, Risk level and no of instances
+    Fig 19: The fig represents the types of alerts, Risk level and no of instances
     ![Screenshot 2024-11-11 171035](https://github.com/user-attachments/assets/e7c2b0ee-a8ca-4a7e-aee6-d858e9dc3b60)
-     Fig 20: The fig represents the alert Missing click-jacking header.
+    Fig 20: The fig represents the alert Missing click-jacking header.
 
 ## Troubleshooting
 ### Step 1: Check Windows Firewall Settings
