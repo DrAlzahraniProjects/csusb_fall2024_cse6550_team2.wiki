@@ -12,8 +12,9 @@
 Docker Scout is integrated into Docker Desktop, which is compatible with Windows, macOS, and Linux. Below are detailed installation instructions for each platform.
 ### **Windows:**
 1. Visit the Docker Scout . 
-2. Download the latest installer (`Docker-Scout-Setup.exe`).
-3. Open Command Prompt and run:
+2. Download the latest installer file (`Docker-Scout-Setup.exe`).
+3. Run the downloaded file to install Docker Scout.
+4. After installation, open Command Prompt and verify the installation by running:
    ```bash
    docker-scout --version
    ```
