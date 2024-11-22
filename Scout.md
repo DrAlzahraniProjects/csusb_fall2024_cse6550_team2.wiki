@@ -18,7 +18,10 @@ Docker Scout is integrated into Docker Desktop, which is compatible with Windows
    ```bash
    docker-scout --version
    ```
-
+    Expected Output: 
+   ```bash
+   Docker Scout version 1.2.3
+   ```
 ### **macOS:**
 1. Open Terminal and run:
    ```bash
