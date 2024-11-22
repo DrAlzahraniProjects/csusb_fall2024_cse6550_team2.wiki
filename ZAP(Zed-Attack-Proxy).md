@@ -39,11 +39,13 @@ Open ZAP on your machine
 
 * Click on the Tools menu and choose Options
 ![Screenshot 2024-10-06 222912](https://github.com/user-attachments/assets/0d345f16-023d-407c-a224-2515f1c2fd76)
-Fig 2: Open Tools menu and choose Options
+
+**Fig 2: Open Tools menu and choose Options**
 
 * Under the Local Proxy settings, ensure that the default proxy port is set (e.g., 8080). You can change this if needed
 ![Screenshot 2024-10-06 223154](https://github.com/user-attachments/assets/f2fcad92-4d47-41d9-8b33-ec6760655aab)
-Fig 3: Options of ZAP tool
+
+**Fig 3: Options of ZAP tool**
 
 Why IP address 127.0.0.1 and port 8080 are used?
 
@@ -72,15 +74,19 @@ This configuration (127.0.0.1:8080) is important in OWASP ZAP for several reason
 ### Step 2: Configure Your Browser to Use ZAP as a Proxy
 * Open chrome and go to settings
 ![Screenshot 2024-10-06 223635](https://github.com/user-attachments/assets/729f01a6-55d4-488f-b031-8f36016886e7)
-Fig 4: Home page of Chrome
+
+**Fig 4: Home page of Chrome**
 
 * Check the system settings and click on Settings.
-![Screenshot 2024-10-06 223837](https://github.com/user-attachments/assets/51fd24d3-2281-442d-ae3e-7f2657213b57)Fig 5: Search Network settings inside Chrome browser
+![Screenshot 2024-10-06 223837](https://github.com/user-attachments/assets/51fd24d3-2281-442d-ae3e-7f2657213b57)
+
+**Fig 5: Search Network settings inside Chrome browser**
 
 * Choose the manual proxy configuration option.
 * Set the HTTP Proxy to 127.0.0.1 and the Port to 8080.
 ![Screenshot 2024-10-06 224207](https://github.com/user-attachments/assets/6e1d365f-c3d1-4281-ae26-c3316b6b207c)
-Fig 6: Open Connection Settings inside Chrome browser
+
+**Fig 6: Open Connection Settings inside Chrome browser**
 
 * Check the option to use this proxy for all protocols.
 * Click OK to apply the settings.
@@ -88,11 +94,13 @@ Fig 6: Open Connection Settings inside Chrome browser
 ### Step 3: Test the Proxy Setup
 * In your browser, visit a simple website (e.g., http://testphp.vulnweb.com/)
 ![Screenshot 2024-10-06 224357](https://github.com/user-attachments/assets/4ad36040-4da6-48b5-a7a2-3c7abeb75e03)
-Fig 7: Opening Example website (http://testphp.vulnweb.com/) to test the vulnerabilities inside the Chrome 
+
+**Fig 7: Opening Example website (http://testphp.vulnweb.com/) to test the vulnerabilities inside the Chrome**
 
 * In ZAP, you should see the traffic captured in the Sites or History tab
 ![Screenshot 2024-10-06 224427](https://github.com/user-attachments/assets/f3081438-dcc4-4743-aa49-9e6b7b534080)
-Fig 8: Traffic of the website inside the ZAP tool
+
+**Fig 8: Traffic of the website inside the ZAP tool**
 
 ## **Implementation**
 * Active vs. Passive Scanning: Briefly outline the scenarios and purposes for each type of scan. For instance, passive scanning is useful for initial analysis, while active scanning is suited for more in-depth testing.
@@ -123,17 +131,21 @@ To find every page and link on a website, ZAP's Spider tool crawls it. When mapp
 * SQL Injection Detection: "Enable ZAP's SQL injection test rules, then run an active scan to see if the application is vulnerable. Look for entries under ‘Injection Flaws’ in the report." Example Code: Provide code snippets or JSON configurations for automated workflows with zap-cli.
    * In ZAP, enter the URL of the website you want to scan in the URL to Attack field at the top
      ![Screenshot 2024-10-06 224829](https://github.com/user-attachments/assets/5954ab44-eb0b-44bf-98e5-381e16656665)
-     Fig 9: Entering the URL manually to check the vulnerabilities in ZAP tool
+     
+     **Fig 9: Entering the URL manually to check the vulnerabilities in ZAP tool**
 
    * ZAP will crawl the site and find all accessible pages
      ![Screenshot 2024-10-06 225132](https://github.com/user-attachments/assets/2d8bd7eb-cea9-49fe-b0bc-676839fcdee9)
-     Fig 10: Pages that are accessible to check vulnerabilities in ZAP tool
+
+     **Fig 10: Pages that are accessible to check vulnerabilities in ZAP tool**
 
    * Configure the Spider:
      * In the Sites pane, right-click on the website you want to spider and choose Attack > Spider Site.
      * In the Spider configuration, choose the scope (domains and subdomains) and hit Start. On Spider tab we can see the following.
      ![Screenshot 2024-10-06 225039](https://github.com/user-attachments/assets/88a53a57-de16-432c-9806-057ec0161cc0)
-     Fig 11: Performing Spidering Operation
+
+     **Fig 11: Performing Spidering Operation**
+
      * As the Spider runs, you’ll see new URLs appear in the Sites pane, indicating that they’ve been discovered. ZAP can also discover hidden or hard- 
        to-find pages.
    * Perform Active Scanning
@@ -142,11 +154,14 @@ To find every page and link on a website, ZAP's Spider tool crawls it. When mapp
 To check for typical vulnerabilities, ZAP will send the server specially constructed queries.
     * After the spider has completed, click on the + symbol and select Active Scan
     ![Screenshot 2024-10-06 225359](https://github.com/user-attachments/assets/6e2b5db2-7a9f-498c-9aff-3f15b065d7e6)
-    Fig 12: This shows Performing active scanning
+    
+    **Fig 12: This shows Performing active scanning**
 
    * ZAP will perform vulnerability tests on the website
     ![Screenshot 2024-10-06 225435](https://github.com/user-attachments/assets/b2cce54d-df3e-4a42-b7de-97cc011306bc)
-    Fig 13: Zap performing vulnerabilities test
+    
+    **Fig 13: Zap performing vulnerabilities test**
+
 ### Step 2: Review the Results
 * Vulnerability Severity Levels: As the scan progresses, vulnerabilities will appear in the Alerts tab, categorized by severity: low, medium, high, and critical. Each alert can be clicked for more detailed information, including the method of discovery and suggested corrective actions.
 * Customizing the Scan Policy: You can customize the scan policy by enabling or disabling specific attack types. This feature is useful when testing specific areas of the web application.
@@ -154,44 +169,57 @@ To check for typical vulnerabilities, ZAP will send the server specially constru
    * As ZAP scans, it will log any security issues in the Alerts tab.
    * You can view detailed information about each alert, including risk levels and possible exploitations
     ![Screenshot 2024-11-11 164643](https://github.com/user-attachments/assets/6115d467-cd79-453c-91a0-8e01203e6272)
-    Fig 14: Viewing Alerts of the website inside ZAP tool
+    
+    **Fig 14: Viewing Alerts of the website inside ZAP tool**
 
 ### Step 3:Authentication and Session Handling
    * Authentication Setup : Authentication is required for many online applications, and ZAP can be configured to handle authenticated sessions.
    1. Context Management: ZAP uses Contexts to manage various aspects of a website, including login and logout mechanisms. To set up authentication, right-click on a site in the Sites pane and select Include in Context.
    ![Screenshot 2024-11-11 164034](https://github.com/user-attachments/assets/3bb37447-b413-44de-b3dc-0cf874e25c9a)
-   Fig 15: Figure shows the context management setup
+   
+   **Fig 15: Figure shows the context management setup**
 
    2. Configure Authentication:
    * In the Context settings, you can specify login URLs, session management methods, and parameters that indicate a logged-in session.
    * You can even script custom login mechanisms using ZAP's built-in scripting interface.
     ![Screenshot 2024-11-11 170353](https://github.com/user-attachments/assets/004dc60e-372c-413c-9cef-8881ae584574)
-    Fig 16: This figure shows Context settings, you can specify login URLs, session management methods, and parameters that indicate a logged-in session
+    
+     **Fig 16: This figure shows Context settings, you can specify login URLs, session management methods, and parameters that indicate a logged-in session**
+
 ### Saving and Analyzing Reports
 * Generate a report:
    * After scanning, go to Reports > Generate Report
    * Choose the format (HTML, XML) and location to save the file
     ![Screenshot 2024-10-06 225805](https://github.com/user-attachments/assets/c66b2d75-9480-4e00-ab78-1e824e2f5ed9)
-    Fig 17: This figure shows the Report File formate i.e; .html
+    
+    **Fig 17: This figure shows the Report File formate i.e; .html**
 * Review Alerts
    * ZAP will categorize the vulnerabilities found (e.g., XSS, SQL Injection) under the Alerts tab. Each alert has detailed descriptions and recommended fixes
     ![Screenshot 2024-11-11 170948](https://github.com/user-attachments/assets/38a2e34b-b4bc-48ac-8ff4-4af828899a21)
-    Fig 18: The summery of the alerts in side the report
+    
+    **Fig 18: The summery of the alerts in side the report**
+
     ![Screenshot 2024-11-11 171011](https://github.com/user-attachments/assets/5178a55e-31f3-4825-822d-5d925dc3ffa2)
-    Fig 19: The fig represents the types of alerts, Risk level and no of instances
+    
+    **Fig 19: The fig represents the types of alerts, Risk level and no of instances**
+
     ![Screenshot 2024-11-11 171035](https://github.com/user-attachments/assets/e7c2b0ee-a8ca-4a7e-aee6-d858e9dc3b60)
-    Fig 20: The fig represents the alert Missing click-jacking header.
+    
+    **Fig 20: The fig represents the alert Missing click-jacking header**
 
 ## Troubleshooting
 ### Step 1: Check Windows Firewall Settings
 * If ZAP can’t bind to a port or access certain resources, ensure that Windows Firewall isn’t blocking it. Allow ZAP through the firewall if necessary
 ![Screenshot 2024-10-06 230252](https://github.com/user-attachments/assets/4ed70c50-7107-415f-895f-666e9c0a2f36)
-Fig 21: Security settings of Windows
+
+**Fig 21: Security settings of Windows**
 
 ### Step 2: Permission Issues
 * Ensure that ZAP has the necessary permissions on your computer to intercept traffic, especially if testing local websites
 ![Screenshot 2024-10-06 230313](https://github.com/user-attachments/assets/23f03840-27d3-41c9-8e05-766c800306fd)
-Fig 22: Allowing the ZAP through the firewall
+
+**Fig 22: Allowing the ZAP through the firewall**
+
 What are the general troubleshooting tips for ZAP(Zed Attack Proxy)
 1. ZAP Not Starting or Crashing
 * Verify Java Installation: ZAP requires Java to run. Confirm Java is installed by running java --version in the terminal.
