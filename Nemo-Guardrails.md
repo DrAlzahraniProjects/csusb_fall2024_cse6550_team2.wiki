@@ -21,6 +21,7 @@ Start with the Python 3.9 slim image as the base for efficiency.
 FROM python:3.9-slim
 ```
 ![Python-L](https://github.com/user-attachments/assets/4de688f0-c12a-4e12-b149-9ccea94bb431)
+#### Figure 1: The base image python:3.11-slim used for the Docker container.
 
 #### Advantages of Using a Slim Base Image (Summary):
 * Efficiency: Faster image pull and build times, reducing CI/CD pipeline delays and storage costs.
@@ -37,6 +38,7 @@ Install the essential dependencies:
 RUN apt-get update && apt-get install -y wget
 ```
 ![ss2-L](https://github.com/user-attachments/assets/0168a938-57d8-4f86-a221-83323808c671)
+#### Figure 2: Installing system dependencies using apt-get in the Docker container.
 
 #### apt-get update && apt-get install
 * Apt-get update: updates the system's package list from repositories, ensuring access to the latest versions, reducing dependency conflicts, and improving installation speed. Regular use helps maintain security and keep packages up-to-date.
@@ -51,20 +53,28 @@ RUN pip install --no-cache-dir nemo_toolkit[all] nemo-guardrails
 
 ```
 ![nemo-inst_L](https://github.com/user-attachments/assets/f6a0f742-cf39-4607-91db-195a329919ae)
+#### Figure 3: Installing the NeMo toolkit and its dependencies using pip.
 
+#### What is NeMo?
+
+* NVIDIA created the open-source NeMo (NVIDIA Neural Modules) toolbox, which offers parts for creating conversational AI models. It is appropriate for a number of applications, such as text-to-speech synthesis, natural language processing (NLP), and voice recognition, since it makes it simple for users to create, train, and implement models.
+
+#### Why is NeMo Beneficial?
+
+* Because of NeMo's modular architecture, users may build sophisticated models without having to start from scratch by combining different parts, such encoders and decoders. Users may save a significant amount of time and computing resources by fine-tuning the pre-trained models included in the toolbox for their particular applications.
 
 ---
 
 ## **2. Configuration**
 ### **Step-1: Set Environment Variables**
-Define necessary environment variables for configuration:
 
+Once the required software has been installed, we must set up our environment for best performance. Setting up environment variables that NeMo Guardrails will use during runtime is one of the initial tasks.
 ```bash
 ENV GUARDRAILS_CONFIG=/app/guardrails_config.yaml
 
 ```
 <img width="482" alt="Screenshot 2024-10-13 at 11 17 51 PM" src="https://github.com/user-attachments/assets/b2648339-e5e8-4195-9532-a2f80eed888b">
-
+#### Figure 4: Setting environment variables for NeMo, specifying the data path.
 ### **Step 2: Create and Add Configuration File**
 Example guardrails_config.yaml:
 ```yaml
