@@ -24,9 +24,9 @@ FROM python:3.9-slim
 #### Figure 1: The base image python:3.11-slim used for the Docker container.
 
 #### Advantages of Using a Slim Base Image (Summary):
-* Efficiency: Faster image pull and build times, reducing CI/CD pipeline delays and storage costs.
+* Efficiency: Faster image pull and build times, reducing ```CI/CD``` pipeline delays and storage costs.
 * Security: Smaller attack surface with fewer packages, making auditing and compliance easier.
-* Deployment Speed: Quicker container startup and resource provisioning, ideal for serverless and microservices architectures.
+* Deployment Speed: Quicker container startup and resource provisioning, ideal for server less and microservices architectures.
 * Simplicity: Minimal components streamline development and maintenance, improving documentation and onboarding.
 * Consistency: Ensures uniform environments by limiting unnecessary dependencies, reducing deployment issues.
 
@@ -43,7 +43,7 @@ RUN apt-get update && apt-get install -y wget
 #### apt-get update && apt-get install
 * Apt-get update: updates the system's package list from repositories, ensuring access to the latest versions, reducing dependency conflicts, and improving installation speed. Regular use helps maintain security and keep packages up-to-date.
 
-* Apt-get install -y wget: -y installs wget without user prompts, using the -y flag. wget is a versatile tool for downloading files via HTTP, HTTPS, and FTP, often used for retrieving datasets or resources during builds. It supports recursive downloads and resuming interrupted transfers.
+* Apt-get install -y wget: ```-y``` installs ```wget``` without user prompts, using the ```-y flag```. ```wget``` is a versatile tool for downloading files via HTTP, HTTPS, and FTP, often used for retrieving datasets or resources during builds. It supports recursive downloads and resuming interrupted transfers.
 
 ### **Step-3: Install NeMo Toolkit and Nemo Guardrails**
 Install NeMo toolkit and guardrails using pip:
@@ -73,7 +73,13 @@ Once the required software has been installed, we must set up our environment fo
 ENV GUARDRAILS_CONFIG=/app/guardrails_config.yaml
 
 ```
+#### Importance of Environment Variables
+
+* NEMO_DATA_PATH: This variable defines the directory where NeMo stores its data. Setting it ensures the toolkit can easily access required datasets and files for model training and evaluation.
+
+* Other Environment Variables: Beyond ```NEMO_DATA_PATH```, you can configure additional environment variables to further optimize and customize the setup.
 <img width="482" alt="Screenshot 2024-10-13 at 11 17 51 PM" src="https://github.com/user-attachments/assets/b2648339-e5e8-4195-9532-a2f80eed888b">
+
 #### Figure 4: Setting environment variables for NeMo, specifying the data path.
 ### **Step 2: Create and Add Configuration File**
 Example guardrails_config.yaml:
@@ -89,9 +95,14 @@ message: "Sorry, I cannot discuss this topic."
 ```dockerfile
 COPY guardrails_config.yaml /app/guardrails_config.yaml
 ```
+#### Puypose of ```.yaml```
+* Configuration File: The ```guardrails_config.yaml``` file likely contains essential settings or rules for NeMo Guardrails to manage conversational flow and enforce guidelines.
+* Container Access: By copying it into the Docker image, the application running inside the container can easily access and use the configuration during runtime.
+* Portability: Including the configuration in the image ensures consistent behavior across environments (development, staging, production).
+* Simplifies Deployment: Avoids the need to manually transfer the file to the container after deployment.
 
 <img width="450" alt="Screenshot 2024-10-13 at 11 19 31 PM" src="https://github.com/user-attachments/assets/28e58953-1311-4c18-8f11-95235e6400be">
-
+Figure 5: Creating and adding configuration file
 ---
 
 ## **3. Implementation**
