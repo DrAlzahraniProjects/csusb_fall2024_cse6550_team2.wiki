@@ -9,7 +9,7 @@
 
 ---
 
-## **1. Installation**
+## **Installation**
 
 ###  Base Image
 
@@ -37,7 +37,7 @@ Mambaforge is a pre-built version of Miniforge that includes Mamba. Mamba is a f
 * ```bash miniforge.sh```: Runs the installer.
 * ```rm miniforge.sh```: Cleans up after the installation to reduce the image size.
 
-## **2. Configuration**
+## **Configuration**
 
 ### Setting Environment Variables
 Environment variables are key to configuring how the system behaves. For Docker containers, these variables ensure that Python runs efficiently and that package management tools work seamlessly without requiring manual input.
@@ -64,7 +64,7 @@ To ensure the environment is easily accessible, the bin directory from the team3
 
 * Adds the Python executables from ```team2_env``` to the system’s PATH, making them available globally.
 
-## **3. Implementation**
+## **Implementation**
 
 ### Setting Up Environment
 After the base environment is set up, the necessary Python environment is created with Mamba. This ensures that all dependencies are isolated within the ```team2_env``` environment.
@@ -82,7 +82,7 @@ The next step is installing the required dependencies for the project, which are
 * ```mamba clean --all -f -y```: Cleans up package caches to reduce the Docker image size.
 
 
-## **4. Usage**
+## **Usage**
 
 ### Building the Docker Image
 To create the Docker image, run the following command:
@@ -132,7 +132,7 @@ This instruction makes port 5002 available for external connections. While EXPOS
 In this case, port 5002 is used for the Streamlit application.
 
 
-## **5. Troubleshooting**
+## **Troubleshooting**
 
 ### Unsupported Architecture Error
 If the system's architecture is not supported (neither ```x86_64``` nor ```aarch64```), the Docker build will exit with an error. 
