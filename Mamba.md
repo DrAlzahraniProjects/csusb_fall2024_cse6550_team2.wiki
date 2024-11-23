@@ -15,8 +15,13 @@
 
 In Docker, a base image is a starting point for creating a new Docker image. For this project, we use the ```python:3.11-slim``` base image. It’s a lightweight version of Python 3.11, which minimizes the size of the Docker image and speeds up build and execution times. It contains only the essential parts needed to run Python applications.
 
+![p1](https://github.com/user-attachments/assets/40d3c6da-77bd-4ab1-a2fd-c7f7539ad6d2)
+
 ### System Dependencies
 Before installing Mamba, we need to install some necessary system dependencies. These are the tools that will allow us to download Mambaforge and perform other tasks needed for the setup:
+
+![Screenshot 2024-11-22 204907](https://github.com/user-attachments/assets/e99a3f68-7894-412e-b697-be85ef88b842)
+
 
 * ```apt-get update```: Updates the list of available packages.
 * ```apt-get install -y```: Installs the packages (wget, bzip2, and ca-certificates).
@@ -24,6 +29,8 @@ Before installing Mamba, we need to install some necessary system dependencies. 
 
 Mambaforge Installation
 Mambaforge is a pre-built version of Miniforge that includes Mamba. Mamba is a faster, more efficient alternative to Conda for managing Python environments. This section of the Dockerfile detects the system architecture (whether the machine is x86_64 or aarch64) and installs the correct version of Mambaforge.
+
+![Screenshot 2024-11-22 205234](https://github.com/user-attachments/assets/923e472e-a6a1-4e7f-98c1-4fa0a9d10378)
 
 * ```arch=$(uname -m)```: Checks the system’s architecture.
 * ```wget```: Downloads the installation script for the correct Mambaforge version.
@@ -35,6 +42,8 @@ Mambaforge is a pre-built version of Miniforge that includes Mamba. Mamba is a f
 ### Setting Environment Variables
 Environment variables are key to configuring how the system behaves. For Docker containers, these variables ensure that Python runs efficiently and that package management tools work seamlessly without requiring manual input.
 
+![image](https://github.com/user-attachments/assets/117ab802-8284-4447-8a91-fe831afc5da8)
+
 * ```DEBIAN_FRONTEND=noninteractive```: Prevents the package manager from asking for user input.
 * ```PYTHONUNBUFFERED=1```: Forces Python to output logs directly (no buffering), which is important for real-time logging in containers.
 * ```PYTHONDONTWRITEBYTECODE=1```: Prevents Python from generating .pyc files, saving space.
@@ -42,10 +51,16 @@ Environment variables are key to configuring how the system behaves. For Docker 
 ### Environment Setup
 Once Mambaforge is installed, we create a new isolated Python environment. This ensures that your project's dependencies won’t interfere with other projects or system-wide installations.
 
+![image](https://github.com/user-attachments/assets/2cc101ff-8875-4cfe-ba52-507ab041b7ff)
+
+
 * ```mamba create -n team2_env python=3.11 -y```: Creates a Python 3.11 environment named ```team2_env```.
 
 ### Adding Conda Environment to PATH
 To ensure the environment is easily accessible, the bin directory from the team3_env environment is added to the system’s PATH variable. This allows you to run commands like python or pip without needing to specify their full path.
+
+![image](https://github.com/user-attachments/assets/ebcb4b66-dbf4-4dd1-959e-62aa41576fbd)
+
 
 * Adds the Python executables from ```team2_env``` to the system’s PATH, making them available globally.
 
@@ -54,8 +69,13 @@ To ensure the environment is easily accessible, the bin directory from the team3
 ### Setting Up Environment
 After the base environment is set up, the necessary Python environment is created with Mamba. This ensures that all dependencies are isolated within the ```team2_env``` environment.
 
+![Screenshot 2024-11-22 205433](https://github.com/user-attachments/assets/802d531e-5136-40ed-955e-65931465ca58)
+
 ### Installing Dependencies
 The next step is installing the required dependencies for the project, which are listed in ```requirements.txt```. This is done using Mamba to ensure fast and efficient package installation.
+
+![image](https://github.com/user-attachments/assets/6ecab6ac-a2f0-4b31-b7a3-8d5ac34b9d7a)
+
 
 * ```COPY requirements.txt /app/requirements.txt```: Copies the ```requirements.txt``` file into the Docker image.
 * ```RUN mamba install --yes --file requirements.txt```: Installs the dependencies listed in ```requirements.txt```.
