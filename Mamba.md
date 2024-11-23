@@ -87,14 +87,52 @@ The next step is installing the required dependencies for the project, which are
 ### Building the Docker Image
 To create the Docker image, run the following command:
 
+![o1](https://github.com/user-attachments/assets/41b3baff-928b-4abf-ba64-89829b7c2d06)
+
 * ```docker build -t team2_app .```: Builds the Docker image from the current directory (.) and tags it as ```team2-app```.
+
+This command reads the instructions from the Dockerfile and creates an image named team2-app. Building the Docker image involves several steps:
+
+* **Downloading the Base Image**: The image starts with the ```python:3.10-slim``` base image.
+* **Installing System Dependencies**: Necessary system dependencies like ```wget```, ```bzip2```, and ```python3-dev``` are installed.
+* **Installing Mambaforge**: Mambaforge is downloaded and installed based on the architecture (x86_64 or aarch64).
+* **Setting up Python Environment**: A Python 3.10 environment (```team2_env```) is created using Mamba.
+* **Installing Python Packages**: Dependencies from ```requirements.txt``` are installed, followed by additional Python packages via ```pip```.
+
+After the image is built, you’ll have a fully contained, ready-to-run version of your application that can be deployed anywhere Docker is supported.
+
+### Why Is Containerization Important?
+* **Portability**: Docker images encapsulate all the software, libraries, and dependencies needed to run your application. This ensures your container can run on different systems or cloud environments without compatibility issues.
+
+* **Consistency**: Docker ensures the environment your application runs in is identical from development to production. This eliminates the "it works on my machine" problem, as the container guarantees a consistent runtime environment.
+
+* **Scalability**: Docker simplifies scaling applications by allowing you to run multiple instances of the same container across various servers or cloud nodes.
+
+By containerizing your application, you make deployment, scaling, and maintenance more efficient, especially in complex production environments.
 
 ### Running the Container
 Once the image is built, run the container with the following command:
 
+![o2](https://github.com/user-attachments/assets/5ab697c8-924a-4df4-9faf-abfb96f58614)
+
+
 * ```docker run -d```: Runs the container in the background (detached mode).
-* ```--p 5002:5002``: Maps port 5002 on the host to port 5002 inside the container, which is essential for web applications.
+* ```--p 5002:5002```: Maps port 5002 on the host to port 5002 inside the container, which is essential for web applications.
 * ```team2-app```: The name of the Docker image.
+
+After running the command, the container will start, and your application will be accessible at:
+
+```http://localhost:5002```
+
+### Exposed Ports
+To ensure that the application is accessible from outside the container, the Dockerfile includes an EXPOSE instruction:
+
+![image](https://github.com/user-attachments/assets/a89076ea-bfd7-4cbe-b74c-088d0f5637e2)
+
+This instruction makes port 5002 available for external connections. While EXPOSE doesn't automatically map the port to the host, it documents which port the application runs on and enables you to bind this port to the host when running the container.
+
+In this case, port 5002 is used for the Streamlit application.
+
 
 ## **5. Troubleshooting**
 
