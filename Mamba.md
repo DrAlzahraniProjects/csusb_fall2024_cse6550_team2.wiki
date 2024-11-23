@@ -120,9 +120,7 @@ Once the image is built, run the container with the following command:
 * ```--p 5002:5002```: Maps port 5002 on the host to port 5002 inside the container, which is essential for web applications.
 * ```team2-app```: The name of the Docker image.
 
-After running the command, the container will start, and your application will be accessible at:
-
-```http://localhost:5002```
+After running the command, the container will start, and your application will be accessible at: [http://localhost:5002](http://localhost:5002)
 
 ### Exposed Ports
 To ensure that the application is accessible from outside the container, the Dockerfile includes an EXPOSE instruction:
@@ -166,21 +164,19 @@ If the Streamlit app doesn’t start, verify:
 
 ### Package Compatibility Issues:
 
-1. Problem: Conflicting versions between Mamba-installed packages and system dependencies.
+* Problem: Conflicting versions between Mamba-installed packages and system dependencies.
+* Solution: Use ``` mamba create -n <env_name> <package=version> ``` to specify compatible versions. Run mamba info for details.
 
+### Environment Conflicts:
 
-> Solution: Use ``` mamba create -n <env_name> <package=version> ``` to specify compatible versions. Run mamba info for details.
-Environment Conflicts:
-
-2. Problem: Errors when switching environments.
-
-> Solution: Clear caches with ``` mamba clean --all ``` and restart Mamba. For persistent issues, try ``` mamba env remove -n <env_name> ``` before re-creating.
+* Problem: Errors when switching environments.
+* Solution: Clear caches with ``` mamba clean --all ``` and restart Mamba. For persistent issues, try ``` mamba env remove -n <env_name> ``` before re-creating.
 
 ### Permissions Errors on macOS/Linux:
 
-3. Problem: Restricted permissions during installation.
+* Problem: Restricted permissions during installation.
 
-> Solution: Use ```sudo mamba``` for installations requiring elevated permissions.
+* Solution: Use ```sudo mamba``` for installations requiring elevated permissions.
 
 
 For more troubleshooting tips, visit the [Mamba documentation](https://mamba.readthedocs.io/).
