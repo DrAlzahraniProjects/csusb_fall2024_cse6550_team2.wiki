@@ -87,7 +87,8 @@ Before configuring Docker Scout, ensure you have the following:
    ```
 
 ### **Windows:**
-1. Edit `Docker\scout\config.yaml`:
+1. Edit  `Docker\scout\config.yaml`:
+
    ```yaml
    enableTelemetry: true
    updateFrequency: daily
@@ -103,7 +104,8 @@ Before configuring Docker Scout, ensure you have the following:
    ```
 
 ### **macOS:**
-1. Modify `~/Library/Application Support/Docker/scout/config.yaml`:
+1. Modify  `~/Library/Application Support/Docker/scout/config.yaml`:
+   
    ```yaml
    enableTelemetry: true
    updateFrequency: daily
