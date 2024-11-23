@@ -116,18 +116,18 @@ import nemo_guardrails as ng
 ```
 * This imports the nemo_guardrails library, which provides tools to enforce conversational rules, relevance, and safety in AI chatbot interactions.
 
-### Load guardrails from configuration file
+### **Step 2: Load guardrails from configuration file**
 ```python
 guardrails = ng.Guardrails.from_config("/app/guardrails_config.yaml")
 ```
 * The ```Guardrails.from_config()``` method loads a set of pre-defined rules or policies from the ```guardrails_config.yaml``` file.
-### User query
+### **Step 3: User query**
 ```python
 user_input = "Can you discuss politics?"
 ```
 * Represents an example query from a user. In this case, the user asks about discussing politics.
 
-### Apply guardrails to user input
+### **Step 4: Apply guardrails to user input**
 ```python
 response = guardrails.apply(user_input)
 
