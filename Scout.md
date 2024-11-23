@@ -216,20 +216,59 @@ If Docker Scout provides a web interface, you can access it via your web browser
 
 ### **Common Issues:**
 
-1. **Docker Scout Installation Issues**:  
-   If you encounter issues during installation, ensure you have the correct permissions and environment:
+Problem 1: Inability to Process an Image
+ * **Cause**: Docker Scout might be unable to find the image, or the image has not been pulled.
+ * **Solution:** Check if the image exists using:
    ```bash
-   pip check
+   docker images
+   ```
+   If the image is not present, pull it with:
+   ```bash
+   docker pull <image-name>
    ```
 
-2. **Configuration Errors**:  
+Problem 2: Identification of False Positive Vulnerabilities
+* **Cause:** Vulnerabilities may be flagged for packages that are not actively used.
+* **Solution**: Confirm if a package is in use by executing:
+  ```bash
+   docker run --rm <image-name> dpkg -l | grep <package>
+   ```
+   If the package is outdated, update the base image with:
+   ```bash
+   docker pull <base-image>
+   ```
+Problem 3: Extended Analysis Time  
+* **Cause:** Analysis may be delayed due to large image sizes or network latency.  
+* **Solution:** Streamline Dockerfile commands to minimize image size and ensure a stable network connection.  
+
+Problem 4: Unavailable Docker Scout Commands
+* **Cause: **The Docker Scout CLI extension might not be installed.
+* **Solution:** Check the installation status with:
+   ```bash
+   sudo usermod -aG docker $USER
+   ```
+
+Problem 5: Permission Denied Errors
+* **Cause:** The user does not have sufficient permissions to execute Docker Scout commands.
+* **Solution: **Add the user to the Docker group with the following command:
+   ```bash
+   sudo usermod -aG docker $USER
+   ```
+Afterward, restart the terminal for the changes to take effect.
+
+
+Problem 6: Permission Denied Errors
+**Cause:** The user lacks the necessary permissions to run Docker Scout commands.
+****Solution:**** Grant permissions by adding the user to the Docker group:  
    If there are errors with Docker Scout, verify the YAML configuration file format:
    ```bash
    cat /etc/docker/scout/config.yaml
    ```
 
-3. **Testing Installed Libraries**:  
-   To check if Docker Scout is correctly installed, access the container:
-   ```bash
-   docker exec -it <container_name> /bin/bash
+Problem 6: No Vulnerabilities Detected Despite Known Issues
+* **Cause:** Docker Scout's vulnerability database might be outdated or incomplete.
+* **Solution:** Update Docker Scout using:
+  ```bash
+   docker extension update docker/scout
    ```
+
