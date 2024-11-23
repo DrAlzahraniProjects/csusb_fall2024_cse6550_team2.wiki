@@ -216,7 +216,7 @@ If Docker Scout provides a web interface, you can access it via your web browser
 
 ### **Common Issues:**
 
-Problem 1: Inability to Process an Image
+**Problem 1:** Inability to Process an Image
  * **Cause**: Docker Scout might be unable to find the image, or the image has not been pulled.
  * **Solution:** Check if the image exists using:
    ```bash
@@ -227,7 +227,7 @@ Problem 1: Inability to Process an Image
    docker pull <image-name>
    ```
 
-Problem 2: Identification of False Positive Vulnerabilities
+**Problem 2:** Identification of False Positive Vulnerabilities
 * **Cause:** Vulnerabilities may be flagged for packages that are not actively used.
 * **Solution**: Confirm if a package is in use by executing:
   ```bash
@@ -237,35 +237,35 @@ Problem 2: Identification of False Positive Vulnerabilities
    ```bash
    docker pull <base-image>
    ```
-Problem 3: Extended Analysis Time  
+**Problem 3:** Extended Analysis Time  
 * **Cause:** Analysis may be delayed due to large image sizes or network latency.  
 * **Solution:** Streamline Dockerfile commands to minimize image size and ensure a stable network connection.  
 
-Problem 4: Unavailable Docker Scout Commands
-* **Cause: **The Docker Scout CLI extension might not be installed.
+**Problem 4:** Unavailable Docker Scout Commands
+* **Cause:** The Docker Scout CLI extension might not be installed.
 * **Solution:** Check the installation status with:
    ```bash
    sudo usermod -aG docker $USER
    ```
 
-Problem 5: Permission Denied Errors
+**Problem 5**: Permission Denied Errors
 * **Cause:** The user does not have sufficient permissions to execute Docker Scout commands.
-* **Solution: **Add the user to the Docker group with the following command:
+* **Solution:** Add the user to the Docker group with the following command:
    ```bash
    sudo usermod -aG docker $USER
    ```
 Afterward, restart the terminal for the changes to take effect.
 
 
-Problem 6: Permission Denied Errors
-**Cause:** The user lacks the necessary permissions to run Docker Scout commands.
-****Solution:**** Grant permissions by adding the user to the Docker group:  
+**Problem 6:** Permission Denied Errors
+* **Cause:** The user lacks the necessary permissions to run Docker Scout commands.
+* **Solution:** Grant permissions by adding the user to the Docker group:  
    If there are errors with Docker Scout, verify the YAML configuration file format:
    ```bash
    cat /etc/docker/scout/config.yaml
    ```
 
-Problem 6: No Vulnerabilities Detected Despite Known Issues
+**Problem 7:** No Vulnerabilities Detected Despite Known Issues
 * **Cause:** Docker Scout's vulnerability database might be outdated or incomplete.
 * **Solution:** Update Docker Scout using:
   ```bash
