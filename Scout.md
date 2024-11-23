@@ -61,23 +61,12 @@ You can install Docker Scout using Homebrew or manually download and install it.
    ```bash
    sudo apt-get update
    ```
-3. Start and enable Docker(if not running already):
-   ```bash
-   sudo systemctl start docker
-   sudo systemctl enable docker
-   ```
-4. Download and install Docker Scout using `wget`, replacing `<version>` with the desired version number:
+3. Download Docker Scout (replace <version> with the latest version from [Docker Scout Releases](https://github.com/docker/scout/releases)):
    ```bash
    wget https://github.com/docker/scout/releases/download/<version>/docker-scout_<version>_amd64.deb
    sudo dpkg -i docker-scout_<version>_amd64.deb
    ```
-   For example, to install version 1.2.3, the command would look like:
-   ```bash
-   wget https://github.com/docker/scout/releases/download/1.2.3/docker-scout_1.2.3_amd64.deb
-   sudo dpkg -i docker-scout_1.2.3_amd64.deb
-   ```
-
-5. Verify the installation:
+4. Verify the installation:
    ```bash
    docker-scout --version
    ```
