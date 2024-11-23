@@ -139,7 +139,8 @@ The system must operate on university-managed or cloud-based servers capable of 
 All communication between the chatbot and the backend servers will occur over secure **HTTP/HTTPS** protocols. The system will rely on **SSL encryption** to protect sensitive academic data in transit. Additionally, the chatbot must optimize request-response cycles to deliver timely responses to users. The efficient management of API calls between the chatbot and databases will be critical for maintaining real-time data accuracy.
 
 #### 3.5 Low Fidelity Diagram
-<img width="680" alt="image" src="https://github.com/user-attachments/assets/29f353cd-827e-41b4-accc-b82f69426de6">
+<img width="674" alt="image" src="https://github.com/user-attachments/assets/cfa12a16-c311-4ab0-83b3-e0654f3551e4">
+
 
 
 #### 3.6 Architecture Diagram
