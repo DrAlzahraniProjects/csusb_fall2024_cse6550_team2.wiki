@@ -22,6 +22,12 @@ FROM python:3.9-slim
 ```
 ![Python-L](https://github.com/user-attachments/assets/4de688f0-c12a-4e12-b149-9ccea94bb431)
 
+#### Advantages of Using a Slim Base Image (Summary):
+* Efficiency: Faster image pull and build times, reducing CI/CD pipeline delays and storage costs.
+* Security: Smaller attack surface with fewer packages, making auditing and compliance easier.
+* Deployment Speed: Quicker container startup and resource provisioning, ideal for serverless and microservices architectures.
+* Simplicity: Minimal components streamline development and maintenance, improving documentation and onboarding.
+* Consistency: Ensures uniform environments by limiting unnecessary dependencies, reducing deployment issues.
 
 
 ### **Step-2: Install System Dependencies**
@@ -32,6 +38,10 @@ RUN apt-get update && apt-get install -y wget
 ```
 ![ss2-L](https://github.com/user-attachments/assets/0168a938-57d8-4f86-a221-83323808c671)
 
+#### apt-get update && apt-get install
+* Apt-get update: updates the system's package list from repositories, ensuring access to the latest versions, reducing dependency conflicts, and improving installation speed. Regular use helps maintain security and keep packages up-to-date.
+
+* Apt-get install -y wget: -y installs wget without user prompts, using the -y flag. wget is a versatile tool for downloading files via HTTP, HTTPS, and FTP, often used for retrieving datasets or resources during builds. It supports recursive downloads and resuming interrupted transfers.
 
 ### **Step-3: Install NeMo Toolkit and Nemo Guardrails**
 Install NeMo toolkit and guardrails using pip:
