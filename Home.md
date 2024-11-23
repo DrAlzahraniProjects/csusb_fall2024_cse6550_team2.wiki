@@ -36,8 +36,8 @@ The chatbot provides **24/7 academic assistance**, helping students make informe
 
 - **Backend**: Python  
 - **NLP Frameworks**: NLTK, Spacy  
-- **Frontend**: HTML, CSS, JavaScript  
-- **Database**: SQL/NoSQL for student data management  
+- **Frontend**: streamlit  
+- **Database**: Milvus lite  
 - **Deployment**: Docker, Cloud services for scalability  
 
 ---
