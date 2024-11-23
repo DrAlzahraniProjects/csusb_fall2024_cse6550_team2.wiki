@@ -178,16 +178,23 @@ docker run -d --name docker-scout-container docker-scout-image
    ```bash
    docker-scout --version
    ```
+   This command displays the currently installed version of Docker Scout.
+   Example output:
+   ```bash
+   Docker Scout version 1.2.3
+   ```
 
 2. **Run Docker Scout**:
    ```bash
    docker-scout scan --all
    ```
+   The `docker-scout scan --all` command scans all available Docker images for security vulnerabilities and optimization opportunities.
 
 3. **View Docker Scout Logs**:
    ```bash
    docker-scout logs
    ```
+   This command displays logs from the Docker Scout container, useful for debugging or checking the status of recent scans.
 
 ### **Accessing Docker Scout Interface**
 
