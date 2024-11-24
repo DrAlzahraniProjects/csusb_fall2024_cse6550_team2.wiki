@@ -1,4 +1,4 @@
-# Table of content
+## Table of content
 
 1. [Installation](#installation)
 2. [Configuration](#configuration)  
@@ -7,7 +7,7 @@
 5. [Troubleshooting](#troubleshooting)
 ---
 
-# **1. Installation**
+## **1. Installation**
 Docker Scout is integrated into Docker Desktop, which is compatible with Windows, macOS, and Linux. Below are detailed installation instructions for each platform.
 ### **For Windows:**
 1. Visit the [Docker Scout Releases](https://github.com/docker/scout/releases) page. 
@@ -79,7 +79,7 @@ You can install Docker Scout using Homebrew or manually download and install it.
    ```
 ---
 
-# **2. Configuration**
+## **2. Configuration**
 This section guides you through configuring Docker Scout for optimal performance.
 
 Before configuring Docker Scout, ensure you have the following:
@@ -143,7 +143,7 @@ Before configuring Docker Scout, ensure you have the following:
 
 ---
 
-# **3. Implementation**
+## **3. Implementation**
 
 ### **Create a Dockerfile**
 
@@ -175,7 +175,7 @@ docker run -d --name docker-scout-container docker-scout-image
 
 ---
 
-# **4. Usage**
+## **4. Usage**
 
 ### **Common Docker Scout Commands**
 
@@ -217,7 +217,7 @@ If Docker Scout provides a web interface, you can access it via your web browser
 
 ---
 
-# **5. Troubleshooting**
+## **5. Troubleshooting**
 
 ### **Common Issues:**
 
