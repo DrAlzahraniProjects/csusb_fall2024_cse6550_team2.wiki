@@ -17,11 +17,14 @@ In Docker, a base image is a starting point for creating a new Docker image. For
 
 ![p1](https://github.com/user-attachments/assets/40d3c6da-77bd-4ab1-a2fd-c7f7539ad6d2)
 
+Fig 1: Base Image
+
 ### System Dependencies
 Before installing Mamba, we need to install some necessary system dependencies. These are the tools that will allow us to download Mambaforge and perform other tasks needed for the setup:
 
 ![Screenshot 2024-11-22 204907](https://github.com/user-attachments/assets/e99a3f68-7894-412e-b697-be85ef88b842)
 
+Fig 2: Update and install necessary packages
 
 * ```apt-get update```: Updates the list of available packages.
 * ```apt-get install -y```: Installs the packages (wget, bzip2, and ca-certificates).
@@ -31,6 +34,7 @@ Mambaforge Installation
 Mambaforge is a pre-built version of Miniforge that includes Mamba. Mamba is a faster, more efficient alternative to Conda for managing Python environments. This section of the Dockerfile detects the system architecture (whether the machine is x86_64 or aarch64) and installs the correct version of Mambaforge.
 
 ![Screenshot 2024-11-22 205234](https://github.com/user-attachments/assets/923e472e-a6a1-4e7f-98c1-4fa0a9d10378)
+Fig 3: Install Mambaforge for the appropriate architecture 
 
 * ```arch=$(uname -m)```: Checks the system’s architecture.
 * ```wget```: Downloads the installation script for the correct Mambaforge version.
@@ -44,6 +48,8 @@ Environment variables are key to configuring how the system behaves. For Docker 
 
 ![image](https://github.com/user-attachments/assets/117ab802-8284-4447-8a91-fe831afc5da8)
 
+Fig 4: Set environment variables
+
 * ```DEBIAN_FRONTEND=noninteractive```: Prevents the package manager from asking for user input.
 * ```PYTHONUNBUFFERED=1```: Forces Python to output logs directly (no buffering), which is important for real-time logging in containers.
 * ```PYTHONDONTWRITEBYTECODE=1```: Prevents Python from generating .pyc files, saving space.
@@ -53,6 +59,8 @@ Once Mambaforge is installed, we create a new isolated Python environment. This 
 
 ![image](https://github.com/user-attachments/assets/2cc101ff-8875-4cfe-ba52-507ab041b7ff)
 
+Fig 5: Create a new environment with Python 3.10
+
 
 * ```mamba create -n team2_env python=3.11 -y```: Creates a Python 3.11 environment named ```team2_env```.
 
@@ -60,6 +68,8 @@ Once Mambaforge is installed, we create a new isolated Python environment. This 
 To ensure the environment is easily accessible, the bin directory from the team3_env environment is added to the system’s PATH variable. This allows you to run commands like python or pip without needing to specify their full path.
 
 ![image](https://github.com/user-attachments/assets/ebcb4b66-dbf4-4dd1-959e-62aa41576fbd)
+
+Fig 6: Add Mambaforge to PATH
 
 
 * Adds the Python executables from ```team2_env``` to the system’s PATH, making them available globally.
@@ -71,10 +81,14 @@ After the base environment is set up, the necessary Python environment is create
 
 ![Screenshot 2024-11-22 205433](https://github.com/user-attachments/assets/802d531e-5136-40ed-955e-65931465ca58)
 
+Fig 7: Activate the environment 
+
 ### Installing Dependencies
 The next step is installing the required dependencies for the project, which are listed in ```requirements.txt```. This is done using Mamba to ensure fast and efficient package installation.
 
 ![image](https://github.com/user-attachments/assets/6ecab6ac-a2f0-4b31-b7a3-8d5ac34b9d7a)
+
+Fig 8: Install Python packages from requirements.txt
 
 
 * ```COPY requirements.txt /app/requirements.txt```: Copies the ```requirements.txt``` file into the Docker image.
@@ -88,6 +102,8 @@ The next step is installing the required dependencies for the project, which are
 To create the Docker image, run the following command:
 
 ![o1](https://github.com/user-attachments/assets/41b3baff-928b-4abf-ba64-89829b7c2d06)
+
+Fig 9: Build execution
 
 * ```docker build -t team2_app .```: Builds the Docker image from the current directory (.) and tags it as ```team2-app```.
 
@@ -115,6 +131,7 @@ Once the image is built, run the container with the following command:
 
 ![o2](https://github.com/user-attachments/assets/5ab697c8-924a-4df4-9faf-abfb96f58614)
 
+Fig 10: Docker execution
 
 * ```docker run -d```: Runs the container in the background (detached mode).
 * ```--p 5002:5002```: Maps port 5002 on the host to port 5002 inside the container, which is essential for web applications.
