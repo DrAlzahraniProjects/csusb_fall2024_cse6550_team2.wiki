@@ -214,8 +214,9 @@ To resolve this:
 * Check your system architecture with ```uname -m```.
 * If unsupported, you may need to modify the Dockerfile to support your architecture or use a different toolchain.
 
-### Dependency Issues
-Conflicts in package versions can occur. To resolve:
+### Dependency Conflicts
+
+* Error: Version mismatch during installation.
 
 * Inspect ```requirements.txt``` for conflicting versions.
 * Use ```mamba search <package_name>``` to check available versions and adjust as needed.
@@ -239,6 +240,11 @@ If the Streamlit app doesn’t start, verify:
 
 * Problem: Conflicting versions between Mamba-installed packages and system dependencies.
 * Solution: Use ``` mamba create -n <env_name> <package=version> ``` to specify compatible versions. Run mamba info for details.
+
+### Streamlit Port Issues
+
+* Problem: Application not accessible at expected URL.
+* Solution: Verify port mapping in the Docker run command and check docker logs.
 
 ### Environment Conflicts:
 
