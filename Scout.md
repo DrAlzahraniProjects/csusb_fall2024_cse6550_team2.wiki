@@ -229,11 +229,11 @@ This section covers common issues users may encounter while using Docker Scout a
    ```bash
    docker images
    ```
-   This command lists all locally available Docker images. 2. If the image is not present, pull it:
+   This command lists all locally available Docker images. If the image is not present, pull it:
    ```bash
    docker pull <image-name>
    ```
-   Replace `<image-name>` with the correct image name to download it from the registry. 3. Verify the image availability:
+   Replace `<image-name>` with the correct image name to download it from the registry, Verify the image availability:
    ```bash
    docker images
    ```
