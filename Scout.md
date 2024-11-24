@@ -223,22 +223,21 @@ This section covers common issues users may encounter while using Docker Scout a
 
 ### **Common Issues:**
 
-**Problem 1:** Inability to Process an Image
+### Problem 1: Inability to Process an Image
  * **Cause**: Docker Scout might be unable to find the image, or the image has not been pulled.
  * **Solution:** Check if the image exists using:
    ```bash
    docker images
    ```
-   This command lists all locally available Docker images. 
-   If the image is not present, pull it:
+   This command lists all locally available Docker images. 2. If the image is not present, pull it:
    ```bash
    docker pull <image-name>
    ```
-   Replace `<image-name>` with the correct image name to download it from the registry, Verify the image availability:
+   Replace `<image-name>` with the correct image name to download it from the registry. 3. Verify the image availability:
    ```bash
    docker images
    ```
-**Problem 2:** Identification of False Positive Vulnerabilities
+###Problem 2: Identification of False Positive Vulnerabilities
 * **Cause:** Vulnerabilities may be flagged for packages that are not actively used.
 * **Solution**: Confirm if a package is in use by executing:
   ```bash
@@ -248,18 +247,18 @@ This section covers common issues users may encounter while using Docker Scout a
    ```bash
    docker pull <base-image>
    ```
-**Problem 3:** Extended Analysis Time  
+###Problem 3: Extended Analysis Time  
 * **Cause:** Analysis may be delayed due to large image sizes or network latency.  
 * **Solution:** Streamline Dockerfile commands to minimize image size and ensure a stable network connection.  
 
-**Problem 4:** Unavailable Docker Scout Commands
+###Problem 4: Unavailable Docker Scout Commands
 * **Cause:** The Docker Scout CLI extension might not be installed.
 * **Solution:** Check the installation status with:
    ```bash
    sudo usermod -aG docker $USER
    ```
 
-**Problem 5**: Permission Denied Errors
+###Problem 5: Permission Denied Errors
 * **Cause:** The user does not have sufficient permissions to execute Docker Scout commands.
 * **Solution:** Add the user to the Docker group with the following command:
    ```bash
@@ -267,7 +266,7 @@ This section covers common issues users may encounter while using Docker Scout a
    ```
 Afterward, restart the terminal for the changes to take effect.
 
-**Problem 6:** No Vulnerabilities Detected Despite Known Issues
+###Problem 6: No Vulnerabilities Detected Despite Known Issues
 * **Cause:** Docker Scout's vulnerability database might be outdated or incomplete.
 * **Solution:** Update Docker Scout using:
   ```bash
