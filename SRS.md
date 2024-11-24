@@ -141,13 +141,8 @@ All communication between the chatbot and the backend servers will occur over se
 #### 3.5 Low Fidelity Diagram
 <img width="674" alt="image" src="https://github.com/user-attachments/assets/cfa12a16-c311-4ab0-83b3-e0654f3551e4">
 
-
-
 #### 3.6 Architecture Diagram
-<img width="879" alt="image" src="https://github.com/user-attachments/assets/6f9f99cf-a30e-418e-9004-c2091c87fc69">
-
-
-
+![WhatsApp Image 2024-11-22 at 10 32 11 PM (1)](https://github.com/user-attachments/assets/63a48e46-dc4e-4d4f-94bc-203643dec66d)
 
 ---
 
