@@ -261,16 +261,7 @@ If Docker Scout provides a web interface, you can access it via your web browser
    ```
 Afterward, restart the terminal for the changes to take effect.
 
-
-**Problem 6:** Permission Denied Errors
-* **Cause:** The user lacks the necessary permissions to run Docker Scout commands.
-* **Solution:** Grant permissions by adding the user to the Docker group:  
-   If there are errors with Docker Scout, verify the YAML configuration file format:
-   ```bash
-   cat /etc/docker/scout/config.yaml
-   ```
-
-**Problem 7:** No Vulnerabilities Detected Despite Known Issues
+**Problem 6:** No Vulnerabilities Detected Despite Known Issues
 * **Cause:** Docker Scout's vulnerability database might be outdated or incomplete.
 * **Solution:** Update Docker Scout using:
   ```bash
