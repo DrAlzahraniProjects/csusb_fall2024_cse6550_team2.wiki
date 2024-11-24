@@ -1,5 +1,6 @@
 # Mamba Wiki for Mistral Chatbot
 
+This Wiki provides a comprehensive guide to using Mamba for managing Python environments and Docker containers in the Mistral Chatbot project. It includes step-by-step instructions tailored to the class project and practical solutions to common issues.
 
 ## Table of Contents
 
@@ -19,52 +20,86 @@ In Docker, a base image is a starting point for creating a new Docker image. For
 
 ![p1](https://github.com/user-attachments/assets/40d3c6da-77bd-4ab1-a2fd-c7f7539ad6d2)
 
-Fig 1: Base Image
+Fig 1: Selected base image.
 
 ### System Dependencies
 Before installing Mamba, we need to install some necessary system dependencies. These are the tools that will allow us to download Mambaforge and perform other tasks needed for the setup:
 
-![Screenshot 2024-11-22 204907](https://github.com/user-attachments/assets/e99a3f68-7894-412e-b697-be85ef88b842)
+```
+apt-get update
+apt-get install -y wget bzip2 ca-certificates
+rm -rf /var/lib/apt/lists/*
+```
 
-Fig 2: Update and install necessary packages
 
 * ```apt-get update```: Updates the list of available packages.
 * ```apt-get install -y```: Installs the packages (wget, bzip2, and ca-certificates).
 * ```rm -rf /var/lib/apt/lists/*```: Cleans up unnecessary files to keep the Docker image small.
 
-Mambaforge Installation
+
+![Screenshot 2024-11-22 204907](https://github.com/user-attachments/assets/e99a3f68-7894-412e-b697-be85ef88b842)
+
+Fig 2: Installing dependencies.
+
+### Mambaforge Installation
 Mambaforge is a pre-built version of Miniforge that includes Mamba. Mamba is a faster, more efficient alternative to Conda for managing Python environments. This section of the Dockerfile detects the system architecture (whether the machine is x86_64 or aarch64) and installs the correct version of Mambaforge.
 
-![Screenshot 2024-11-22 205234](https://github.com/user-attachments/assets/923e472e-a6a1-4e7f-98c1-4fa0a9d10378)
-Fig 3: Install Mambaforge for the appropriate architecture 
+```
+arch=$(uname -m)
+if [ "$arch" = "x86_64" ]; then
+    wget https://github.com/conda-forge/miniforge/releases/latest/download/Mambaforge-Linux-x86_64.sh -O miniforge.sh
+else
+    wget https://github.com/conda-forge/miniforge/releases/latest/download/Mambaforge-Linux-aarch64.sh -O miniforge.sh
+fi
+bash miniforge.sh -b -p /opt/conda
+rm miniforge.sh
+```
+
+
 
 * ```arch=$(uname -m)```: Checks the system’s architecture.
 * ```wget```: Downloads the installation script for the correct Mambaforge version.
 * ```bash miniforge.sh```: Runs the installer.
 * ```rm miniforge.sh```: Cleans up after the installation to reduce the image size.
 
+![Screenshot 2024-11-22 205234](https://github.com/user-attachments/assets/923e472e-a6a1-4e7f-98c1-4fa0a9d10378)
+Fig 3: Installing Mambaforge.
+
 ## **Configuration**
 
 ### Setting Environment Variables
 Environment variables are key to configuring how the system behaves. For Docker containers, these variables ensure that Python runs efficiently and that package management tools work seamlessly without requiring manual input.
 
-![image](https://github.com/user-attachments/assets/117ab802-8284-4447-8a91-fe831afc5da8)
+```
+export DEBIAN_FRONTEND=noninteractive
+export PYTHONUNBUFFERED=1
+export PYTHONDONTWRITEBYTECODE=1
+```
 
-Fig 4: Set environment variables
+
 
 * ```DEBIAN_FRONTEND=noninteractive```: Prevents the package manager from asking for user input.
 * ```PYTHONUNBUFFERED=1```: Forces Python to output logs directly (no buffering), which is important for real-time logging in containers.
 * ```PYTHONDONTWRITEBYTECODE=1```: Prevents Python from generating .pyc files, saving space.
 
+![image](https://github.com/user-attachments/assets/117ab802-8284-4447-8a91-fe831afc5da8)
+
+Fig 4: Set environment variables
+
 ### Environment Setup
 Once Mambaforge is installed, we create a new isolated Python environment. This ensures that your project's dependencies won’t interfere with other projects or system-wide installations.
+
+```
+mamba create -n team2_env python=3.11 -y
+
+```
+
+
+* ```mamba create -n team2_env python=3.11 -y```: Creates a Python 3.11 environment named ```team2_env```.
 
 ![image](https://github.com/user-attachments/assets/2cc101ff-8875-4cfe-ba52-507ab041b7ff)
 
 Fig 5: Create a new environment with Python 3.10
-
-
-* ```mamba create -n team2_env python=3.11 -y```: Creates a Python 3.11 environment named ```team2_env```.
 
 ### Adding Conda Environment to PATH
 To ensure the environment is easily accessible, the bin directory from the team3_env environment is added to the system’s PATH variable. This allows you to run commands like python or pip without needing to specify their full path.
@@ -88,9 +123,12 @@ Fig 7: Activate the environment
 ### Installing Dependencies
 The next step is installing the required dependencies for the project, which are listed in ```requirements.txt```. This is done using Mamba to ensure fast and efficient package installation.
 
-![image](https://github.com/user-attachments/assets/6ecab6ac-a2f0-4b31-b7a3-8d5ac34b9d7a)
+```
+COPY requirements.txt /app/requirements.txt
+RUN mamba install --yes --file /app/requirements.txt
+RUN mamba clean --all -f -y
+```
 
-Fig 8: Install Python packages from requirements.txt
 
 
 * ```COPY requirements.txt /app/requirements.txt```: Copies the ```requirements.txt``` file into the Docker image.
@@ -98,16 +136,28 @@ Fig 8: Install Python packages from requirements.txt
 * ```mamba clean --all -f -y```: Cleans up package caches to reduce the Docker image size.
 
 
+![image](https://github.com/user-attachments/assets/6ecab6ac-a2f0-4b31-b7a3-8d5ac34b9d7a)
+
+Fig 8: Install Python packages from requirements.txt
+
+
+
 ## **Usage**
 
 ### Building the Docker Image
 To create the Docker image, run the following command:
 
+```
+docker build -t team2_app .
+```
+
+
+
+* ```docker build -t team2_app .```: Builds the Docker image from the current directory (.) and tags it as ```team2-app```.
+
 ![o1](https://github.com/user-attachments/assets/41b3baff-928b-4abf-ba64-89829b7c2d06)
 
 Fig 9: Build execution
-
-* ```docker build -t team2_app .```: Builds the Docker image from the current directory (.) and tags it as ```team2-app```.
 
 This command reads the instructions from the Dockerfile and creates an image named team2-app. Building the Docker image involves several steps:
 
@@ -130,6 +180,10 @@ By containerizing your application, you make deployment, scaling, and maintenanc
 
 ### Running the Container
 Once the image is built, run the container with the following command:
+
+```
+docker run -d -p 5002:5002 team2_app
+```
 
 ![o2](https://github.com/user-attachments/assets/5ab697c8-924a-4df4-9faf-abfb96f58614)
 
