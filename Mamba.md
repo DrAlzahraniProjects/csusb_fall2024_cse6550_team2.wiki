@@ -65,6 +65,15 @@ rm miniforge.sh
 ![Screenshot 2024-11-22 205234](https://github.com/user-attachments/assets/923e472e-a6a1-4e7f-98c1-4fa0a9d10378)
 Fig 3: Installing Mambaforge.
 
+### Docker Integration with Mamba
+Mamba’s environment management works seamlessly within Docker containers, allowing you to create isolated environments for each service within the Mistral Chatbot project. By using Mamba, you can ensure that dependencies are installed and managed efficiently, without affecting the host system or other containers.
+
+When setting up a Docker container for the Mistral Chatbot project, use Mamba to:
+- Manage Python versions and dependencies within the container
+- Ensure reproducibility by using `requirements.txt` to manage Python libraries
+- Avoid conflicts between the system environment and project dependencies
+
+
 ## **Configuration**
 
 ### Setting Environment Variables
@@ -195,6 +204,43 @@ Fig 10: Docker execution
 
 After running the command, the container will start, and your application will be accessible at: [http://localhost:5002](http://localhost:5002)
 
+### Jupyter Integration with Mamba
+Once the Mamba environment is set up for the Mistral Chatbot project, you can use Jupyter notebooks to interactively test and debug your project’s code. Ensure that Jupyter is installed within the `team2_env` environment, so you can access all your project dependencies directly within your notebooks.
+
+To install Jupyter in the Mamba environment:
+```
+mamba install jupyter
+
+```
+
+To launch Jupyter:
+
+```
+jupyter notebook
+```
+This will open a Jupyter interface in your browser where you can run cells that test different features of the Mistral Chatbot, visualize data, and interact with your project’s code.
+
+
+#### ZAP Integration for Security Scanning
+Place this content under **Troubleshooting** if ZAP is a tool used for testing or security scanning, or you can also place it in the **Usage** section if it's part of your regular testing workflow.
+
+**Where to Place**:  
+Under **Troubleshooting**, after the section about common errors during installation or configuration.
+```markdown
+### ZAP Integration for Security Scanning
+The ZAP (OWASP Zed Attack Proxy) tool can be integrated into the Mamba environment for security scanning of your Mistral Chatbot. To use ZAP:
+1. Install ZAP in your environment:
+```
+mamba install zaproxy
+```
+
+2. Run the ZAP tool to scan for vulnerabilities in your web application:
+```
+zaproxy -daemon
+```
+3. Configure the ZAP tool to automatically detect security flaws and test endpoints of the chatbot application running in your Docker container.
+
+
 ### Exposed Ports
 To ensure that the application is accessible from outside the container, the Dockerfile includes an EXPOSE instruction:
 
@@ -203,6 +249,8 @@ To ensure that the application is accessible from outside the container, the Doc
 This instruction makes port 5002 available for external connections. While EXPOSE doesn't automatically map the port to the host, it documents which port the application runs on and enables you to bind this port to the host when running the container.
 
 In this case, port 5002 is used for the Streamlit application.
+
+For more detailed steps on how to build the Docker image, see the [Installation](#installation) section.
 
 
 ## **Troubleshooting**
@@ -256,6 +304,33 @@ If the Streamlit app doesn’t start, verify:
 * Problem: Restricted permissions during installation.
 
 * Solution: Use ```sudo mamba``` for installations requiring elevated permissions.
+
+### Customizing Mamba Setup for Different Environments
+Mamba’s environment setup can vary slightly depending on your operating system and the Python version you’re using. Here are some common variations:
+
+#### For macOS:
+If you encounter issues related to macOS permissions during installation, you might need to run the following commands with elevated privileges:
+```
+sudo mamba create -n team2_env python=3.11
+```
+You may also need to adjust the system’s security settings to allow Mamba to install packages.
+
+#### For Windows:
+On Windows, you can use the WSL (Windows Subsystem for Linux) to set up Mamba. Ensure that you have WSL installed, and then follow the standard Linux installation steps for Mambaforge.
+```
+bash miniforge.sh -b -p /opt/conda
+```
+Ensure that WSL is configured to run Ubuntu for best compatibility.
+
+#### Different Python Versions:
+If you need a different version of Python (e.g., Python 3.10), adjust the environment creation command accordingly:
+
+```
+mamba create -n team2_env python=3.10 -y
+```
+This ensures compatibility with specific project dependencies that require older Python versions.
+
+
 
 
 For more troubleshooting tips, visit the [Mamba documentation](https://mamba.readthedocs.io/).
