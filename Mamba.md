@@ -221,12 +221,6 @@ jupyter notebook
 This will open a Jupyter interface in your browser where you can run cells that test different features of the Mistral Chatbot, visualize data, and interact with your project’s code.
 
 
-#### ZAP Integration for Security Scanning
-Place this content under **Troubleshooting** if ZAP is a tool used for testing or security scanning, or you can also place it in the **Usage** section if it's part of your regular testing workflow.
-
-**Where to Place**:  
-Under **Troubleshooting**, after the section about common errors during installation or configuration.
-```markdown
 ### ZAP Integration for Security Scanning
 The ZAP (OWASP Zed Attack Proxy) tool can be integrated into the Mamba environment for security scanning of your Mistral Chatbot. To use ZAP:
 1. Install ZAP in your environment:
