@@ -65,6 +65,10 @@ You can install Docker Scout using Homebrew or manually download and install it.
    wget https://github.com/docker/scout/releases/download/<version>/docker-scout_<version>_amd64.deb
    sudo dpkg -i docker-scout_<version>_amd64.deb
    ```
+   Example code:
+   ```bash
+   wget https://github.com/docker/scout/releases/download/1.2.3/docker-scout_1.2.3_amd64.deb
+   ```
 4. Verify the installation:
    ```bash
    docker-scout --version
@@ -76,6 +80,7 @@ You can install Docker Scout using Homebrew or manually download and install it.
 ---
 
 # **2. Configuration**
+This section guides you through configuring Docker Scout for optimal performance.
 
 Before configuring Docker Scout, ensure you have the following:
 
@@ -86,32 +91,32 @@ Before configuring Docker Scout, ensure you have the following:
    ```
 
 ### **Windows:**
-1. Edit  `Docker\scout\config.yaml`:
+1. Locate the configuration file:
+   ```bash 
+   C:\Users\<YourUsername>\Docker\scout\config.yaml:
+   ```
 
+2. Edit the file to include:
    ```yaml
    enableTelemetry: true
    updateFrequency: daily
    scanOnBuild: true
    ```
-2. Authentication:
-   ```yaml
-   apiKey: YOUR_API_KEY_HERE
-   ```
-3. Set environment variables in PowerShell:
-   ```powershell
+3. Set the environment variable in PowerShell:
+   ``` 
    $env:DOCKER_SCOUT_API_KEY = "YOUR_API_KEY_HERE"
    ```
 
 ### **macOS:**
-1. Modify  `~/Library/Application Support/Docker/scout/config.yaml`:
+1. Open the configuration file:
+   ```
+   ~/Library/Application Support/Docker/scout/config.yaml
+   ```
+2. Add the following settings:
    
-   ```yaml
-   enableTelemetry: true
+   ```enableTelemetry: true
    updateFrequency: daily
    scanOnBuild: true
-   ```
-2. Authentication:
-   ```yaml
    apiKey: YOUR_API_KEY_HERE
    ```
 3. Set environment variables in your shell profile (`~/.zshrc` or `~/.bash_profile`):
@@ -120,14 +125,15 @@ Before configuring Docker Scout, ensure you have the following:
    ```
 
 ### **Linux:**
-1. Update the config file located at `~/.docker/scout/config.yaml`:
+1. Open the configuration file:
+   ```
+   ~/.docker/scout/config.yaml
+   ``` 
+2. Update the config file located at `~/.docker/scout/config.yaml`:
    ```yaml
    enableTelemetry: true
    updateFrequency: daily
    scanOnBuild: true
-   ```
-2. Authentication:
-   ```yaml
    apiKey: YOUR_API_KEY_HERE
    ```
 3. Add environment variables in `.bashrc` or `.zshrc`:
