@@ -226,6 +226,7 @@ This section covers common issues users may encounter while using Docker Scout a
 ### Problem 1: Inability to Process an Image
  * **Cause**: Docker Scout might be unable to find the image, or the image has not been pulled.
  * **Solution:** Check if the image exists using:
+   
    ```bash
    docker images
    ```
@@ -233,17 +234,20 @@ This section covers common issues users may encounter while using Docker Scout a
    ```bash
    docker pull <image-name>
    ```
-   Replace `<image-name>` with the correct image name to download it from the registry, Verify the image availability:
+   Replace `<image-name>` with the correct image name to download it from the registry, then verify the image availability using the following command:
+   
    ```bash
    docker images
    ```
 ### Problem 2: Identification of False Positive Vulnerabilities
 * **Cause:** Vulnerabilities may be flagged for packages that are not actively used.
 * **Solution**: Confirm if a package is in use by executing:
+  
   ```bash
    docker run --rm <image-name> dpkg -l | grep <package>
    ```
    If the package is outdated, update the base image with:
+   
    ```bash
    docker pull <base-image>
    ```
@@ -254,14 +258,16 @@ This section covers common issues users may encounter while using Docker Scout a
 ### Problem 4: Unavailable Docker Scout Commands
 * **Cause:** The Docker Scout CLI extension might not be installed.
 * **Solution:** Check the installation status with:
-   ```bash
+   
+  ```bash
    sudo usermod -aG docker $USER
    ```
 
 ### Problem 5: Permission Denied Errors
 * **Cause:** The user does not have sufficient permissions to execute Docker Scout commands.
 * **Solution:** Add the user to the Docker group with the following command:
-   ```bash
+  
+  ```bash
    sudo usermod -aG docker $USER
    ```
 Afterward, restart the terminal for the changes to take effect.
@@ -269,14 +275,17 @@ Afterward, restart the terminal for the changes to take effect.
 ### Problem 6: No Vulnerabilities Detected Despite Known Issues
 * **Cause:** Docker Scout's vulnerability database might be outdated or incomplete.
 * **Solution:** Update Docker Scout using:
+  
   ```bash
    docker extension update docker/scout
    ```
   Verify the update by running:
+  
   ```bash
   docker-scout --version
   ```
   Re-run the scan to ensure the issues are detected:
+  
   ```bash
   docker-scout scan --all
   ```
