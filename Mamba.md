@@ -65,6 +65,45 @@ rm miniforge.sh
 ![Screenshot 2024-11-22 205234](https://github.com/user-attachments/assets/923e472e-a6a1-4e7f-98c1-4fa0a9d10378)
 Fig 3: Installing Mambaforge.
 
+## **Platform-Specific Installation**
+
+### **For macOS:**
+1. **Install Homebrew** (if not already installed):
+   - Open a terminal and run:
+     ```
+     /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
+     ```
+   - Follow the prompts to install Homebrew.
+
+2. **Install Mambaforge** using Homebrew:
+```
+brew install --cask mambaforge
+```
+
+3. **Verify Installation:**
+```
+mamba --version
+```
+
+### **For Windows:**
+1. **Install WSL (Windows Subsystem for Linux)**:
+- Follow instructions [here](https://docs.microsoft.com/en-us/windows/wsl/install) to enable WSL and set up a Linux distribution (Ubuntu is recommended).
+
+2. **Install Mambaforge via WSL**:
+- Open your WSL terminal and run:
+  ```
+  wget https://github.com/conda-forge/miniforge/releases/latest/download/Mambaforge-Linux-x86_64.sh -O mambaforge.sh
+  bash mambaforge.sh -b -p $HOME/mambaforge
+  ```
+
+3. **Verify Installation:**
+```
+$HOME/mambaforge/bin/mamba --version
+```
+
+> **Note**: Running Mamba on WSL enables you to set up Linux-like environments on your Windows system for better compatibility with the Docker-based development flow.
+`
+
 ### Docker Integration with Mamba
 Mamba’s environment management works seamlessly within Docker containers, allowing you to create isolated environments for each service within the Mistral Chatbot project. By using Mamba, you can ensure that dependencies are installed and managed efficiently, without affecting the host system or other containers.
 
@@ -85,7 +124,9 @@ export PYTHONUNBUFFERED=1
 export PYTHONDONTWRITEBYTECODE=1
 ```
 
+#### Visualizing Environment Variables
 
+Below is the effect of setting the environment variables that ensure smooth container operation. 
 
 * ```DEBIAN_FRONTEND=noninteractive```: Prevents the package manager from asking for user input.
 * ```PYTHONUNBUFFERED=1```: Forces Python to output logs directly (no buffering), which is important for real-time logging in containers.
@@ -110,6 +151,8 @@ mamba create -n team2_env python=3.11 -y
 
 Fig 5: Create a new environment with Python 3.10
 
+
+
 ### Adding Conda Environment to PATH
 To ensure the environment is easily accessible, the bin directory from the team3_env environment is added to the system’s PATH variable. This allows you to run commands like python or pip without needing to specify their full path.
 
@@ -129,15 +172,28 @@ After the base environment is set up, the necessary Python environment is create
 
 Fig 7: Activate the environment 
 
-### Installing Dependencies
-The next step is installing the required dependencies for the project, which are listed in ```requirements.txt```. This is done using Mamba to ensure fast and efficient package installation.
+### Installing Dependencies from requirements.txt
+
+1. **Prepare requirements.txt**: Ensure that `requirements.txt` contains all necessary dependencies for the Mistral Chatbot project.
+   
+2. **Copy `requirements.txt` into the Docker Image**:
 
 ```
 COPY requirements.txt /app/requirements.txt
+```
+
+3. **Install Dependencies with Mamba**:
+```
 RUN mamba install --yes --file /app/requirements.txt
+```
+
+4. **Clean Up Cache**: To keep the Docker image size small, remove unnecessary caches:
+```
 RUN mamba clean --all -f -y
 ```
 
+
+This process ensures that all dependencies for your project are installed efficiently and the Docker image remains lean.
 
 
 * ```COPY requirements.txt /app/requirements.txt```: Copies the ```requirements.txt``` file into the Docker image.
@@ -154,15 +210,30 @@ Fig 8: Install Python packages from requirements.txt
 ## **Usage**
 
 ### Building the Docker Image
-To create the Docker image, run the following command:
+
+### Detailed Steps for Building the Docker Image
+
+1. **Create Dockerfile**: Ensure your Dockerfile is set up as shown in the "Installation" section.
+   
+2. **Run Docker Build Command**: In the terminal, navigate to the project directory (where the `Dockerfile` is located) and run the following command:
 
 ```
 docker build -t team2_app .
 ```
 
 
+3. **Verify Docker Image**: After building the image, confirm that the Docker image is successfully created:
 
-* ```docker build -t team2_app .```: Builds the Docker image from the current directory (.) and tags it as ```team2-app```.
+```
+docker images
+```
+
+
+4. **Inspect Build Logs**: You can check the progress of the build with:
+```
+docker build -t team2_app . --progress=plain
+```
+This will provide detailed logs of each build step.
 
 ![o1](https://github.com/user-attachments/assets/41b3baff-928b-4abf-ba64-89829b7c2d06)
 
@@ -195,6 +266,22 @@ docker run -d -p 5002:5002 team2_app
 ```
 
 ![o2](https://github.com/user-attachments/assets/5ab697c8-924a-4df4-9faf-abfb96f58614)
+
+### Viewing Logs from Running Containers
+
+If the Docker container is not functioning as expected, you can view the container logs to troubleshoot the issue. Use the following command to inspect logs:
+
+1. **Find the container ID**:
+```
+docker ps
+```
+
+2. **View the logs**:
+
+```
+docker logs <container_id>
+```
+This command will show the output of the running container and can help identify errors or misconfigurations.
 
 Fig 10: Docker execution
 
@@ -278,10 +365,19 @@ If the Streamlit app doesn’t start, verify:
 
 ## Advanced Troubleshooting
 
-### Package Compatibility Issues:
+#### Package Compatibility Issues
 
-* Problem: Conflicting versions between Mamba-installed packages and system dependencies.
-* Solution: Use ``` mamba create -n <env_name> <package=version> ``` to specify compatible versions. Run mamba info for details.
+**Problem**: There are compatibility issues between Mamba-installed packages and system dependencies.
+
+**Solution**:
+- Use the following command to install specific versions of packages to resolve conflicts:
+```
+mamba create -n <env_name> <package=version>
+```
+- You can check the compatibility of the installed versions by running:
+```
+mamba info
+```
 
 ### Streamlit Port Issues
 
@@ -293,11 +389,21 @@ If the Streamlit app doesn’t start, verify:
 * Problem: Errors when switching environments.
 * Solution: Clear caches with ``` mamba clean --all ``` and restart Mamba. For persistent issues, try ``` mamba env remove -n <env_name> ``` before re-creating.
 
-### Permissions Errors on macOS/Linux:
+#### Permissions Errors on macOS/Linux
 
-* Problem: Restricted permissions during installation.
+**Problem**: Permissions issues during installation on macOS or Linux.
 
-* Solution: Use ```sudo mamba``` for installations requiring elevated permissions.
+**Solution**:
+- On macOS/Linux, some installations may require elevated privileges. Use `sudo` to ensure successful installation:
+```
+sudo mamba install <package_name>
+```
+- On macOS, ensure that your security settings allow Mamba to run:
+```
+sudo spctl --master-disable
+```
+> **Note**: These steps may vary depending on system-specific security settings.
+
 
 ### Customizing Mamba Setup for Different Environments
 Mamba’s environment setup can vary slightly depending on your operating system and the Python version you’re using. Here are some common variations:
