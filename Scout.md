@@ -185,23 +185,56 @@ docker run -d --name docker-scout-container docker-scout-image
    ```
    This command displays the currently installed version of Docker Scout.
    
-   Example output:
+   **Example output:**
    ```bash
    Docker Scout version 1.2.3
    ```
 
-2. **Run Docker Scout**:
+2. **Scan All Docker Images:**
    ```bash
    docker-scout scan --all
    ```
    The `docker-scout scan --all` command scans all available Docker images for security vulnerabilities and optimization opportunities.
+   
+   **Example Output:**
+   ```bash
+   Scanning all local images...
 
+   Image: ubuntu:22.04
+   Critical vulnerabilities: 1
+   High vulnerabilities: 2
+   Medium vulnerabilities: 5
+   
+   Optimization suggestions:
+   - Remove unused dependencies
+   - Minimize layers in the Dockerfile
+   ```
 3. **View Docker Scout Logs**:
    ```bash
    docker-scout logs
    ```
    This command displays logs from the Docker Scout container, useful for debugging or checking the status of recent scans.
 
+   **Example log Output:**
+   ```bash
+   2024-11-21 12:30:00 [INFO] Starting scan for image: ubuntu:22.04
+   2024-11-21 12:30:10 [WARN] Critical vulnerability detected in library: openssl
+   2024-11-21 12:30:20 [INFO] Scan completed successfully.
+   ```
+   
+   **Advanced Outputs:** 
+   * Scan a Specific Image:
+   ```bash
+   docker-scout scan --image <image-name>
+   ```
+   * Export Results in JSON Format:
+   ```bash
+   docker-scout scan --all --json
+   ```
+   * Exclude Specific Vulnerabilities:
+   ```bash
+   docker-scout scan --exclude <vulnerability-ID>
+   ```
 ### **Accessing Docker Scout Interface**
 
 If Docker Scout provides a web interface, you can access it via your web browser at `http://localhost:5000` or the port you have configured.
