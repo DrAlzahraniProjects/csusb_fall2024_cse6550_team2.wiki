@@ -229,11 +229,15 @@ This section covers common issues users may encounter while using Docker Scout a
    ```bash
    docker images
    ```
-   If the image is not present, pull it with:
+   This command lists all locally available Docker images. 
+   If the image is not present, pull it:
    ```bash
    docker pull <image-name>
    ```
-
+   Replace `<image-name>` with the correct image name to download it from the registry, Verify the image availability:
+   ```bash
+   docker images
+   ```
 **Problem 2:** Identification of False Positive Vulnerabilities
 * **Cause:** Vulnerabilities may be flagged for packages that are not actively used.
 * **Solution**: Confirm if a package is in use by executing:
