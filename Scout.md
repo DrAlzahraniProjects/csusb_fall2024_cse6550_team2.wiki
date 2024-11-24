@@ -219,6 +219,8 @@ If Docker Scout provides a web interface, you can access it via your web browser
 
 ## **5. Troubleshooting**
 
+This section covers common issues users may encounter while using Docker Scout and provides actionable solutions to resolve them effectively.
+
 ### **Common Issues:**
 
 **Problem 1:** Inability to Process an Image
@@ -267,4 +269,12 @@ Afterward, restart the terminal for the changes to take effect.
   ```bash
    docker extension update docker/scout
    ```
+  Verify the update by running:
+  ```bash
+  docker-scout --version
+  ```
+  Re-run the scan to ensure the issues are detected:
+  ```bash
+  docker-scout scan --all
+  ```
 
