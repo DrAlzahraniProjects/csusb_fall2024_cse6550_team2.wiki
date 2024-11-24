@@ -223,15 +223,30 @@ docker run -d --name docker-scout-container docker-scout-image
    ```
    
    **Advanced Outputs:** 
-   * Scan a Specific Image:
+   * **Scan a Specific Image:**
    ```bash
    docker-scout scan --image <image-name>
    ```
-   * Export Results in JSON Format:
+   **Example Output:**
+   ```bash
+   docker-scout scan --image nginx:latest
+
+   Scanning image: nginx:latest
+   Critical vulnerabilities: 0
+   High vulnerabilities: 1
+   Medium vulnerabilities: 3
+   ```
+   * **Export Results in JSON Format:**
    ```bash
    docker-scout scan --all --json
    ```
-   * Exclude Specific Vulnerabilities:
+   **Example Output:**
+   ```bash
+   docker-scout scan --all --json > results.json
+   Results exported to: results.json
+   ```
+  
+   * **Exclude Specific Vulnerabilities:**
    ```bash
    docker-scout scan --exclude <vulnerability-ID>
    ```
