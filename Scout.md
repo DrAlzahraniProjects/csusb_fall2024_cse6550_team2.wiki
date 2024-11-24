@@ -184,6 +184,7 @@ docker run -d --name docker-scout-container docker-scout-image
    docker-scout --version
    ```
    This command displays the currently installed version of Docker Scout.
+   
    Example output:
    ```bash
    Docker Scout version 1.2.3
