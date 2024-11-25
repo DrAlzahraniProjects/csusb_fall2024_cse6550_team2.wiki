@@ -323,9 +323,13 @@ collection.load()
 
 **Milvus Hybrid search**
 
+The code snippet in the screenshot below defines the `retriever()` function, which is responsible for initializing the necessary components to retrieve relevant data using both dense and sparse vectors from a Milvus collection.
+
 <img width="700" alt="3 9" src="https://github.com/user-attachments/assets/84d53bf2-c921-43f6-90c9-6ac880f18670">
 
 **Milvus Collection Search**
+
+The code snippet defines the function `retrieve_context()` which is responsible for retrieving relevant context from a Milvus collection based on a query embedding.
 
 <img width="483" alt="search" src="https://github.com/user-attachments/assets/576c1c62-6b28-4853-86e9-831da7f4ad93">
 
