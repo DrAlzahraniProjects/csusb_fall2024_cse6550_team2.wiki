@@ -194,7 +194,7 @@ To check for typical vulnerabilities, ZAP will send the server specially constru
 * Review Alerts
    * ZAP will categorize the vulnerabilities found (e.g., XSS, SQL Injection) under the Alerts tab. Each alert has detailed descriptions and recommended fixes
     ![Screenshot 2024-11-24 172046](https://github.com/user-attachments/assets/31c263b5-7ca4-4331-9cef-e7fe93f5c764)
-ort**
+
     **Fig 18: The summery of the alerts in side the report
 
     ![Screenshot 2024-11-11 171011](https://github.com/user-attachments/assets/5178a55e-31f3-4825-822d-5d925dc3ffa2)
