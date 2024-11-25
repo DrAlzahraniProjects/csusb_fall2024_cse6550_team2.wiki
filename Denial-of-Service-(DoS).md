@@ -4,11 +4,11 @@ Denial of Service (DoS) attacks overwhelm a target system with a flood of illegi
 
 
 ## Sections
-* 1. [Installation](#installation)
-* [Configuration](#configuration)
-* [Implementation](#implementation)
-* [Usage](#usage)
-* [Troubleshooting](#troubleshooting)
+* [Installation](#1. installation)
+* [Configuration](#2. configuration)
+* [Implementation](#3. implementation)
+* [Usage](#4. usage)
+* [Troubleshooting](#5. troubleshooting)
 
 ---
 
