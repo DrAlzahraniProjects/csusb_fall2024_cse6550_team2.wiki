@@ -14,7 +14,7 @@ The chatbot system leverages two distinct implementations of Milvus to efficient
 ### 1.1. Milvus Lite Integration (Main App)
 In the main application, **Milvus Lite** is used in conjunction with **LangChain** to enable efficient search and retrieval of data from a pre-existing collection. The integration provides a seamless connection to the Milvus instance, allowing the system to directly search within the collection and retrieve the best similarity results for a given query. This implementation ensures fast and lightweight search capabilities within the core application, making it ideal for handling user interactions in real-time.
 
-### 2. Milvus Hybrid Search (Jupyter Implementation)
+### 1.2. Milvus Hybrid Search (Jupyter Implementation)
 In the Jupyter environment, a more advanced setup is used where a **Milvus index** is first created, followed by the implementation of **Milvus Hybrid Search**. This approach enables the system to perform more complex queries by combining vector search with traditional keyword-based search, yielding highly accurate and relevant results. The hybrid search implementation provides a deeper level of flexibility and customization, allowing for more sophisticated processing of the data to optimize the search outcomes.
 
 By employing these two complementary Milvus configurations, the chatbot is able to handle a variety of queries with high efficiency and accuracy, ensuring an enhanced user experience.
