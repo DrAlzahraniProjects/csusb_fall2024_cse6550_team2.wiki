@@ -1,12 +1,25 @@
 ## Contents
-1. [Prerequisites](#Prerequisites)<br/>
-2. [Steps to Use Milvus Lite](#StepstoUseMilvusLite)<br/>
-3. [Troubleshooting](#Troubleshooting)<br/>
-4. [Related Resources](#RelatedResources)
+1. [Introduction](#Introduction)<br/>
+2. [Prerequisites](#Prerequisites)<br/>
+3. [Steps to Use Milvus Lite](#StepstoUseMilvusLite)<br/>
+4. [Troubleshooting](#Troubleshooting)<br/>
+5. [Related Resources](#RelatedResources)
 
 > **Note**: This documentation accurately describes the Milvus Lite setup, collection management, and troubleshooting steps. Descriptions of vector types, embeddings, and connection handling are correct. Periodically verify that code snippets and links, such as [Milvus Lite Documentation](https://milvus.io/docs/milvus_lite.md), correspond to the latest Milvus versions and documentation specifics, as these may be updated.
 
-## 1. Prerequisites
+## 1. Introduction
+**Milvus Implementations in Chatbot**
+The chatbot system leverages two distinct implementations of Milvus to efficiently retrieve and process data based on user queries. These implementations are designed to maximize performance and flexibility while ensuring optimal search results.
+
+### 1.1. Milvus Lite Integration (Main App)
+In the main application, **Milvus Lite** is used in conjunction with **LangChain** to enable efficient search and retrieval of data from a pre-existing collection. The integration provides a seamless connection to the Milvus instance, allowing the system to directly search within the collection and retrieve the best similarity results for a given query. This implementation ensures fast and lightweight search capabilities within the core application, making it ideal for handling user interactions in real-time.
+
+### 2. Milvus Hybrid Search (Jupyter Implementation)
+In the Jupyter environment, a more advanced setup is used where a **Milvus index** is first created, followed by the implementation of **Milvus Hybrid Search**. This approach enables the system to perform more complex queries by combining vector search with traditional keyword-based search, yielding highly accurate and relevant results. The hybrid search implementation provides a deeper level of flexibility and customization, allowing for more sophisticated processing of the data to optimize the search outcomes.
+
+By employing these two complementary Milvus configurations, the chatbot is able to handle a variety of queries with high efficiency and accuracy, ensuring an enhanced user experience.
+
+## 2. Prerequisites
 
 * **Purpose of Milvus Lite**: Milvus Lite is integrated into our academic chatbot to enable fast similarity search on user queries, such as finding relevant articles or resources based on vector embeddings. This ensures users receive accurate responses from a large collection of educational data with minimal latency.
 * **About Milvus Lite**: Milvus Lite is the lightweight version of [Milvus](https://github.com/milvus-io/milvus), an open-source vector database that powers AI applications with vector embeddings and similarity search.
@@ -15,7 +28,7 @@
   - **Virtual Environment**: Set up a virtual environment for your project to manage dependencies.
 
 
-## 2. Steps to Use Milvus Lite
+## 3. Steps to Use Milvus Lite
  
 * **Start Milvus Lite**: Launch the Milvus Database and connect to it using Python.
 * **Create Collection**: Define a schema for your wiki articles and create a collection.
@@ -23,7 +36,7 @@
 * **Close Connection**: Once finished, close the connection.
 
 
-### 2.1 Setup Milvus Lite
+### 3.1 Setup Milvus Lite
 
 ### Using Docker to Install Packages
 
@@ -79,12 +92,9 @@ RUN pip install pymilvus[model] langchain langchain_community langchain_huggingf
 - `sentence-transformers`  
   For encoding sentences into embeddings.
 
-- `scipy`  
-  For scientific computations.
-
 </details>
 
-### 2.2 Connect using PyMilvus
+### 3.2 Connect using PyMilvus
 * **Setting up Milvus Lite Environment**:
   - Creates a directory named `milvus_lite` to store local database files.
   
@@ -106,7 +116,7 @@ RUN pip install pymilvus[model] langchain langchain_community langchain_huggingf
 
 ![3 2](https://github.com/user-attachments/assets/f4c9aa51-6a8a-4bf6-80c6-884007b721cc)
 
-### 2.3 Create Collection
+### 3.3 Create Collection
 
 * **Collection Creation and Loading**:
   - A collection named `Academic_Webpages` is **loaded** if it already exists; otherwise, it is **created**.
@@ -131,7 +141,7 @@ RUN pip install pymilvus[model] langchain langchain_community langchain_huggingf
 
 <img width="694" alt="3 5" src="https://github.com/user-attachments/assets/feb8a723-62d7-4fbe-b963-650dbe00d4eb">
 
-### 2.4 Create Index
+### 3.4 Create Index
 * **Schema and Collection Creation**:
   - Initializes a schema and a collection named `Academic_Webpages`.
   - Sets a **strong consistency level** to ensure reliable data handling.
@@ -154,7 +164,7 @@ RUN pip install pymilvus[model] langchain langchain_community langchain_huggingf
 <img width="677" alt="3 7" src="https://github.com/user-attachments/assets/ef7ddf49-5f1d-41b4-b148-77aedbdf1b2d">
 
 
-### 2.5 Insert Vectors into Collection
+### 3.5 Insert Vectors into Collection
 * **Initializing Entities List**:
   - Starts with an empty list called `entities` to store vector data.
 
@@ -172,7 +182,7 @@ RUN pip install pymilvus[model] langchain langchain_community langchain_huggingf
 
 <img width="624" alt="3 8" src="https://github.com/user-attachments/assets/d1d35f25-a791-43b5-b9ee-0f4f195f534b">
 
-### 2.6 Load Collection
+### 3.6 Load Collection
 
 * **Loading the Collection into Memory**:
   - The `collection.load()` function **loads the specified collection** into memory in Milvus.
@@ -190,7 +200,7 @@ The collection.load() function is used to load a collection into memory for effi
 collection.load()
 ```
 
-### 2.7 Search using Milvus Hybrid Search
+### 3.7 Search using Milvus Hybrid Search
 * **Hybrid Search Definition**:
   - The `retriever` function performs a **hybrid search** using Milvus, combining **dense** and **sparse embeddings** for improved retrieval accuracy.
 
@@ -214,7 +224,7 @@ collection.load()
 
 <img width="700" alt="3 9" src="https://github.com/user-attachments/assets/84d53bf2-c921-43f6-90c9-6ac880f18670">
 
-### 2.8 Close Connection
+### 3.8 Close Connection
 * **Disconnecting from Milvus Server**:
   - This code snippet demonstrates how to **disconnect** from a Milvus server using `pymilvus`.
 
@@ -233,7 +243,7 @@ from pymilvus import connections
 connections.disconnect("default")
 
 ```
-### 3. Troubleshooting
+### 4. Troubleshooting
 
 * **Connection Error**:
   - If you encounter a `ConnectionError`, ensure that:
@@ -255,7 +265,7 @@ connections.disconnect("default")
     - Using a **fallback response** for unsupported inputs.
 
 
-## 4. Related Resources
+## 5. Related Resources
 
 * **[Milvus Lite Documentation](https://milvus.io/docs/milvus_lite.md)**: Milvus Lite Guide
 * **[PyMilvus Repository](https://github.com/milvus-io/pymilvus)**: PyMilvus on GitHub
