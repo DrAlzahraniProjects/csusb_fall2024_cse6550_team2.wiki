@@ -53,7 +53,7 @@ Image 3: Install Jupyter notebook
     jupyter --version
 6. Open Jypyter notebook
 
-  Using this url we are able to open the [notebook](http://localhost:6002/team2/jupyter)
+  Using this url we are able to open the [notebook](https://sec.cse.csusb.edu/team2/jupyter/tree?)
 
 ## Configuration
 * You can configure the notebook by using this command in the terminal
@@ -73,7 +73,7 @@ Image 4: Configure notebook
     jupyter notebook
 ##
 
-* Or you can go to this [url](http://localhost:6002/team2/jupyter)
+* Or you can go to this [url](https://sec.cse.csusb.edu/team2/jupyter/tree?)
 
 * The note book should look like the image below
 
@@ -133,6 +133,13 @@ Image 9: Markdown text
 
 Image 10: Python in jupyter notebook
 
+Using the steps above we documented our code into jupyter notebook
+![Final Jupyter notebook ](https://github.com/user-attachments/assets/58114cbb-b054-40bb-b65a-68fea12cdd62)
+
+Image 11: Jupyter notebook with markdown, python code cell, and the output of the code cell
+
+You can see the full jupyter notebook [here](https://sec.cse.csusb.edu/team2/jupyter/notebooks/Academic_Chatbot.ipynb)
+
 
 ## Troubleshooting
 
@@ -148,3 +155,5 @@ If you are unable to open the jupyter in the browser, make sure that port 6002 i
 ##
     docker run -m 4g --cpus="2" -p 6002:6002 your_image_name
 ##
+
+If there are any errors installing packages, make sure the `requirement.txt` file is correctly specified and check the version specified is comparable to avoid dependency conflicts.
