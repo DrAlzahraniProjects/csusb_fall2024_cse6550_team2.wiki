@@ -134,10 +134,10 @@ Once your Dockerfile is prepared, you can build the Docker image. This process p
 
 1. Run the following command to build the Docker image:
 bash
-docker build -t team3-app .
+docker build -t team2-app .
 
 
-This command creates a Docker image named team3-app. The terminal will display the build process, and a successful build should output something similar to the screenshot below:
+This command creates a Docker image named team2-app. The terminal will display the build process, and a successful build should output something similar to the screenshot below:
 
 <img width="821" alt="Screenshot 2024-10-11 at 3 35 28 PM" src="https://github.com/user-attachments/assets/6895250e-57c6-4df8-ba5b-1630754340d8">
 
@@ -147,13 +147,13 @@ Figure 5: To view the build details you can access that URL
 After the Docker image is built, you can run the container using the following command:
 
 bash
-docker run --env-file .env -p 5003:5003 -v $(pwd):/app team3-app
+docker run --env-file .env -p 5003:5003 -v $(pwd):/app team2-app
 
 
 
-This exposes the Streamlit app on port 5003 so you can now view your Streamlit app in your browser using the following URL:
+This exposes the Streamlit app on port 5002 so you can now view your Streamlit app in your browser using the following URL:
 bash
-http://0.0.0.0:5003/team3
+http://0.0.0.0:5003/team2
 
 
 
