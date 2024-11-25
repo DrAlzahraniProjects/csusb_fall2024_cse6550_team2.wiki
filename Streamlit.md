@@ -7,7 +7,21 @@
 ---
 
 ## **1. Installation**
+### **Check if Docker is installed**
+  - use this command in the terminal to check if docker exist and what version it is:
+  ``` 
+  docker --version
+  ```
+  - it should look something like this:
 
+![image](https://github.com/user-attachments/assets/2f943dbf-7d13-41e6-a6fd-93c2795ab1e2)
+
+if Docker is not installed, go to [Docker websites](https://www.docker.com/) and follow the instructions to download and install Docker.
+
+
+---
+
+## **2. Configuration**
 ### **Inside the Dockerfile**
 
 1. **Add Python Packages and Requirements**:
@@ -37,11 +51,6 @@
      - `http://localhost:82/team2`
      - `http://127.0.0.1:5002/`
      - `http://localhost:5002/`
-
----
-
-## **2. Configuration**
-
 ### **CSS**
 
 To include the CSS file for styling the website, add the following code in `app.py`:
