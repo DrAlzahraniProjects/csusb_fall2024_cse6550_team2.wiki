@@ -4,11 +4,11 @@ Denial of Service (DoS) attacks overwhelm a target system with a flood of illegi
 
 
 ## *Table of Contents*
-1. [Installation](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team3/wiki/DoS#1-installation)
-2. [Configuration](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team3/wiki/DoS#2-configuration)
-3. [Implementation](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team3/wiki/DoS#3-implementation)
-4. [Usage](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team3/wiki/DoS#4-usage)
-5. [Troubleshooting](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team3/wiki/DoS#5-troubleshooting)
+1. [Installation]
+2. [Configuration]
+3. [Implementation]
+4. [Usage]
+5. [Troubleshooting]
 
 ---
 
