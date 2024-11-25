@@ -98,21 +98,27 @@ Ensure your local repository is up-to-date by running:
 git pull origin main
 ```
 
-### **Step 4: Build the Docker Image**  
-Make sure Docker is installed and running on your machine. Build the Docker image using the following command:
+### Step 4: Build and Run the Docker Image
+
+Make sure Docker is installed and running on your machine. Build and run the Docker image using the following command:
 
 ```
-docker build -t team2-app .
+docker build -t team2_app .
 ```
-
-### **Step 5: Run the Docker Container**  
-Windows - Make sure the Docker Desktop application is open on your local machine.
-
-Run the Docker container to start the application. Use the command below:
+Note: Use Mistral API Key in place of MISTRAL_API_KEY here below
 
 ```
-docker run -p 80:80 -p 5002:5002 -p 6002:6002 team2-app
+docker run -d -p 5002:5002 -p 6002:6002 -e API_KEY=MISTRAL_API_KEY  team2_app
 ```
+### Step 5: Access the Chatbot Application
+
+**Development** : 
+*App* - http://localhost:5002/team2/
+*Jupyter* -  http://localhost:6002/team2/jupyter
+
+**Production** : 
+*App* - https://sec.cse.csusb.edu/team2/
+*Jupyter* - https://sec.cse.csusb.edu/team2/jupyter
 
 You can access the application at: [http://localhost/team2](http://localhost/team2) or [http://127.0.0.1:5002/](http://127.0.0.1:5002/) or [http://localhost:5002/](http://localhost:5002/)
 
