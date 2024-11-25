@@ -5,7 +5,7 @@
 5. [Troubleshooting](#Troubleshooting)<br/>
  
 ## Installation
-1. Add jupyter as a requirement in requirement.txt so jupyter will install with the other required python packages.
+### 1. Add jupyter as a requirement in requirement.txt so jupyter will install with the other required python packages.
 
 ![requirement.txt screenshot](https://github.com/user-attachments/assets/cb5b819e-d6b5-4983-94ce-63e74ec91146)
 
@@ -13,7 +13,7 @@ Image 1: Jupyter added to requirements.txt
 
 
 
-2. check if docker is installed 
+### 2. check if docker is installed 
 
 Before adding jupyter to the docker, make sure docker is installed by using the following command in the terminal:
 
@@ -24,7 +24,7 @@ docker --version
 
 If its is not installed you should go to the [Docker](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team2/wiki/Docker) wiki page and follow the instillation steps.
 
-3. Copy requirement to docker 
+### 3. Copy requirement to docker 
 
 
 
@@ -34,7 +34,7 @@ Image 2: copy requirement.txt to docker
 
 This should copy the `requirements.txt` into `/app/requirements.txt` where the required packages will be downloaded from.
 
-4. Install Jupyter notebook
+### 4. Install Jupyter notebook
 
   Make sure that the python version is at least 3.6 and you can go [here](https://pip.pypa.io/en/stable/installation/) to make sure its up to date. When on the required version you can use the following command in the terminal to install jupyter
 
@@ -49,22 +49,22 @@ This should copy the `requirements.txt` into `/app/requirements.txt` where the r
 
 Image 3: Install Jupyter notebook
 
-5. Check if its installed
+### 5. Check if its installed
 
   Type the following command into the terminal to make sure that its properly installed
 ```
     jupyter --version
 ```
-6. Open Jypyter notebook
+### 6. Open Jypyter notebook
 
   Using this url we are able to open the [notebook](https://bit.ly/4g5dy7Z)
 
 ## Configuration
- 1. Configure the notebook by using this command in the terminal
+ ### 1. Configure the notebook by using this command in the terminal
 ```
     jupyter notebook --generate-config
 ```
-2.  The image below shows how the notebooks configuration are set by creating a directory with all the configuration.
+### 2.  The image below shows how the notebooks configuration are set by creating a directory with all the configuration.
 
 ![Jupyter notebook configuration screenshot](https://github.com/user-attachments/assets/8572650e-4567-4baf-9be3-4c1489cd3967)
 
