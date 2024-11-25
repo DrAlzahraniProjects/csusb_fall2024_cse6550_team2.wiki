@@ -145,27 +145,50 @@ The variable `MILVUS_URI` is set to **"milvus_vector.db"**, which likely refers 
 
 **Screenshots**
 
-**Main App**
+**Initializing Milvus for Main App **
+
 The screenshot shows a Python function, **initialize_milvus(data)**, which appears to handle the initialization of a Milvus collection and insert data into it.
 
 This function is responsible for:
 
-- Creating or replacing a Milvus collection with a schema that includes fields for id, embedding, text_content, and url.
+- Creating or replacing a Milvus collection with a schema that includes fields for `id`, `embedding`, `text_content`, and `url`.
 - Creating an index on the embedding field for efficient similarity search.
-- Encoding text data into vector embeddings using a sentence transformer model.
+- Encoding text data into **vector embeddings** using a sentence transformer model.
 - Inserting the embeddings, along with the text and URL, into the collection.
 
 <img width="673" alt="coll" src="https://github.com/user-attachments/assets/0c099573-c5d5-4f78-84d6-39defa0be76c">
 
 
-**Jupyter**
+**Initializing Milvus in Jupyter Notebook**
 
+**Screenshot 1: Collection Name Definition**
+
+This screenshot defines a variable collection_name with the value **Academic_Webpages**. This variable represents the name of the collection where data related to academic webpages will be stored in the Milvus database.
 
 <img width="239" alt="3 1" src="https://github.com/user-attachments/assets/fa90b58a-9216-4f2f-9e20-9b806b195ef3">
+ 
+**Screenshot 2: Check and Load Existing Collection**
+In this section of the code, the script checks whether the collection Academic_Webpages already exists in the Milvus database using `utility.has_collection(collection_name)`.
+
+If the collection exists, it loads the collection using Collection(name=collection_name) and prints a message indicating that the collection already exists.
+The function then returns the existing collection object.
 
 <img width="451" alt="3 4" src="https://github.com/user-attachments/assets/f45b6407-1017-4eba-93a5-d7e1f765534f">
 
+**Screenshot 3: Create New Collection Schema and Insert Data**
+
+Here, if the collection Academic_Webpages doesn't exist, the script creates a new collection.
+
+It prints a message indicating the creation of the collection.
+The schema is defined with several fields:
+- `pk_field`: Primary key field (doc_id), which is of type VARCHAR.
+- `dense_field`: A dense vector field of type FLOAT_VECTOR with a defined dimension (dense_dim).
+- `sparse_field`: A sparse vector field of type SPARSE_FLOAT_VECTOR.
+- `text_field`: A text field of type VARCHAR for storing webpage text.
+- The schema is passed to CollectionSchema, and the collection is created using the Collection class with the defined schema and consistency level.
+
 <img width="694" alt="3 5" src="https://github.com/user-attachments/assets/feb8a723-62d7-4fbe-b963-650dbe00d4eb">
+
 
 ### 3.4 Create Index
 * **Schema and Collection Creation**:
