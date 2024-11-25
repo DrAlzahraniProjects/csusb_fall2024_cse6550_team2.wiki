@@ -53,8 +53,6 @@ requirements.txt:
        streamlit
        sentence-transformers
        sqlalchemy
-       tiktoken
-
 
 2. Copy requirements.txt into the Docker Container
 
@@ -103,26 +101,27 @@ Install the pip: pip is bundled with Python, but if you need to reinstall or upg
 ##
        python -m venv chatbot-env
        chatbot-env\Scripts\activate
+ 
+![Screenshot 2024-11-25 101829](https://github.com/user-attachments/assets/46721d62-b9f7-4564-bc7c-6bf15eef633c)
 
-![Group 2](https://github.com/user-attachments/assets/233a9ead-aa42-4b28-9fff-3726294682c5)
+This screenshot describes the environmental setup of LangChain.
 
 * Installing through command prompt:
 ##
      pip install langchain
 
-![WhatsApp Image 2024-10-12 at 00 51 48_098289cb](https://github.com/user-attachments/assets/4ffe6ddf-e968-4d63-bd77-7cdc2f1bd57a)
+![Screenshot 2024-11-25 101849](https://github.com/user-attachments/assets/703f2f8c-82fc-44e7-ba5b-ed6f601c296e)
 
 * Install LangChain and any additional dependencies using pip:
 ##
        pip install langchain
        pip install transformers
        pip install torch
-![WhatsApp Image 2024-10-12 at 00 27 59_0cf1e932](https://github.com/user-attachments/assets/cad22099-4539-423d-b1e9-4ea10aa19921)
-
-![WhatsApp Image 2024-10-12 at 00 27 58_be61abf1](https://github.com/user-attachments/assets/fa31f09b-48e6-4073-af43-4b9888f6a42b)
+![Screenshot 2024-11-25 102118](https://github.com/user-attachments/assets/91f1e7b1-be2d-436b-a398-b2953ce3fa2b)
+![Screenshot 2024-11-25 102145](https://github.com/user-attachments/assets/74aa3572-dc9c-4d3f-8446-eb2700ea509e)
 
 ![WhatsApp Image 2024-10-12 at 00 27 57_76694aed](https://github.com/user-attachments/assets/4bd70f9d-2377-46ac-bc49-1e6f19c79a35)
-
+The above three screenshots show how additional dependencies of LangChain are installed using pip statements
 ### **MacOS**
 * Install Python: macOS comes with Python, but it might be outdated. It’s recommended to install a modern version via [Homebrew](https://brew.sh/):
 ##
@@ -167,7 +166,6 @@ Install the pip: pip is bundled with Python, but if you need to reinstall or upg
 * Langchain may require API keys or configuration parameters based on the services you use. Create a .env file in your project directory and add your configurations:
 ##
        OPENAI_API_KEY=your_openai_api_key
-       FAISS_INDEX_PATH=path_to_your_faiss_index
        # Add other relevant environment variables here
 * For no API keys:
 ##
@@ -182,6 +180,7 @@ Install the pip: pip is bundled with Python, but if you need to reinstall or upg
 
        print(response[0]['generated_text'])
 ![WhatsApp Image 2024-10-12 at 00 38 40_4391cbe9](https://github.com/user-attachments/assets/a0242ab4-f75b-41c2-95dc-d043d390ad2e)
+The above screenshot is of LangChain code Configuration.
 
 ## 3. Implementation
 ### **Basic Setup**
@@ -213,10 +212,11 @@ Here's a simple example of setting up a chatbot using Langchain:
        print(response)
 
 ![Screenshot 2024-11-24 175747](https://github.com/user-attachments/assets/4a484ccf-d5d8-411b-92e4-f844d0efb428)
+The above screenshot shows the implementation part of the LangChain where the model is being trained with the given information for the Chatbot.
 
 * Working of the above implementation is below:
 
-![Screenshot 2024-11-24 175816](https://github.com/user-attachments/assets/822f070b-3aa3-4c19-8c29-d4545bb8b97b)
+![Screenshot 2024-11-24 175816](https://github.com/user-attachments/assets/822f070b-3aa3-4c19-8c29-d4545bb8b97b) 
 
 ### **Adding Memory**
 * If you want your chatbot to remember context across conversations, you can implement memory:
@@ -233,7 +233,8 @@ Here's a simple example of setting up a chatbot using Langchain:
        response = chatbot_with_memory.run(prompt)
        print(response)
 
-![image](https://github.com/user-attachments/assets/6dd4db23-1d86-41ad-b241-1557dbf9e583)
+![Group 8](https://github.com/user-attachments/assets/b4bf58bd-a68c-4e6f-8dc6-43e2eb812607)
+
 
 
 ## 4. Usage
@@ -300,8 +301,8 @@ You can now use your Langchain-powered chatbot in various ways:
 Storing academic resources, policies, and guides in a vector store (Milvus) as embeddings.
 Searching the vector store using cosine similarity to retrieve relevant content based on user queries.
 Injecting this retrieved information into the language model's prompt, ensuring responses are grounded in reliable data.
-![Screenshot 2024-11-24 180449](https://github.com/user-attachments/assets/5127927f-bed5-4a35-b31d-d30e48eeea72)
 
+![Group 7](https://github.com/user-attachments/assets/6d8a1db5-61b6-4041-9a78-689f56c293e4)
 
 ## 5. Troubleshooting
 1. Environment Variables Not Loaded Correctly
@@ -359,4 +360,4 @@ There could be issues with how the prompt is structured or how the model is bein
 5. Error in Response Handling and Source Extraction
 The function get_answer_with_source() may not handle the response correctly, particularly if the context is missing or misformatted.
 6. General Error Logging
-To capture any unexpected errors that may occur in the workflow, you can add a try-except block around critical sections.
+To capture any unexpected errors that may occur in the workflow, you can add a try-except block around critical sections. 
