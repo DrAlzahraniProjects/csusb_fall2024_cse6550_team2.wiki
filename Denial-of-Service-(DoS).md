@@ -47,7 +47,7 @@ docker run hello-world
 
 
 This command pulls and runs a test image to confirm your Docker setup is functional.
-<img width="723" alt="Screenshot 2024-11-21 at 3 04 56 PM" src="https://github.com/user-attachments/assets/34f560fb-6b59-4f09-aa63-3faae29ab023">
+<img width="729" alt="image" src="https://github.com/user-attachments/assets/97481571-ab6c-4d94-9b54-83afbf9c6b8f">
 
 Figure 2: If Docker is installed properly, it will give you the message like this. 
 
