@@ -120,7 +120,6 @@ This screenshot describes the environmental setup of LangChain.
 ![Screenshot 2024-11-25 102118](https://github.com/user-attachments/assets/91f1e7b1-be2d-436b-a398-b2953ce3fa2b)
 ![Screenshot 2024-11-25 102145](https://github.com/user-attachments/assets/74aa3572-dc9c-4d3f-8446-eb2700ea509e)
 
-![WhatsApp Image 2024-10-12 at 00 27 57_76694aed](https://github.com/user-attachments/assets/4bd70f9d-2377-46ac-bc49-1e6f19c79a35)
 The above three screenshots show how additional dependencies of LangChain are installed using pip statements
 ### **MacOS**
 * Install Python: macOS comes with Python, but it might be outdated. It’s recommended to install a modern version via [Homebrew](https://brew.sh/):
@@ -179,12 +178,12 @@ The above three screenshots show how additional dependencies of LangChain are in
        response = generator(prompt, max_length=100, num_return_sequences=1)
 
        print(response[0]['generated_text'])
-![WhatsApp Image 2024-10-12 at 00 38 40_4391cbe9](https://github.com/user-attachments/assets/a0242ab4-f75b-41c2-95dc-d043d390ad2e)
-The above screenshot is of LangChain code Configuration.
 
 ## 3. Implementation
+This section provides a detailed walkthrough of setting up and enhancing a chatbot using LangChain with a local Hugging Face model and memory integration.
+
 ### **Basic Setup**
-Here's a simple example of setting up a chatbot using Langchain:
+The following code demonstrates the basic setup of a chatbot using the Hugging Face pipeline and LangChain integration. This implementation creates a simple academic assistant that responds to user questions.
 ##
        from langchain import HuggingFacePipeline
        from transformers import pipeline
@@ -211,8 +210,9 @@ Here's a simple example of setting up a chatbot using Langchain:
        # Print the result
        print(response)
 
-![Screenshot 2024-11-24 175747](https://github.com/user-attachments/assets/4a484ccf-d5d8-411b-92e4-f844d0efb428)
-The above screenshot shows the implementation part of the LangChain where the model is being trained with the given information for the Chatbot.
+- The implementation starts by loading a Hugging Face GPT-2 model using the transformers library pipeline, which serves as the chatbot's core. This pipeline is wrapped in HuggingFacePipeline for LangChain compatibility. A PromptTemplate is created to structure user inputs, defining the chatbot's role and expected variables. An LLMChain then links the language model with the prompt, forming a reusable chatbot.
+
+
 
 * Working of the above implementation is below:
 
@@ -235,6 +235,15 @@ The above screenshot shows the implementation part of the LangChain where the mo
 
 ![Group 8](https://github.com/user-attachments/assets/b4bf58bd-a68c-4e6f-8dc6-43e2eb812607)
 
+Explanation- 
+- Conversation Memory:
+The ConversationBufferMemory is initialized to store a buffer of the conversation history.
+
+- Memory Integration:
+The memory is integrated into the LLMChain. This allows the chatbot to retain previous interactions when generating responses.
+
+- Multi-Turn Dialogue:
+When a user continues a conversation, the chatbot uses the stored history to contextualize its answers.
 
 
 ## 4. Usage
