@@ -161,7 +161,7 @@ http://0.0.0.0:5002/team2
 
 Use a browser to send multiple requests in a short span.
 
-<img width="1512" alt="Screenshot 2024-11-23 at 9 40 00 PM" src="https://github.com/user-attachments/assets/1adc6abd-fea1-4a39-8140-ad0ed3070b32">
+![image](https://github.com/user-attachments/assets/c4b1255d-61a0-4615-9db2-f2e8a5169cc9)
 
 Figure 6: Send multiple requests in 1 minute
 
