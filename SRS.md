@@ -224,7 +224,10 @@ userLanguage | Language preference for chatbot responses | Enum: ‘English’, 
 ---
 
 ## **Appendix B – Meeting Hours and References**
-Every Monday and Friday from 12:00pm(PST) to 1:00pm(PST) 
+Every Monday and Friday from 12:00pm(PST) to 1:00pm(PST)
+ 
 CSUSB [Website](https://www.csusb.edu/computer-science-engineering) 
-IEEE SRS Standards [Link](https://ieeexplore.ieee.org/document/748830)  
+
+IEEE SRS Standards [Link](https://ieeexplore.ieee.org/document/748830) 
+ 
 Relevant Academic Literature and Articles on NLP and Chatbots
