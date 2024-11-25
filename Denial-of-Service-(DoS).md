@@ -147,13 +147,13 @@ Figure 5: To view the build details you can access that URL
 After the Docker image is built, you can run the container using the following command:
 
 bash
-docker run --env-file .env -p 5003:5003 -v $(pwd):/app team2-app
+docker run --env-file .env -p 5002:5002 -v $(pwd):/app team2-app
 
 
 
 This exposes the Streamlit app on port 5002 so you can now view your Streamlit app in your browser using the following URL:
 bash
-http://0.0.0.0:5003/team2
+http://0.0.0.0:5002/team2
 
 
 
