@@ -5,7 +5,7 @@
 5. [Troubleshooting](#Troubleshooting)<br/>
  
 ## Installation
-### 1. Add jupyter as a requirement in requirement.txt so jupyter will install with the other required python packages.
+### 1. Add jupyter as a requirement in requirement.txt so jupyter will install with the other required python packages
 
 ![requirement.txt screenshot](https://github.com/user-attachments/assets/cb5b819e-d6b5-4983-94ce-63e74ec91146)
 
@@ -22,7 +22,7 @@ Before adding jupyter to the docker, make sure docker is installed by using the 
 docker --version
  ```
 
-If its is not installed you should go to the [Docker](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team2/wiki/Docker) wiki page and follow the instillation steps.
+If its is not installed you should go to the [Docker](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team2/wiki/Docker) wiki page and follow the instillation steps
 
 ### 3. Copy requirement to docker 
 
@@ -32,7 +32,7 @@ If its is not installed you should go to the [Docker](https://github.com/DrAlzah
 
 Image 2: copy requirement.txt to docker
 
-This should copy the `requirements.txt` into `/app/requirements.txt` where the required packages will be downloaded from.
+This should copy the `requirements.txt` into `/app/requirements.txt` where the required packages will be downloaded from
 
 ### 4. Install Jupyter notebook
 
@@ -64,7 +64,7 @@ Image 3: Install Jupyter notebook
 ```
     jupyter notebook --generate-config
 ```
-### 2.  The image below shows how the notebooks configuration are set by creating a directory with all the configuration.
+### 2.  The image below shows how the notebooks configuration are set by creating a directory with all the configuration
 
 ![Jupyter notebook configuration screenshot](https://github.com/user-attachments/assets/8572650e-4567-4baf-9be3-4c1489cd3967)
 
@@ -147,17 +147,17 @@ You can see the full jupyter notebook [here](https://bit.ly/4g5dy7Z)
 
 ## Troubleshooting
 
-If you are unable to open the jupyter in the browser, make sure that port 6002 is properly mapped to the docker. You can also used this command to check for port conflicts.
+If you are unable to open the jupyter in the browser, make sure that port 6002 is properly mapped to the docker. You can also used this command to check for port conflicts
 
 ```
     docker run -p 82:82 -p 5002:5002 -p 6002:6002 team2-app
 ```
 
-Increase Docker container resource limits to ensure the Docker environment has enough resources allocated by using the command below.
+Increase Docker container resource limits to ensure the Docker environment has enough resources allocated by using the command below
 
 
 ```
     docker run -m 4g --cpus="2" -p 6002:6002 your_image_name
 ```
 
-If there are any errors installing packages, make sure the `requirement.txt` file is correctly specified and check the version specified is comparable to avoid dependency conflicts.
+If there are any errors installing packages, make sure the `requirement.txt` file is correctly specified and check the version specified is comparable to avoid dependency conflicts
