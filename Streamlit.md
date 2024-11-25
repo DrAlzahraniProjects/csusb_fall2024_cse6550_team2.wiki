@@ -52,14 +52,29 @@ This section covers creating and organizing necessary files for a successful Doc
      ![Figure 3](https://github.com/user-attachments/assets/f2666ec2-e85f-4fde-b269-cb9ae059851d)
 
 ### **Step 2: Add Custom CSS**
-1. To enhance the user interface, include custom CSS in your application:
-   - Place the CSS file in the `assets` folder.
-   - Add the following code snippet in your `app.py`:
+1. Purpose of Custom CSS:
+Including custom CSS allows you to enhance the user interface, improving usability and providing a visually appealing experience for your Streamlit application. This can be particularly useful for aligning the chatbot's style with the overall theme of your project.
+
+2. Instructions:
+
+- Place the CSS file in the assets folder to maintain an organized structure.
+- Add the following code snippet in your app.py to load the CSS:
      ```python
      with open("assets/style.css") as f:
          st.markdown(f'<style>{f.read()}</style>', unsafe_allow_html=True)
      ```
-   - **Figure 4**: Organized file structure with CSS  
+3. Example: If the custom CSS includes styling for headers and buttons, you might see the following in your style.css file:
+```css
+h1 {
+    color: #4CAF50;
+    text-align: center;
+}
+button {
+    background-color: #4CAF50;
+    color: white;
+}
+```
+4. **Figure 4**: Organized file structure with CSS  
      ![Figure 4](https://github.com/user-attachments/assets/030ba6ca-bc1d-4e19-98b1-0ac85bccc3c5)
 
 ---
@@ -119,6 +134,11 @@ Start the application with the following Docker command:
 ```bash
 docker run -d -p 5002:5002 -p 6002:6002 -e API_KEY=MISTRAL_API_KEY team2_app
 ```
+- API_KEY=MISTRAL_API_KEY:
+Replace MISTRAL_API_KEY with your actual API key, provided by the team or organization.
+Example command after substitution:
+- Port Numbers:
+   - Ensure the ports 5002 and 6002 are open and available on your system to avoid conflicts with other applications.
 - If successful, the application will be accessible through the browser at the provided URL.
 - **Figure 9**: Running application example  
   ![Figure 9](https://github.com/user-attachments/assets/371b078c-8a41-4158-a228-badc8b8eda16)
