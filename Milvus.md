@@ -109,14 +109,8 @@ RUN pip install pymilvus[model] langchain langchain_community langchain_huggingf
   - Provides a **lightweight Milvus environment**, ideal for development and testing.
   - Allows users to work with Milvus without needing a full server deployment.
 
-
 **Screenshots**
-
-![2](https://github.com/user-attachments/assets/3bdedd29-80b4-4de2-91ba-957c91d0a3f7)
-
-![3 2](https://github.c
-<img width="563" alt="1" src="https://github.com/user-attachments/assets/8cbf0dbd-af2d-44bf-a8ca-e1b3955ab493">
-om/user-attachments/assets/f4c9aa51-6a8a-4bf6-80c6-884007b721cc)
+<img width="563" alt="1" src="https://github.com/user-attachments/assets/bf5d27d6-8ec8-47ce-82b3-887ef2a421fd">
 
 ### 3.3 Create Collection
 
