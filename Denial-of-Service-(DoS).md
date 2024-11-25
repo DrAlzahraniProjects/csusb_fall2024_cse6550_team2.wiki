@@ -1,4 +1,4 @@
-# *Denial of Service (DoS) Protection*
+# ***Denial of Service (DoS) Protection***
 
 Denial of Service (DoS) attacks overwhelm a target system with a flood of illegitimate requests, preventing legitimate users from accessing services. This guide provides an implementation plan for protecting applications from DoS attacks using *rate limiting*.
 
