@@ -4,18 +4,16 @@
 4. [Usage](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team2/wiki/Streamlit#usage)
 5. [Troubleshooting](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team2/wiki/Streamlit#troubleshooting)
 
-
 ---
-
 
 ## 1. Installation
 
 ### Check if Docker is Installed
-Use this command in the terminal to check if Docker is installed and what version it is:
+Use this command in the terminal to check if Docker is installed and to verify its version:
 ```bash
 docker --version
 ```
-The output should look something like this:
+The output should look similar to this:
 
 **Figure 1**: Docker version output  
 ![Figure 1](https://github.com/user-attachments/assets/2f943dbf-7d13-41e6-a6fd-93c2795ab1e2)
@@ -27,7 +25,7 @@ If Docker is not installed, visit the [[Docker website](https://www.docker.com/)
 ## 2. Configuration
 
 ### `requirements.txt`
-This file is required to import libraries so that when the Docker container is built, it includes all necessary dependencies.  
+This file is required to import libraries so that when the Docker container is built, it includes all the necessary dependencies.  
 Here is an example:
 
 **Figure 2**: Example `requirements.txt` file  
@@ -49,7 +47,7 @@ This helps keep the styling organized.
 ## 3. Implementation
 
 ### Widgets
-1. **Session States**:  
+1. **Session State**:  
    Used for persistent variable storage across reruns.  
    ```python
    user_input = st.session_state['user_input']
