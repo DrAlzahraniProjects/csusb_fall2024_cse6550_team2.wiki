@@ -133,6 +133,14 @@ RUN pip install pymilvus[model] langchain langchain_community langchain_huggingf
 
 
 **Screenshots**
+**Main App**
+
+
+<img width="673" alt="coll" src="https://github.com/user-attachments/assets/0c099573-c5d5-4f78-84d6-39defa0be76c">
+
+
+**Jupyter**
+
 
 <img width="239" alt="3 1" src="https://github.com/user-attachments/assets/fa90b58a-9216-4f2f-9e20-9b806b195ef3">
 
