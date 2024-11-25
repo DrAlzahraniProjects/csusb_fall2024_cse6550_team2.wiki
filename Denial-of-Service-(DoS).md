@@ -63,7 +63,7 @@ MAX_REQUESTS_PER_MINUTE =
 BLOCK_DURATION_SECONDS =
 
 
-<img width="795" alt="Screenshot 2024-11-23 at 6 44 45 PM" src="https://github.com/user-attachments/assets/2441d985-62fe-4f65-9927-8fbcac973bc8">
+<img width="793" alt="image" src="https://github.com/user-attachments/assets/6bc37266-e135-46c6-804f-49092dcc5032">
 
 Figure 3: Variables used for setting up the maximum number of requests per user allowed per minute and block duration 
 
