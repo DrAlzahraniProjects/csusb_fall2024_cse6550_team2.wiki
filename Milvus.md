@@ -164,13 +164,53 @@ RUN pip install pymilvus[model] langchain langchain_community langchain_huggingf
 * **Persisting Changes**:
   - The collection is **flushed** to save all updates, ensuring data persistence.
 
+**Dense Vector Collection**
 
-**Screenshots**
-![3 6](https://github.com/user-attachments/assets/ac7de554-08e1-4b60-996c-9169b29ac26a)
+```
 
-<img width="677" alt="3 7" src="https://github.com/user-attachments/assets/ef7ddf49-5f1d-41b4-b148-77aedbdf1b2d">
+# Define the schema for your collection
+fields = [
+    FieldSchema(name="embedding", dtype=DataType.FLOAT_VECTOR, dim=128),  # Dimensionality of the dense vector
+    FieldSchema(name="id", dtype=DataType.INT64, is_primary=True),
+]
+schema = CollectionSchema(fields)
 
+# Create collection
+collection = Collection(name="dense_vector_collection", schema=schema)
 
+# Create the index
+index_params = {
+    "index_type": "HNSW",  # You can choose "IVF_FLAT", "IVF_PQ", "HNSW"
+    "metric_type": "L2",   # or "IP" for cosine similarity
+    "params": {"M": 16, "efConstruction": 200}  # HNSW-specific parameters
+}
+collection.create_index(field_name="embedding", index_params=index_params)
+
+```
+**Sparse Vector Collection**
+
+```
+
+# Define schema for sparse vectors
+fields = [
+    FieldSchema(name="sparse_embedding", dtype=DataType.SPARSE_FLOAT_VECTOR, dim=128),  # Sparse vector field
+    FieldSchema(name="id", dtype=DataType.INT64, is_primary=True),
+]
+schema = CollectionSchema(fields)
+
+# Create collection
+collection = Collection(name="sparse_vector_collection", schema=schema)
+
+# Create index for sparse vector
+index_params = {
+    "index_type": "IVF_FLAT",  # IVF_FLAT can also be used for sparse data
+    "metric_type": "L2",       # "IP" for cosine similarity
+    "params": {}
+}
+
+collection.create_index(field_name="sparse_embedding", index_params=index_params)
+
+```
 ### 3.5 Insert Vectors into Collection
 * **Initializing Entities List**:
   - Starts with an empty list called `entities` to store vector data.
@@ -184,10 +224,20 @@ RUN pip install pymilvus[model] langchain langchain_community langchain_huggingf
   - If the collection is **empty**, the new entities are **inserted**.
   - If data already exists, insertion is **skipped** and a message is printed to indicate no insertion was necessary.
 
+```
+# Generate corresponding IDs for the vectors
+ids = [i for i in range(num_vectors)]
 
-**Screenshots**
+# Prepare the data to be inserted
+data = [
+    ids,
+    sparse_vectors
+]
 
-<img width="624" alt="3 8" src="https://github.com/user-attachments/assets/d1d35f25-a791-43b5-b9ee-0f4f195f534b">
+# Insert the sparse vectors into the collection
+collection.insert(data)
+
+```
 
 ### 3.6 Load Collection
 
