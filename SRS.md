@@ -225,9 +225,8 @@ userLanguage | Language preference for chatbot responses | Enum: ‘English’, 
 
 ## **Appendix B – Meeting Hours and References**
 Every Monday and Friday from 12:00pm(PST) to 1:00pm(PST)
- 
-CSUSB [Website](https://www.csusb.edu/computer-science-engineering)
-[CSUSB CSE Website](https://www.csusb.edu/cse)
+
+CSUSB CSE [Website](https://www.csusb.edu/cse)
 
 IEEE SRS Standards [Link](https://ieeexplore.ieee.org/document/748830) 
  
