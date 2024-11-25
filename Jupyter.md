@@ -53,7 +53,7 @@ Image 3: Install Jupyter notebook
     jupyter --version
 6. Open Jypyter notebook
 
-  Using this url we are able to open the notebook: http://localhost:6002/team2/jupyter
+  Using this url we are able to open the [notebook](http://localhost:6002/team2/jupyter)
 
 ## Configuration
 * You can configure the notebook by using this command in the terminal
@@ -73,8 +73,7 @@ Image 4: Configure notebook
     jupyter notebook
 ##
 
-* Or you can go to this url:
-http://localhost:6002/team2/jupyter
+* Or you can go to this [url](http://localhost:6002/team2/jupyter)
 
 * The note book should look like the image below
 
