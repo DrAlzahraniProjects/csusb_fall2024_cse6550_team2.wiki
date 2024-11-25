@@ -279,7 +279,13 @@ collection.load()
 
 **Screenshot**
 
+**Milvus Hybrid search**
+
 <img width="700" alt="3 9" src="https://github.com/user-attachments/assets/84d53bf2-c921-43f6-90c9-6ac880f18670">
+
+**Milvus Collection Search**
+
+<img width="483" alt="search" src="https://github.com/user-attachments/assets/576c1c62-6b28-4853-86e9-831da7f4ad93">
 
 ### 3.8 Close Connection
 * **Disconnecting from Milvus Server**:
