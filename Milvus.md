@@ -145,7 +145,8 @@ The variable `MILVUS_URI` is set to **"milvus_vector.db"**, which likely refers 
 
 **Screenshots**
 
-**Initializing Milvus for Main App **
+
+* **Initializing Milvus for Main App **
 
 The screenshot shows a Python function, **initialize_milvus(data)**, which appears to handle the initialization of a Milvus collection and insert data into it.
 
@@ -159,7 +160,7 @@ This function is responsible for:
 <img width="673" alt="coll" src="https://github.com/user-attachments/assets/0c099573-c5d5-4f78-84d6-39defa0be76c">
 
 
-**Initializing Milvus in Jupyter Notebook**
+* **Initializing Milvus in Jupyter Notebook**
 
 **Screenshot 1: Collection Name Definition**
 
