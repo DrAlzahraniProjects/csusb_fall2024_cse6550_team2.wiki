@@ -201,8 +201,8 @@ The system must maintain an availability rate of **99.9%**, particularly during 
 ---
 
 ## **Appendix A – Data Dictionary**  
-<html><head></head><body><p>Here is the table content from <strong>Appendix A – Data Dictionary</strong> that you can copy and paste directly into your SRS document:</p>
-<hr>
+
+
 Variable/Constant | Description | Possible States/Values | Operations/Requirements
 -- | -- | -- | --
 userQuery | User's input question or issue for IT support | Text input | The chatbot retrieves the user’s query for processing.
@@ -219,7 +219,7 @@ DoSProtection | Security measure to prevent Denial of Service attacks | Boolean:
 userSessionID | Unique ID associated with each user session | Alphanumeric | Used for session tracking and response personalization.
 serverStatus | Health status of the server | Enum: ‘Running’, ‘Down’, ‘Maintenance’ | Indicates server health for proper operation.
 chatWindowState | State of the chat window | Enum: ‘Open’, ‘Closed’ | Tracks whether the user is actively engaged in a chat session.
-userLanguage | Language preference for chatbot responses | Enum: ‘English’, ‘Spanish’, ‘French’, etc. | Provides localized responses based on user preference. 
+userLanguage | Language preference for chatbot responses | Enum: ‘English’, ‘Spanish’, ‘French’, etc. | Provides localized responses based on user preference.
 
 ---
 
