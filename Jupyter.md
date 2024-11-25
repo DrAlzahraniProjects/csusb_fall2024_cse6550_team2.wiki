@@ -78,7 +78,8 @@ http://localhost:6002/team2/jupyter
 
 * The note book should look like the image below
 
-![screenshot of Jupyter Notebook](https://github.com/user-attachments/assets/aa3c294d-7e44-4eb3-b00f-77c2d06ae3ca)
+![screenshot of Jupyter Notebook](https://github.com/user-attachments/assets/57bceaab-b605-40c4-90b5-e2f74adbc96e)
+
 Image 5: Jupyter Notebook
 
 
