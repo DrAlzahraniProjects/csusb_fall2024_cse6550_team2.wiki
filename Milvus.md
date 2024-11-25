@@ -144,8 +144,16 @@ The variable `MILVUS_URI` is set to **"milvus_vector.db"**, which likely refers 
 
 
 **Screenshots**
-**Main App**
 
+**Main App**
+The screenshot shows a Python function, **initialize_milvus(data)**, which appears to handle the initialization of a Milvus collection and insert data into it.
+
+This function is responsible for:
+
+- Creating or replacing a Milvus collection with a schema that includes fields for id, embedding, text_content, and url.
+- Creating an index on the embedding field for efficient similarity search.
+- Encoding text data into vector embeddings using a sentence transformer model.
+- Inserting the embeddings, along with the text and URL, into the collection.
 
 <img width="673" alt="coll" src="https://github.com/user-attachments/assets/0c099573-c5d5-4f78-84d6-39defa0be76c">
 
