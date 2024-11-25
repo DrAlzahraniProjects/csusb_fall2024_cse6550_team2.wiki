@@ -169,7 +169,7 @@ Figure 6: Send multiple requests in 1 minute
 
 The system will allow up to 10 requests per minute. Exceeding the limit will show an error message: “You’ve reached the limit of 10 questions per minute because the server has limited resources. Please try again in 3 minutes.”
 
-<img width="1055" alt="Screenshot 2024-11-23 at 7 23 07 PM" src="https://github.com/user-attachments/assets/d42d40bc-d63d-495c-8a7d-44a125e97c6a">
+<img width="957" alt="image" src="https://github.com/user-attachments/assets/775ef343-75cb-43a2-bfa1-7e0d3300bcb0">
 
 Figure 7: It will give an error message and block the user for specified period of time
 
