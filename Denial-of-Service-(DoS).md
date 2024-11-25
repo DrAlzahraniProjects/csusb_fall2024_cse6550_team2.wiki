@@ -29,7 +29,9 @@ docker --version
 
 This command should return the installed Docker version, as shown in the screenshot below:
 
-<img width="577" alt="Screenshot 2024-11-21 at 2 57 32 PM" src="https://github.com/user-attachments/assets/3ccf80e9-5f9a-4716-a741-2c72fc0609bc">
+
+<img width="577" alt="image" src="https://github.com/user-attachments/assets/fd97bbfd-4012-41f8-956f-dc17b8ec0335">
+
 
 Figure 1: If Docker is already installed, it will show you the version like this. 
 
