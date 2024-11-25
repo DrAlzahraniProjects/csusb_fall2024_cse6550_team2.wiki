@@ -1,3 +1,29 @@
+# LangCahin
+
+LangChain is a robust open-source framework designed to streamline the development of applications that integrate with large language models (LLMs) like OpenAI's GPT and similar AI models. It offers various tools and abstractions that empower developers to create sophisticated AI-driven applications, particularly for tasks involving natural language processing, information retrieval, and task automation.
+
+Important Features :
+- Chain of Thought (CoT) Reasoning: LangChain facilitates complex reasoning and workflows by enabling the chaining of multiple prompts and models. This allows developers to build advanced pipelines where the output from one step can seamlessly feed into the next.
+
+- Document Interaction: LangChain provides built-in tools to interact with text-based documents, enabling efficient search, retrieval, and interaction with large datasets or knowledge bases using LLMs.
+
+- Integration with External APIs: LangChain can connect to external APIs and data sources, allowing LLMs to work in conjunction with other tools such as search engines, databases, or custom APIs to fetch real-time data and enhance functionality.
+
+- Memory and Persistence: LangChain includes a memory system that allows applications to retain context over multiple interactions, making it ideal for use cases like chatbots and assistants that require continuous context throughout a conversation.
+
+- Modularity: LangChain offers modular components, making it easy to swap models, tools, and data sources. For instance, you can change between different LLMs (like GPT-3, Cohere, etc.) without altering the core logic of your application.
+
+- Agents: A standout feature of LangChain is the ability to create “agents” — LLM-powered applications that can make decisions based on external information. These agents can run tasks autonomously, making the system more dynamic and interactive.
+
+- Customizability: Designed with flexibility in mind, LangChain can be tailored to suit a wide range of needs, whether you're building a customer support bot, a content generation tool, a knowledge assistant, or more complex AI workflows.
+
+### Use Cases of Langchain:
+AI-powered Chatbots: Create chatbots that can manage complex conversations with memory and context.
+Automated Research Assistants: Tools for searching, summarizing documents, and answering queries.
+Task Automation: Systems that interact with APIs or databases to execute tasks based on user instructions.
+Content Generation: Applications for generating human-like text for blogging, marketing, or educational purposes.
+By providing high-level abstractions and interfaces, LangChain enables developers to leverage the power of LLMs without needing to manage the complex details of model interactions, memory handling, or API integrations. This makes it easier to build intelligent, context-aware applications with enhanced capabilities.
+
 # Table of Content 
 1. [Installation](#Installation)<br/>
 2. [Configuration](#Configuration)<br/>
@@ -6,6 +32,60 @@
 5. [Troubleshooting](#Troubleshooting)<br/>
 
 ## 1.Installation 
+1. Create the requirements.txt File
+
+To begin, you must create a requirements.txt file, which will list all the necessary Python libraries required for your LangChain project. This file should include LangChain and other dependencies like FAISS and Hugging Face, among others.
+
+Create a file called requirements.txt in your project folder with the following content:
+
+requirements.txt:
+##
+       huggingface_hub
+       ipykernel
+       jupyter
+       langchain
+       langchain-community
+       langchain-huggingface
+       langchain-mistralai
+       pypdf
+       python-dotenv
+       roman
+       streamlit
+       sentence-transformers
+       sqlalchemy
+       tiktoken
+
+
+2. Copy requirements.txt into the Docker Container
+
+To ensure that the requirements.txt file is available inside the Docker container, copy it into the container using the following Dockerfile command:
+##
+       COPY requirements.txt /app/requirements.txt
+This command copies the local requirements.txt file from your project directory into the /app/ directory inside the Docker container.
+3. Install Python Packages from requirements.txt
+
+Once the requirements.txt file is inside the container, use the following command to install the listed dependencies. We will use Mamba instead of pip because of its faster dependency resolution
+##
+       RUN mamba install --yes --file requirements.txt && mamba clean --all -f -y
+Explanation:
+
+- mamba install: Installs the packages listed in requirements.txt using Mamba.
+
+- --yes: Automatically accepts all installation prompts.
+
+- --file requirements.txt: Tells Mamba to install the packages from the requirements.txt file.
+
+- mamba clean --all -f -y: Cleans up unnecessary files, reducing the image size.
+
+Why Use Mamba Instead of Pip?
+
+Mamba is faster than pip for managing environments and dependencies, particularly when dealing with complex scientific libraries (like FAISS or NumPy). It is optimized for faster dependency resolution and is generally more efficient in managing Conda environments..
+Benefits of Mamba:
+
+Faster dependency resolution: Mamba can install packages faster than Conda or Pip because it uses a more efficient dependency solver.
+
+Better for conda environments: Mamba is used for managing conda environments, which are often needed for scientific Python projects.
+
 * LangChain can be installed on Windows, macOS, and Linux. Below are detailed instructions for each operating system.
 
 Prerequisites
@@ -187,7 +267,59 @@ You can now use your Langchain-powered chatbot in various ways:
 
 
 ## 5. Troubleshooting
-* API Key Errors: Ensure your API keys are correct and that you have sufficient permissions for the services.
-* Dependency Conflicts: Use a virtual environment (e.g., venv or conda) to avoid package conflicts.
-* Memory Issues: If your chatbot doesn’t remember context, check the memory implementation.
-* FAISS Errors: Ensure the FAISS index path is correctly set and that you’ve indexed your documents.
+1. Environment Variables Not Loaded Correctly
+One possible issue could be with loading the Mistral API key from the .env file.
+Potential Problem:
+
+MISTRAL_API_KEY not loaded:
+If the .env file is not properly loaded, the os.getenv("MISTRAL_API_KEY") call will return None, causing the function to raise a ValueError with the message: "MISTRAL_API_KEY not found in .env".
+
+Troubleshooting Steps:
+Ensure .env file exists: Make sure that the .env file exists and contains the correct API key, i.e., MISTRAL_API_KEY=.
+
+Path issue: Confirm that the .env file is in the correct directory and that the script is executing in the correct working directory.
+
+Check permissions: Ensure the script has permission to read the .env file.
+
+Recheck loading: Try printing the API key for debugging
+
+## 
+   print(f"Loaded API key: {os.getenv('MISTRAL_API_KEY')}")
+2. Document Loading Issues
+The document loading and embedding step might fail if there are issues with file paths or formats.
+Potential Problem:
+
+Document path is invalid:
+The document_path = "data/textbook" might be incorrect or inaccessible.
+
+Troubleshooting Steps:
+Path check: Verify that the directory data/textbook exists and is accessible from the script's location.
+
+File format: Ensure the files in the data/textbook directory are in a supported format for loading and embedding.
+
+##
+       import os
+       print(os.listdir(document_path))
+
+3. Incorrect Retrieval Configuration
+The get_hybrid_retriever function might be misconfigured, causing poor document retrieval.
+Potential Problem:
+
+Retriever misconfiguration:
+If the number of k results (here 15) is too large or too small, or the retriever is not configured correctly, the retrieval process might fail or return irrelevant results.
+
+Troubleshooting Steps:
+Test different values for k: Start with smaller or larger values for k to see if retrieval improves.
+
+Check retrieval behavior: Print out the documents retrieved by the retriever:
+
+##
+       retrieved_docs = retriever.get_relevant_documents(question)
+       print(f"Retrieved {len(retrieved_docs)} documents for the question.")
+
+4. Prompt and Model Issues
+There could be issues with how the prompt is structured or how the model is being invoked.
+5. Error in Response Handling and Source Extraction
+The function get_answer_with_source() may not handle the response correctly, particularly if the context is missing or misformatted.
+6. General Error Logging
+To capture any unexpected errors that may occur in the workflow, you can add a try-except block around critical sections.
