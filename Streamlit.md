@@ -153,12 +153,15 @@ This is where we placed the styling in order to stay organized
 ## **4. Usage**
 
 ### **Running the Application**:
-- Start the application using the command specified in the Dockerfile. Access the app through your web browser using the provided URLs. If you see this message then the server is running and streamlet is working.
-
+- Start the application using the commands specified in the readme.txt. Access the app through your web browser using the provided URLs. If you see this message then the server is running and streamlet is working.
+```python
+docker run -d -p 5002:5002 -p 6002:6002 -e API_KEY=MISTRAL_API_KEY  team2_app
+```
 ![image](https://github.com/user-attachments/assets/371b078c-8a41-4158-a228-badc8b8eda16)
 
 ### **Interacting with the Chatbot**:
 - Users can input their questions, receive responses, and navigate through various features of the application.
+
 
 ---
 
@@ -182,3 +185,9 @@ This is where we placed the styling in order to stay organized
    ![image](https://github.com/user-attachments/assets/4fa01a00-6bed-4bbd-b867-b1a1e71d3f9e)
 
    ![image](https://github.com/user-attachments/assets/b41544a0-f5c6-462a-89be-b27827a798a3)
+
+4. **Debug Docker**
+use the command below to get the lock of the docker to troubleshoot. It will give you detailed information about the application.
+```terminal
+docker logs <container-id>
+```
