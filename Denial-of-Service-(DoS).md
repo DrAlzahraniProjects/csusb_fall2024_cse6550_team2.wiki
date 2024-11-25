@@ -52,7 +52,7 @@ This command pulls and runs a test image to confirm your Docker setup is functio
 Figure 2: If Docker is installed properly, it will give you the message like this. 
 
 
-## 2. Configuration
+## Configuration
 
 ### *Variables*
 
