@@ -53,7 +53,7 @@ Image 3: Install Jupyter notebook
     jupyter --version
 6. Open Jypyter notebook
 
-  Using this url we are able to open the [notebook](https://sec.cse.csusb.edu/team2/jupyter/tree?)
+  Using this url we are able to open the [notebook](https://bit.ly/4g5dy7Z)
 
 ## Configuration
 * You can configure the notebook by using this command in the terminal
@@ -73,7 +73,7 @@ Image 4: Configure notebook
     jupyter notebook
 ##
 
-* Or you can go to this [url](https://sec.cse.csusb.edu/team2/jupyter/tree?)
+* Or you can go to this [url](https://bit.ly/4g5dy7Z)
 
 * The note book should look like the image below
 
@@ -138,7 +138,7 @@ Using the steps above we documented our code into jupyter notebook
 
 Image 11: Jupyter notebook with markdown, python code cell, and the output of the code cell
 
-You can see the full jupyter notebook [here](https://sec.cse.csusb.edu/team2/jupyter/notebooks/Academic_Chatbot.ipynb)
+You can see the full jupyter notebook [here](https://bit.ly/4g5dy7Z)
 
 
 ## Troubleshooting
