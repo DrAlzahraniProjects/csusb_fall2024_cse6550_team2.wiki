@@ -76,11 +76,10 @@ The system assumes that students will access it through modern web browsers or m
 #### 2.5 Design and Implementation Constraints  
 The system design and implementation face several constraints that must be adhered to during development and deployment:
 
-1. **Compliance with FERPA**: The system must comply with the Family Educational Rights and Privacy Act (FERPA), which governs the privacy of student education records. All student data must be encrypted and securely handled.
-2. **Cross-Platform Compatibility**: The system should work seamlessly across both web and mobile platforms, ensuring users have a consistent experience regardless of the device they use.
-3. **Performance Requirements**: The chatbot must handle high user loads during peak academic periods, such as course registration or exam times. It must scale to handle up to 150 concurrent users.
-4. **Database Integration**: The system must integrate with the university’s internal databases to provide real-time data access. Any downtime in the university’s databases could disrupt the chatbot's ability to deliver accurate responses.
-5. **Technological Limitations**: The project is bound by the tools and technologies included in the syllabus, as described in the following section.
+1. **Cross-Platform Compatibility**: The system should work seamlessly across both web and mobile platforms, ensuring users have a consistent experience regardless of the device they use.
+2. **Performance Requirements**: The chatbot must handle high user loads during peak academic periods, such as course registration or exam times. It must scale to handle up to 150 concurrent users.
+3. **Database Integration**: The system must integrate with the university’s internal databases to provide real-time data access. Any downtime in the university’s databases could disrupt the chatbot's ability to deliver accurate responses.
+4. **Technological Limitations**: The project is bound by the tools and technologies included in the syllabus, as described in the following section.
 
 #### 2.6 Required Tools and Technologies
 The development of the **Academic Chatbot Advisor** necessitates a range of essential tools and technologies, each critical to achieving the project objectives. These tools, as outlined in the syllabus, support various stages of the project from development to deployment, security, and performance optimization.
@@ -224,7 +223,8 @@ userLanguage | Language preference for chatbot responses | Enum: ‘English’, 
 
 ---
 
-## **Appendix B – References**  
-CSUSB [Website](https://www.csusb.edu)  
+## **Appendix B – Meeting Hours and References**
+Every Monday and Friday from 12:00pm(PST) to 1:00pm(PST) 
+CSUSB [Website](https://www.csusb.edu/computer-science-engineering) 
 IEEE SRS Standards [Link](https://ieeexplore.ieee.org/document/748830)  
 Relevant Academic Literature and Articles on NLP and Chatbots
