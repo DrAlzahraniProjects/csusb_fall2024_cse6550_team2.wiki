@@ -106,12 +106,22 @@ This is where we placed the styling in order to stay organized
      ```
      ![image](https://github.com/user-attachments/assets/a356b04e-3b42-4d5b-b761-a9e878ef504b)
 
-   - **Markdown**: Used to display styled text. We used it to display the rating buttons
+   - **Markdown**: another way to display text
      ```python
      st.markdown(body, unsafe_allow_html=False)
      ```
  
-   ![image](https://github.com/user-attachments/assets/e289194f-dffd-4851-9287-084b6b9043c8)
+  - **st.feednback **: We used to get feedback from the chatbot response, handle feedback is the function linked to the action
+  ```python
+  st.feedback(
+     "thumbs",
+      key=f"feedback_{index}", 
+      on_change=handle_feedback,
+      args=(index,)
+      )
+   ```
+   
+   ![image](https://github.com/user-attachments/assets/3c791387-ac33-4d3e-82c1-2abcf3ff9b25)
 
 
    - **Text Input**: For user input, use:
@@ -125,7 +135,11 @@ This is where we placed the styling in order to stay organized
      st.sidebar.title("Metric Summary")
      st.sidebar.expander("Expand for more info")
      ```
-     ![image](https://github.com/user-attachments/assets/fa63fd25-bd05-41aa-8dd1-fb109c06a89a)
+    - **matrix**:
+     ```python
+     from sklearn.metrics import confusion_matrix, accuracy_score, precision_score, recall_score
+     ```
+![image](https://github.com/user-attachments/assets/c7417878-09ed-4b61-b6c6-62cca29a2147)
 
     - **Set Page Config**: Set a custom tab title of the users choice and by default the tab title is "app".
      ```python
