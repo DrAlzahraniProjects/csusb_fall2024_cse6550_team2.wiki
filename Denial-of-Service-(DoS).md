@@ -3,7 +3,7 @@
 Denial of Service (DoS) attacks overwhelm a target system with a flood of illegitimate requests, preventing legitimate users from accessing services. This guide provides an implementation plan for protecting applications from DoS attacks using *rate limiting*.
 
 
-## Table of Contents
+## Sections
 * [Installation](#installation)
 * [Configuration](#configuration)
 * [Implementation](#implementation)
@@ -12,7 +12,7 @@ Denial of Service (DoS) attacks overwhelm a target system with a flood of illegi
 
 ---
 
-## 1. Installation*
+## 1. Installation
 
 For this app we are using StreamLit via Docker to implement rate limiting for preventing DoS attack, so follow these steps to verify that you have a proper Docker installation.
 
@@ -50,7 +50,7 @@ This command pulls and runs a test image to confirm your Docker setup is functio
 Figure 2: If Docker is installed properly, it will give you the message like this. 
 
 
-## *2. Configuration*
+## 2. Configuration
 
 ### *Variables*
 
@@ -66,7 +66,7 @@ BLOCK_DURATION_SECONDS =
 Figure 3: Variables used for setting up the maximum number of requests per user allowed per minute and block duration 
 
 
-## *3. Implementation*
+## 3. Implementation
 
 ### *Step 1: Define Rate-Limiting Logic*
 
@@ -123,7 +123,7 @@ Figure 4: Calling the "check_rate_limit" function for each user input prompt
 * If they exceed the limit, an error message is shown, and further requests are blocked for three minutes.
 * If the user is within the limit, their request is processed as usual
 
-## *4. Usage*
+## 4. Usage
 
 ## Step 1. Building the Docker Image
 Once your Dockerfile is prepared, you can build the Docker image. This process packages your application and its dependencies into a single image.
@@ -171,7 +171,7 @@ The system will allow up to 10 requests per minute. Exceeding the limit will sho
 
 Figure 7: It will give an error message and block the user for specified period of time
 
-## *5. Troubleshooting*
+## 5. Troubleshooting
 
 ### Common Issues:
 
@@ -198,6 +198,6 @@ bash
 docker-compose build
 
 
-## *Conclusion*
+## Conclusion
 
 This project offers a DoS protection by rate limiting and logging. Properly configuring these tools can help secure your infrastructure against various forms of malicious activity.
