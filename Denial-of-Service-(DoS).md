@@ -3,16 +3,16 @@
 Denial of Service (DoS) attacks overwhelm a target system with a flood of illegitimate requests, preventing legitimate users from accessing services. This guide provides an implementation plan for protecting applications from DoS attacks using *rate limiting*.
 
 
-## *Table of Contents*
-1. [Installation]
-2. [Configuration]
-3. [Implementation]
-4. [Usage]
-5. [Troubleshooting]
+## Table of Contents
+* [Installation](#installation)
+* [Configuration](#configuration)
+* [Implementation](#implementation)
+* [Usage](#usage)
+* [Troubleshooting](#troubleshooting)
 
 ---
 
-## *1. Installation*
+## 1. Installation*
 
 For this app we are using StreamLit via Docker to implement rate limiting for preventing DoS attack, so follow these steps to verify that you have a proper Docker installation.
 
