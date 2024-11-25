@@ -8,11 +8,11 @@
 
 ## **1. Installation**
 ### **Check if Docker is installed**
-  - use this command in the terminal to check if docker exist and what version it is:
-  ``` 
-  docker --version
-  ```
-  - it should look something like this:
+   - use this command in the terminal to check if docker exist and what version it is:
+   ``` 
+   docker --version
+   ```
+   - it should look something like this:
 
 ![image](https://github.com/user-attachments/assets/2f943dbf-7d13-41e6-a6fd-93c2795ab1e2)
 
@@ -22,9 +22,21 @@ if Docker is not installed, go to [Docker websites](https://www.docker.com/) and
 ---
 
 ## **2. Configuration**
-### **Inside the Dockerfile**
 
-1. **Add Python Packages and Requirements**:
+### **requirement.txt **
+ this file is required to import libraries so that when the Docker container is built it has all necesary dependences
+ here is an example:
+ 
+![image](https://github.com/user-attachments/assets/f2666ec2-e85f-4fde-b269-cb9ae059851d)
+ 
+
+### **Inside the Dockerfile**
+1. ** use python **
+   - get python so that it is installed in the docker container:
+   ``` dockerfile
+   FROM python:3.10-slim
+   ```
+2. **Add Python Packages and Requirements**:
    - Copy `requirements.txt` into the container:
    ```dockerfile
    COPY requirements.txt /app/requirements.txt
@@ -35,15 +47,15 @@ if Docker is not installed, go to [Docker websites](https://www.docker.com/) and
        mamba clean --all -f -y
    ```
 
-2. **Streamlit Server**:
+3. **Streamlit Server**:
    - Set environment variables to run on the server:
    ```dockerfile
    ENV STREAMLIT_SERVER_BASEURLPATH=/team2
    ENV STREAMLIT_SERVER_PORT=5002
    ```
 
-3. **Run Streamlit Application**:
-   - Add this code to the `CMD` of the Dockerfile:
+4. **Run Streamlit Application**:
+   - Add this code to the `CMD` of the Dockerfile to ensure that  streamlit can run:
    ```dockerfile
    CMD ["streamlit", "run", "app.py", "--server.port=5002"]
    ```
@@ -51,6 +63,17 @@ if Docker is not installed, go to [Docker websites](https://www.docker.com/) and
      - `http://localhost:82/team2`
      - `http://127.0.0.1:5002/`
      - `http://localhost:5002/`
+### ** Build and Run Docker **
+   1. build container
+   ```
+   docker build -t team2_app .
+   ```
+   2. Run the containers
+   ```
+   docker run -d -p 5002:5002 -p 6002:6002 -e API_KEY=MISTRAL_API_KEY  team2_app
+   ```
+   3. Access the stream lit server
+   Development : App - http://localhost:5002/team2/ Production : App - https://sec.cse.csusb.edu/team2/ 
 ### **CSS**
 
 To include the CSS file for styling the website, add the following code in `app.py`:
