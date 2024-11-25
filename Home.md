@@ -27,9 +27,7 @@ The chatbot provides **24/7 academic assistance**, helping students make informe
 
 - **Natural Language Processing (NLP)**: Enables the chatbot to understand and respond to student queries in a conversational manner.  
 - **Personalized Assistance**: Tailored recommendations based on student academic records and history.  
-- **GPA Calculation**: Provides real-time GPA calculations based on student grades.  
-- **Integration with University Systems**: Securely accesses academic databases to offer personalized advice.  
-
+ 
 ---
 
 ## **3. Technologies Used**  
