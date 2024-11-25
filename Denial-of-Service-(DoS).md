@@ -12,7 +12,7 @@ Denial of Service (DoS) attacks overwhelm a target system with a flood of illegi
 
 ---
 
-## 1.Installation
+## Installation
 
 For this app we are using StreamLit via Docker to implement rate limiting for preventing DoS attack, so follow these steps to verify that you have a proper Docker installation.
 
