@@ -1,4 +1,4 @@
-# LangCahin
+# LangChain
 
 LangChain is a robust open-source framework designed to streamline the development of applications that integrate with large language models (LLMs) like OpenAI's GPT and similar AI models. It offers various tools and abstractions that empower developers to create sophisticated AI-driven applications, particularly for tasks involving natural language processing, information retrieval, and task automation.
 
@@ -211,11 +211,12 @@ Here's a simple example of setting up a chatbot using Langchain:
 
        # Print the result
        print(response)
-![WhatsApp Image 2024-10-11 at 02 41 28_1d11af0f](https://github.com/user-attachments/assets/7baffa5a-1bb0-4299-a2c4-709184273a0f)
+
+![Screenshot 2024-11-24 175747](https://github.com/user-attachments/assets/4a484ccf-d5d8-411b-92e4-f844d0efb428)
 
 * Working of the above implementation is below:
 
-![WhatsApp Image 2024-10-11 at 02 51 04_03603512](https://github.com/user-attachments/assets/8e25a324-fe00-48b9-8b52-030a5023028a)
+![Screenshot 2024-11-24 175816](https://github.com/user-attachments/assets/822f070b-3aa3-4c19-8c29-d4545bb8b97b)
 
 ### **Adding Memory**
 * If you want your chatbot to remember context across conversations, you can implement memory:
@@ -234,22 +235,6 @@ Here's a simple example of setting up a chatbot using Langchain:
 
 ![image](https://github.com/user-attachments/assets/6dd4db23-1d86-41ad-b241-1557dbf9e583)
 
-### **FAISS for Retrieval**
-##
-       If you are using FAISS for retrieval, you can set it up like this:
-       from langchain.vectorstores import FAISS
-       from langchain.embeddings import OpenAIEmbeddings
-
-       # Initialize embeddings and FAISS
-       embeddings = OpenAIEmbeddings(openai_api_key=api_key)
-       faiss_index = FAISS(embedding_function=embeddings)
-
-       # Add documents to FAISS
-       faiss_index.add_documents(["Document 1 content", "Document 2 content"])
-
-       # Query the FAISS index
-       retrieved_docs = faiss_index.similarity_search("What is Document 1 about?")
-       print(retrieved_docs)
 
 ## 4. Usage
 * Activate the virtual environment:
@@ -263,7 +248,59 @@ You can now use your Langchain-powered chatbot in various ways:
 * Interactive Chatbot: Create a loop to continuously accept user input and provide responses.
 * Integrations: Integrate with web frameworks (e.g., Flask or FastAPI) for deploying your chatbot as a web app.
 * Logging: Implement logging to keep track of interactions for future analysis.
-![WhatsApp Image 2024-10-11 at 02 41 28_121714f2](https://github.com/user-attachments/assets/313790da-f0dc-409a-a070-9ac467ecb1f3)
+* Here is the Langchain code used in the project
+##
+     from langchain.chains import RetrievalQA
+     from langchain.vectorstores import Milvus
+     from langchain.embeddings.openai import OpenAIEmbeddings
+     from langchain.prompts import PromptTemplate
+     from langchain.llms import OpenAI
+
+     # Initialize Milvus vector store
+      vector_store = Milvus(
+    embedding_function=OpenAIEmbeddings(),
+    connection_args={"host": "localhost", "port": "19530"}
+    )
+
+    # Define a custom prompt template
+    prompt_template = PromptTemplate(
+    input_variables=["context", "question"],
+    template="""
+        You are an academic advisor chatbot. Use the provided context to answer the question as accurately as possible.
+        
+        Context: {context}
+        Question: {question}
+        
+        Answer:
+        """
+        )
+ 
+       # Create a RetrievalQA chain
+       qa_chain = RetrievalQA.from_chain_type(
+    llm=OpenAI(model="gpt-4"),
+    retriever=vector_store.as_retriever(),
+    chain_type_kwargs={"prompt": prompt_template}
+    )
+
+    # Process a user query
+    def process_query(query):
+    try:
+        response = qa_chain.run(query)
+        return response
+    except Exception as e:
+        return f"Error: {e}"
+
+     # Example usage
+     user_query = "What are the prerequisites for CS 6550?"
+     response = process_query(user_query)
+     print(response)
+
+- LangChain is used to implement retrieval-based conversational AI by:
+
+Storing academic resources, policies, and guides in a vector store (Milvus) as embeddings.
+Searching the vector store using cosine similarity to retrieve relevant content based on user queries.
+Injecting this retrieved information into the language model's prompt, ensuring responses are grounded in reliable data.
+![Screenshot 2024-11-24 180449](https://github.com/user-attachments/assets/5127927f-bed5-4a35-b31d-d30e48eeea72)
 
 
 ## 5. Troubleshooting
