@@ -162,7 +162,7 @@ Using the steps above we documented our code into jupyter notebook
 
 Image 11: Jupyter Notebook with Markdown, Python code cell, and the output of the code cell
 
-You can see the full jupyter notebook [here](https://bit.ly/4g5dy7Z)
+Visit the [Jupyter Notebook Documentation](https://bit.ly/4g5dy7Z) for more details on how we documented the code.
 
 
 ## Troubleshooting
