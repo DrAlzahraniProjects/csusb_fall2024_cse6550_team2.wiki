@@ -33,7 +33,7 @@ Before adding jupyter to the docker, make sure docker is installed by using the 
 docker --version
  ```
 
-If it is not installed, you should go to the [Docker](https://github.com/DrAlzahraniProjects/csusb_fall2024_cse6550_team2/wiki/Docker) wiki page and follow the instillation steps
+If it is not installed, you should go to the [Docker](https://bit.ly/4i3pqJj) wiki page and follow the instillation steps
 
 ### 3. Copy requirement to docker 
 
@@ -47,7 +47,7 @@ This should copy the `requirements.txt` into `/app/requirements.txt`, from where
 
 ### 4. Install Jupyter notebook
 
-  Make sure that the python version is at least 3.6 and you can go [here](https://pip.pypa.io/en/stable/installation/) to make sure its up to date. When on the required version you can use the following command in the terminal to install jupyter
+  Make sure that the python version is at least 3.6 and you can go [here](https://bit.ly/3B2gkMf) to make sure its up to date. When on the required version you can use the following command in the terminal to install jupyter
 
 ```
     pip install jupyter 
