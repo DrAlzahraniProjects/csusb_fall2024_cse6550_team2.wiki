@@ -21,7 +21,7 @@ python -m pip install --upgrade pip
 ![requirement.txt screenshot](https://github.com/user-attachments/assets/eea747ee-fcd0-422b-a95e-152b6fa8c5e2)
 
 
-Image 1: Jupyter added to requirements.txt
+_Image 1: Jupyter added to requirements.txt_ 
 
 
 
@@ -43,7 +43,7 @@ If it is not installed, you should go to the [Docker](https://bit.ly/4i3pqJj) wi
 ![copy requirement screenshot](https://github.com/user-attachments/assets/c1895afe-ae4b-4ecc-9f93-0c712714314e)
 
 
-Image 2: Copy requirements.txt to Docker
+_Image 2: Copy requirements.txt to Docker_
 
 This should copy the `requirements.txt` into `/app/requirements.txt`, from where the required packages will be downloaded
 
@@ -61,7 +61,7 @@ This should copy the `requirements.txt` into `/app/requirements.txt`, from where
 
 
 
-Image 3: Install Jupyter notebook
+_Image 3: Install Jupyter notebook_
 
 ### 5. Check if jupyter is installed
 
@@ -87,7 +87,7 @@ Image 3: Install Jupyter notebook
 
 
 
-Image 4: Configure notebook
+_Image 4: Configure notebook_
 
 ###3. You should be able to access the notebook by using this command in the terminal
 
@@ -102,7 +102,7 @@ The note book should look like the image below
 ![screenshot of Jupyter Notebook](https://github.com/user-attachments/assets/c3417b92-7269-4610-a35a-99f82d6d7ca0)
 
 
-Image 5: Jupyter Notebook
+_Image 5: Jupyter Notebook_
 
 
 
@@ -114,7 +114,7 @@ Image 5: Jupyter Notebook
 
 
 
-Image 6: Jupyter notebook implementation
+_Image 6: Jupyter notebook implementation_
 
 Use the flowing command to open Jupyter notebook with docker on port 6002. This allows you to open the notebook through [localhost](http://localhost:6002) 
 ```
@@ -130,7 +130,7 @@ The command below allows us to run jupyter notebook on port 6002 through the doc
 
 
 
-Image 7: Change jupyter port
+_Image 7: Change jupyter port_
 
 Using Markdown and Python, we can create the following
 
@@ -139,7 +139,7 @@ Using Markdown and Python, we can create the following
 
 
 
-Image 8: Juputer notebook example
+_Image 8: Juputer notebook example_
 
 by writing the text in image 9 into mark down
 
@@ -148,7 +148,7 @@ by writing the text in image 9 into mark down
 
 
 
-Image 9: Markdown text
+_Image 9: Markdown text_
 
  Markdown allows us to write well-formatted notes using this format
 ```
@@ -164,13 +164,13 @@ Image 9: Markdown text
 ![python in Jupyter notebook screenshot](https://github.com/user-attachments/assets/e2e0544e-d9f8-4344-a2d7-48006b57173c)
 
 
-Image 10: Python in jupyter notebook
+_Image 10: Python in jupyter notebook_
 
 Using the steps above we documented our code into jupyter notebook
 ![Final Jupyter notebook ](https://github.com/user-attachments/assets/b8c12596-3c38-4e39-8173-39741bea6278)
 
 
-Image 11: Jupyter Notebook with Markdown, Python code cell, and the output of the code cell
+_Image 11: Jupyter Notebook with Markdown, Python code cell, and the output of the code cell_
 
 Visit the [Jupyter Notebook Documentation](https://bit.ly/4g5dy7Z) for more details on how we documented the code.
 
