@@ -1,7 +1,7 @@
 ## Contents
 1. [Introduction](#Introduction)<br/>
-2. [Prerequisites](#Prerequisites)<br/>
-3. [Steps to Use Milvus Lite](#StepstoUseMilvusLite)<br/>
+2. [Installation](#Prerequisites)<br/>
+3. [Implementation](#StepstoUseMilvusLite)<br/>
 4. [Troubleshooting](#Troubleshooting)<br/>
 5. [Related Resources](#RelatedResources)
 
