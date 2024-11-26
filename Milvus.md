@@ -174,7 +174,8 @@ In this section of the code, the script checks whether the collection Academic_W
 If the collection exists, it loads the collection using Collection(name=collection_name) and prints a message indicating that the collection already exists.
 The function then returns the existing collection object.
 
-<img width="451" alt="3 4" src="https://github.com/user-attachments/assets/f45b6407-1017-4eba-93a5-d7e1f765534f">
+![coll_name](https://github.com/user-attachments/assets/dbd14416-edae-46ca-b2ff-fb51d9b2c2bc)
+
 
 **Screenshot 3: Create New Collection Schema and Insert Data**
 
@@ -188,8 +189,7 @@ The schema is defined with several fields:
 - `text_field`: A text field of type VARCHAR for storing webpage text.
 - The schema is passed to CollectionSchema, and the collection is created using the Collection class with the defined schema and consistency level.
 
-<img width="694" alt="3 5" src="https://github.com/user-attachments/assets/feb8a723-62d7-4fbe-b963-650dbe00d4eb">
-
+![new_collection_schema](https://github.com/user-attachments/assets/fb214873-acfc-4afb-9d2d-fb3c351b3ba1)
 
 ### 3.4 Create Index
 * **Schema and Collection Creation**:
@@ -326,13 +326,17 @@ collection.load()
 
 The code snippet in the screenshot below defines the `retriever()` function, which is responsible for initializing the necessary components to retrieve relevant data using both dense and sparse vectors from a Milvus collection.
 
-<img width="700" alt="3 9" src="https://github.com/user-attachments/assets/84d53bf2-c921-43f6-90c9-6ac880f18670">
+
+![milvus_hybrid_search](https://github.com/user-attachments/assets/ec2bad4b-f723-4fd6-97f9-935436630979)
+
 
 **Milvus Collection Search**
 
 The code snippet defines the function `retrieve_context()` which is responsible for retrieving relevant context from a Milvus collection based on a query embedding.
 
-<img width="483" alt="search" src="https://github.com/user-attachments/assets/576c1c62-6b28-4853-86e9-831da7f4ad93">
+
+![retreiver_context](https://github.com/user-attachments/assets/bf8d2dd2-b7ea-418f-94c0-f7c020de0dbb)
+
 
 ### 3.8 Close Connection
 * **Disconnecting from Milvus Server**:
