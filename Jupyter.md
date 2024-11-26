@@ -18,7 +18,8 @@ python -m pip install --upgrade pip
 
 ### 1. Add Jupyter as a requirement in requirement.txt so it installs along with the other required Python packages
 
-![requirement.txt screenshot](https://github.com/user-attachments/assets/cb5b819e-d6b5-4983-94ce-63e74ec91146)
+![requirement.txt screenshot](https://github.com/user-attachments/assets/eea747ee-fcd0-422b-a95e-152b6fa8c5e2)
+
 
 Image 1: Jupyter added to requirements.txt
 
@@ -39,7 +40,8 @@ If it is not installed, you should go to the [Docker](https://bit.ly/4i3pqJj) wi
 
 
 
-![copy requirement screenshot](https://github.com/user-attachments/assets/1849525a-9abf-4b9a-8322-d97e8aaaf305)
+![copy requirement screenshot](https://github.com/user-attachments/assets/c1895afe-ae4b-4ecc-9f93-0c712714314e)
+
 
 Image 2: Copy requirements.txt to Docker
 
@@ -55,7 +57,8 @@ This should copy the `requirements.txt` into `/app/requirements.txt`, from where
 
   When it is installed, we can use the lines in the image below to install Jupyter directly into the Dockerfile
 
-![Install Jupyter notebook screenshot](https://github.com/user-attachments/assets/b6f89ac0-7c0a-444e-a183-a4643b7f4dc8)
+![Install Jupyter notebook screenshot](https://github.com/user-attachments/assets/524a694a-2921-4cb6-948c-d40461a600df)
+
 
 
 Image 3: Install Jupyter notebook
@@ -80,7 +83,8 @@ Image 3: Install Jupyter notebook
 ```
 ### 2.  The image below shows how the notebook’s configuration is set by creating a directory with all the configuration
 
-![Jupyter notebook configuration screenshot](https://github.com/user-attachments/assets/8572650e-4567-4baf-9be3-4c1489cd3967)
+![Jupyter notebook configuration screenshot](https://github.com/user-attachments/assets/8ae310be-85b8-4642-b6a7-77866f249965)
+
 
 
 Image 4: Configure notebook
@@ -95,7 +99,8 @@ Or you can go to this [url](https://bit.ly/4g5dy7Z)
 
 The note book should look like the image below
 
-![screenshot of Jupyter Notebook](https://github.com/user-attachments/assets/57bceaab-b605-40c4-90b5-e2f74adbc96e)
+![screenshot of Jupyter Notebook](https://github.com/user-attachments/assets/c3417b92-7269-4610-a35a-99f82d6d7ca0)
+
 
 Image 5: Jupyter Notebook
 
@@ -105,7 +110,8 @@ Image 5: Jupyter Notebook
 
  This makes sure that jupyter is implemented
 
-![Jupyter notebook implementation screenshot](https://github.com/user-attachments/assets/d63837e9-0627-4bd2-bb68-60d427a3bedb)
+![Jupyter notebook implementation screenshot](https://github.com/user-attachments/assets/8a1c41fe-eb6d-4a18-b867-322531c587ea)
+
 
 
 Image 6: Jupyter notebook implementation
@@ -123,11 +129,13 @@ The command below allows us to run jupyter notebook on port 6002 through the doc
 ![Jupyter Notebook port screenshot](https://github.com/user-attachments/assets/f265bd37-8bb3-43f8-af3c-68b43c79a6b1)
 
 
+
 Image 7: Change jupyter port
 
 Using Markdown and Python, we can create the following
 
-![juputer notebook example screenshot](https://github.com/user-attachments/assets/74d20a37-0644-4984-bab3-151f9b1a25e4)
+![juputer notebook example screenshot](https://github.com/user-attachments/assets/e26e57e0-2a02-4349-9607-2886dc103977)
+
 
 
 
@@ -135,7 +143,8 @@ Image 8: Juputer notebook example
 
 by writing the text in image 9 into mark down
 
-![markdown code screenshot](https://github.com/user-attachments/assets/67e8fdfd-c944-419f-bb5d-d97a0c58f32a)
+![markdown code screenshot](https://github.com/user-attachments/assets/67ac62c3-5cd0-47f9-b22b-c4b5b4776b5a)
+
 
 
 
@@ -152,13 +161,14 @@ Image 9: Markdown text
 
  Jupyter allows us to use python normally alongside the markdowns so we can describe every segment of code in detail
 
-![python in Jupyter notebook screenshot](https://github.com/user-attachments/assets/93a9d749-2ed0-403f-affd-25046e4c1baf)
+![python in Jupyter notebook screenshot](https://github.com/user-attachments/assets/e2e0544e-d9f8-4344-a2d7-48006b57173c)
 
 
 Image 10: Python in jupyter notebook
 
 Using the steps above we documented our code into jupyter notebook
-![Final Jupyter notebook ](https://github.com/user-attachments/assets/58114cbb-b054-40bb-b65a-68fea12cdd62)
+![Final Jupyter notebook ](https://github.com/user-attachments/assets/b8c12596-3c38-4e39-8173-39741bea6278)
+
 
 Image 11: Jupyter Notebook with Markdown, Python code cell, and the output of the code cell
 
