@@ -1,7 +1,7 @@
 ## Contents
-1. [Installation](#Introduction)<br/>
-2. [Configuration](#Prerequisites)<br/>
-3. [Implementation](#StepstoUseMilvusLite)<br/>
+1. [Installation](#Installation)<br/>
+2. [Configuration](#Configuration)<br/>
+3. [Implementation](#Implementation)<br/>
 4. [Usage](#Usage)<br/>
 4. [Troubleshooting](#Troubleshooting)<br/>
 
@@ -19,7 +19,7 @@
 
 
 
-### 2. Configuration
+## 2. Configuration
 
 ### Using Docker to Install Packages
 
@@ -77,15 +77,15 @@ RUN pip install pymilvus[model] langchain langchain_community langchain_huggingf
 
 </details>
 
-### 3. Implementation
+## 3. Implementation
 
  **Milvus Implementations in Chatbot**
 The chatbot system leverages two distinct implementations of Milvus to efficiently retrieve and process data based on user queries. These implementations are designed to maximize performance and flexibility while ensuring optimal search results.
 
-## 3.1. Milvus Lite Integration (Main App)
+### 3.1. Milvus Lite Integration (Main App)
 In the main application, **Milvus Lite** is used in conjunction with **LangChain** to enable efficient search and retrieval of data from a pre-existing collection. The integration provides a seamless connection to the Milvus instance, allowing the system to directly search within the collection and retrieve the best similarity results for a given query. This implementation ensures fast and lightweight search capabilities within the core application, making it ideal for handling user interactions in real-time.
 
-## 3.2. Milvus Hybrid Search (Jupyter Implementation)
+### 3.2. Milvus Hybrid Search (Jupyter Implementation)
 In the Jupyter environment, a more advanced setup is used where a **Milvus index** is first created, followed by the implementation of **Milvus Hybrid Search**. This approach enables the system to perform more complex queries by combining vector search with traditional keyword-based search, yielding highly accurate and relevant results. The hybrid search implementation provides a deeper level of flexibility and customization, allowing for more sophisticated processing of the data to optimize the search outcomes.
 
 By employing these two complementary Milvus configurations, the chatbot is able to handle a variety of queries with high efficiency and accuracy, ensuring an enhanced user experience.
@@ -254,7 +254,7 @@ index_params = {
 collection.create_index(field_name="sparse_embedding", index_params=index_params)
 
 ```
-## Insert Vectors into Collection
+### Insert Vectors into Collection
 * **Initializing Entities List**:
   - Starts with an empty list called `entities` to store vector data.
 
@@ -282,7 +282,7 @@ collection.insert(data)
 
 ```
 
-## Load Collection
+### Load Collection
 
 * **Loading the Collection into Memory**:
   - The `collection.load()` function **loads the specified collection** into memory in Milvus.
