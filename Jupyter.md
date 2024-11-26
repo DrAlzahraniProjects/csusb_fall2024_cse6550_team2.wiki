@@ -85,7 +85,7 @@ Image 3: Install Jupyter notebook
 
 Image 4: Configure notebook
 
-3. You should be able to access the notebook by using this command in the terminal
+###3. You should be able to access the notebook by using this command in the terminal
 
 ```
     jupyter notebook
@@ -109,6 +109,11 @@ Image 5: Jupyter Notebook
 
 
 Image 6: Jupyter notebook implementation
+
+Use the flowing command to open Jupyter notebook with docker on port 6002. This allows you to open the notebook through [localhost](http://localhost:6002) 
+```
+docker run -p 6002:6002 team2-app
+```
 
 
 ## Usage
@@ -142,6 +147,7 @@ Image 9: Markdown text
     ## for major headings
     ### for subheadings
     - for bullet points
+
 ```
 
  Jupyter allows us to use python normally alongside the markdowns so we can describe every segment of code in detail
@@ -161,11 +167,13 @@ You can see the full jupyter notebook [here](https://bit.ly/4g5dy7Z)
 
 ## Troubleshooting
 
+### 1. Jupyter notebook not opening 
 If you are unable to open Jupyter Notebook in the browser, make sure that port 6002 is properly mapped to Docker. You can also use this command to check for port conflicts
 
 ```
     docker run -p 82:82 -p 5002:5002 -p 6002:6002 team2-app
 ```
+### 2. Increase Docker Resources
 
 Increase Docker container resource limits to ensure sufficient resources are allocated by using the command below
 
@@ -173,5 +181,12 @@ Increase Docker container resource limits to ensure sufficient resources are all
 ```
     docker run -m 4g --cpus="2" -p 6002:6002 your_image_name
 ```
-
+### 3. Other Errors 
 If there are any errors installing packages, make sure the `requirement.txt` file is correctly specified and check the version specified is comparable to avoid dependency conflicts
+
+### 4. Debugging Tip
+Used to check Jupyter logs
+```
+jupyter notebook --debug
+```
+
