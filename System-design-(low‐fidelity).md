@@ -30,7 +30,7 @@ Low-fidelity prototypes are often created using paper, whiteboards, or simple di
 
 ## **4. Low Fidelity View**
 
-[Figma link](https://www.figma.com/proto/Edr2ZgMoHUkmgtcIxwpWo2/SRS-low-fidelity-wireframe?node-id=0-1&node-type=canvas&t=HJobOZqxwz4bz3bt-0&scaling=scale-down&content-scaling=fixed&page-id=0%3A1)
+[Figma link](https://www.figma.com/design/9QoujQPsmmlXAJtVDXRMDW/Low-fidelity?node-id=0-1&t=hPaKd4BWm7avuG7n-1)
 
 ![image](https://github.com/user-attachments/assets/762de10e-c49b-43af-8c7a-5c0857c64540)
 
