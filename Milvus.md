@@ -2,8 +2,9 @@
 1. [Installation](#Introduction)<br/>
 2. [Configuration](#Prerequisites)<br/>
 3. [Implementation](#StepstoUseMilvusLite)<br/>
+4. [Usage](#Usage)<br/>
 4. [Troubleshooting](#Troubleshooting)<br/>
-5. [Related Resources](#RelatedResources)
+
 
 > **Note**: This documentation accurately describes the Milvus Lite setup, collection management, and troubleshooting steps. Descriptions of vector types, embeddings, and connection handling are correct. Periodically verify that code snippets and links, such as [Milvus Lite Documentation](https://milvus.io/docs/milvus_lite.md), correspond to the latest Milvus versions and documentation specifics, as these may be updated.
 
@@ -76,15 +77,15 @@ RUN pip install pymilvus[model] langchain langchain_community langchain_huggingf
 
 </details>
 
-## 3. Implementation
+### 3. Implementation
 
  **Milvus Implementations in Chatbot**
 The chatbot system leverages two distinct implementations of Milvus to efficiently retrieve and process data based on user queries. These implementations are designed to maximize performance and flexibility while ensuring optimal search results.
 
-### 3.1. Milvus Lite Integration (Main App)
+## 3.1. Milvus Lite Integration (Main App)
 In the main application, **Milvus Lite** is used in conjunction with **LangChain** to enable efficient search and retrieval of data from a pre-existing collection. The integration provides a seamless connection to the Milvus instance, allowing the system to directly search within the collection and retrieve the best similarity results for a given query. This implementation ensures fast and lightweight search capabilities within the core application, making it ideal for handling user interactions in real-time.
 
-### 3.2. Milvus Hybrid Search (Jupyter Implementation)
+## 3.2. Milvus Hybrid Search (Jupyter Implementation)
 In the Jupyter environment, a more advanced setup is used where a **Milvus index** is first created, followed by the implementation of **Milvus Hybrid Search**. This approach enables the system to perform more complex queries by combining vector search with traditional keyword-based search, yielding highly accurate and relevant results. The hybrid search implementation provides a deeper level of flexibility and customization, allowing for more sophisticated processing of the data to optimize the search outcomes.
 
 By employing these two complementary Milvus configurations, the chatbot is able to handle a variety of queries with high efficiency and accuracy, ensuring an enhanced user experience.
@@ -93,8 +94,8 @@ By employing these two complementary Milvus configurations, the chatbot is able 
 * **Insert Search and Query Data**: Add documents to the collection and retrieve them based on criteria.
 * **Close Connection**: Once finished, close the connection.
 
-### 4. Usage
-## Connect using PyMilvus
+## 4. Usage
+### Connect using PyMilvus
 * **Setting up Milvus Lite Environment**:
   - Creates a directory named `milvus_lite` to store local database files.
   
@@ -126,7 +127,7 @@ The variable `MILVUS_URI` is set to **"milvus_vector.db"**, which likely refers 
 
 <img width="563" alt="1" src="https://github.com/user-attachments/assets/bf5d27d6-8ec8-47ce-82b3-887ef2a421fd">
 
-## Create Collection
+### Create Collection
 
 * **Collection Creation and Loading**:
   - A collection named `Academic_Webpages` is **loaded** if it already exists; otherwise, it is **created**.
@@ -190,7 +191,7 @@ The schema is defined with several fields:
 
 ![new_collection_schema](https://github.com/user-attachments/assets/fb214873-acfc-4afb-9d2d-fb3c351b3ba1)
 
-## Create Index
+### Create Index
 * **Schema and Collection Creation**:
   - Initializes a schema and a collection named `Academic_Webpages`.
   - Sets a **strong consistency level** to ensure reliable data handling.
@@ -337,7 +338,7 @@ The code snippet defines the function `retrieve_context()` which is responsible 
 ![retreiver_context](https://github.com/user-attachments/assets/bf8d2dd2-b7ea-418f-94c0-f7c020de0dbb)
 
 
-## Close Connection
+### Close Connection
 * **Disconnecting from Milvus Server**:
   - This code snippet demonstrates how to **disconnect** from a Milvus server using `pymilvus`.
 
