@@ -5,6 +5,17 @@
 5. [Troubleshooting](#Troubleshooting)<br/>
  
 ## Installation
+
+### Prerequisites
+* Make sure Python is version 3.7 or later by using this comand 
+``` 
+python --version
+ ```
+* Make sure that pip is up to date using this command
+```
+python -m pip install --upgrade pip
+```
+
 ### 1. Add Jupyter as a requirement in requirement.txt so it installs along with the other required Python packages
 
 ![requirement.txt screenshot](https://github.com/user-attachments/assets/cb5b819e-d6b5-4983-94ce-63e74ec91146)
