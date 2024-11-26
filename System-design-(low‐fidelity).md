@@ -29,6 +29,11 @@ Low-fidelity prototypes are often created using paper, whiteboards, or simple di
 ---
 
 ## **4. Low Fidelity View**
+<div style="background-color: #f0f0f0; padding: 10px;">
+  [Figma link](https://www.figma.com/design/9QoujQPsmmlXAJtVDXRMDW/Low-fidelity?node-id=0-1&t=hPaKd4BWm7avuG7n-1)
+
+![image](https://github.com/user-attachments/assets/762de10e-c49b-43af-8c7a-5c0857c64540)
+</div>
 
 [Figma link](https://www.figma.com/design/9QoujQPsmmlXAJtVDXRMDW/Low-fidelity?node-id=0-1&t=hPaKd4BWm7avuG7n-1)
 
