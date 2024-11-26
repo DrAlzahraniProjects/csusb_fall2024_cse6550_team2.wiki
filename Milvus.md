@@ -1,9 +1,9 @@
 ## Contents
-1. [Installation](#Installation)<br/>
-2. [Configuration](#Configuration)<br/>
-3. [Implementation](#Implementation)<br/>
-4. [Usage](#Usage)<br/>
-4. [Troubleshooting](#Troubleshooting)<br/>
+1. [Installation](#installation)<br/>
+2. [Configuration](#configuration)<br/>
+3. [Implementation](#implementation)<br/>
+4. [Usage](#usage)<br/>
+4. [Troubleshooting](#troubleshooting)<br/>
 
 
 > **Note**: This documentation accurately describes the Milvus Lite setup, collection management, and troubleshooting steps. Descriptions of vector types, embeddings, and connection handling are correct. Periodically verify that code snippets and links, such as [Milvus Lite Documentation](https://milvus.io/docs/milvus_lite.md), correspond to the latest Milvus versions and documentation specifics, as these may be updated.
