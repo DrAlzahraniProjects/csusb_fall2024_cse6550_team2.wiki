@@ -1,5 +1,5 @@
 ## Contents
-1. [Installation](#installation)<br/>
+- [Installation](#installation)<br/>
 2. [Configuration](#configuration)<br/>
 3. [Implementation](#implementation)<br/>
 4. [Usage](#usage)<br/>
